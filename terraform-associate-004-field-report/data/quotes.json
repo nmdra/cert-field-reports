@@ -1,0 +1,4074 @@
+{
+ "Bryan Krausen": [
+  {
+   "text": "\\- Video course with slides (Bryan Krausen's course), plus the official HashiCorp docs",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* Practice Tests: \\* Bryan Krausen (Udemy): Still the gold standard, but make sure you get his specific 004 updated course.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* I completed **Bryan Krausen's Terraform Associate course**, which does an excellent job explaining the core Terraform concepts.",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "Using Bryan Krausen 003 and 004 practice exams and course materials",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Practiced Bryan Krausen Udemy exams.",
+   "kind": "post",
+   "id": "1rm9rz2",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 8,
+   "post_score": 8,
+   "created": "2026-03-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "i used Bryan Krausen's course on kodekloud + its practice exams on udemy .",
+   "kind": "post",
+   "id": "1uw5uaj",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 8,
+   "post_score": 8,
+   "created": "2026-07-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "text": "IIRC Krausen's exams were pretty reflective of the official exam.",
+   "kind": "comment",
+   "id": "o7lq2lf",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I was worried at first as my only resource was Bryan Krausen's course labs and practice test on Udemy.",
+   "kind": "comment",
+   "id": "ovnnrad",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 4,
+   "post_score": 16,
+   "created": "2026-07-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "I've done the KodeKloud course and the practice exams from Krausen on Udemy, hitting 80-85% on them, would that do?",
+   "kind": "comment",
+   "id": "ovjewij",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "bryan krausen on udemy, the real test was even easier for me, do all the tests, try to score at least 80%",
+   "kind": "comment",
+   "id": "otefpet",
+   "post_id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 8,
+   "post_score": 13,
+   "created": "2026-06-23",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "text": "Also Bryan Krausen practice test in Udemy.",
+   "kind": "comment",
+   "id": "ochhjzu",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 3,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "even i did Bryan Krausen course and gave zeal practice and directly wrote the exam",
+   "kind": "comment",
+   "id": "19tt0ke6ybhqa",
+   "post_id": "1yfjg6j",
+   "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams",
+   "score": 1,
+   "post_score": 0,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1yfjg6j/"
+  }
+ ],
+ "Zeal Vora": [
+  {
+   "text": "Zeal vora complete course also includes practice tests (Absolute best for understanding terraform concepts from scratch)",
+   "kind": "post",
+   "id": "1wimry3",
+   "post_id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 19,
+   "post_score": 19,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "text": "With that said , is Zeal Voras course still the gold standard + note taking such that It could be taken in two weeks?",
+   "kind": "post",
+   "id": "1s3kow0",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 4,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "I've done Zeal Voras course and Bryan Krausen - Terraform Associate 004 Certification Practice Exams.",
+   "kind": "post",
+   "id": "1yfjg6j",
+   "post_id": "1yfjg6j",
+   "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams",
+   "score": 0,
+   "post_score": 0,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1yfjg6j/"
+  },
+  {
+   "text": "Wanted to know does hasicorp provides vouchers like AWS gives vouchers to write exams if yes how it's possible to get one and if no can i get zeal vora terraform Course at a discount it's like 1200\u20b9 for me.",
+   "kind": "post",
+   "id": "1w76nda",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  },
+  {
+   "text": "Bought the zeal vora course and watched the videos at like 1.5x speed and found it surprisingly effective at learning the concepts.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I personally find zeal course comprehensive and slow paced which I needed for the prep.",
+   "kind": "comment",
+   "id": "paew6vh",
+   "post_id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 2,
+   "post_score": 19,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "text": "Do you know how different this course is from Zeal\u2019s?",
+   "kind": "comment",
+   "id": "paek45p",
+   "post_id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 1,
+   "post_score": 19,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "text": "Hashicorp Certified: Terraform Associate 2026 by Zeal Vora",
+   "kind": "comment",
+   "id": "othmyq5",
+   "post_id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 1,
+   "post_score": 13,
+   "created": "2026-06-24",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "text": "even i did Bryan Krausen course and gave zeal practice and directly wrote the exam",
+   "kind": "comment",
+   "id": "19tt0ke6ybhqa",
+   "post_id": "1yfjg6j",
+   "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams",
+   "score": 1,
+   "post_score": 0,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1yfjg6j/"
+  },
+  {
+   "text": "I\u2019m about 70% through Zeal Vora\u2019s course, and so far, it feels like it covers everything needed for the exam.",
+   "kind": "comment",
+   "id": "o82b4xn",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-03-01",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  },
+  {
+   "text": "Zeal\u2019s course seems to fill those gaps perfectly.",
+   "kind": "comment",
+   "id": "o82b4xn",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-03-01",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  },
+  {
+   "text": "I also used the zeal Vohra tutorials, but it was so slow I had to watch it in 2x.",
+   "kind": "comment",
+   "id": "o8s9kpj",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-03-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  }
+ ],
+ "KodeKloud": [
+  {
+   "text": "i used Bryan Krausen's course on kodekloud + its practice exams on udemy .",
+   "kind": "post",
+   "id": "1uw5uaj",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 8,
+   "post_score": 8,
+   "created": "2026-07-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "text": "I've done the KodeKloud course and the practice exams from Krausen on Udemy, hitting 80-85% on them, would that do?",
+   "kind": "comment",
+   "id": "ovjewij",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "KodeKloud has some free practice labs for Terraform you can also use.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  }
+ ],
+ "Udemy / other courses": [
+  {
+   "text": "\\- Video course with slides (Bryan Krausen's course), plus the official HashiCorp docs",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Practice tests on Udemy to find weak spots, then going back to the docs for every mistake",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* Practice Tests: \\* Bryan Krausen (Udemy): Still the gold standard, but make sure you get his specific 004 updated course.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Even if you use a course, read the actual HashiCorp documentation.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "* I completed **Bryan Krausen's Terraform Associate course**, which does an excellent job explaining the core Terraform concepts.",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "Using Bryan Krausen 003 and 004 practice exams and course materials",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "What other course material did you use for 004?",
+   "kind": "comment",
+   "id": "o0ev9z9",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 2,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "as Bryan 004 course content is not available yet apart from the practice exams.",
+   "kind": "comment",
+   "id": "o0ev9z9",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 2,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Bought the zeal vora course and watched the videos at like 1.5x speed and found it surprisingly effective at learning the concepts.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Also bought the super popular practice tests on udemy from whoever that guy is, I think he was mentioned in another comment.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I just released a brand-new 004 course I built from the ground up on Udemy.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Here's an example of what I mean (this is a question straight from my practice exam course):",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  }
+ ],
+ "Practice exams (generic)": [
+  {
+   "text": "\\- Practice tests on Udemy to find weak spots, then going back to the docs for every mistake",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- I decided to book the exam after the practice tests started going well",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* Practice Tests: \\* Bryan Krausen (Udemy): Still the gold standard, but make sure you get his specific 004 updated course.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Using Bryan Krausen 003 and 004 practice exams and course materials",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Gone over everything that I needed to work on following the 003 exam and passing the practice exams for the 004, even retaking some of them.",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "After weeks of studying, labs, and practice tests, I'm sitting for the 004 exam tomorrow night.",
+   "kind": "post",
+   "id": "1rtxp0e",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "Going back to the documentation after each incorrect practice question is particularly effective because it helps distinguish memorization from actual understanding.",
+   "kind": "comment",
+   "id": "19tf36wjp2cbo",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "as Bryan 004 course content is not available yet apart from the practice exams.",
+   "kind": "comment",
+   "id": "o0ev9z9",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 2,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "What percentage where you getting on Bryans 004 practice exams before you took this exam?",
+   "kind": "comment",
+   "id": "o0ev9z9",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 2,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Also bought the super popular practice tests on udemy from whoever that guy is, I think he was mentioned in another comment.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Outside of that, use the practice questions as intended.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Here's an example of what I mean (this is a question straight from my practice exam course):",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  }
+ ],
+ "Hands-on labs / projects": [
+  {
+   "text": "Personally I found the exam fairly easy, but I already had hands-on Linux/AWS/Ansible experience, so your mileage may vary.",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* No Lab: It\u2019s still all proctored multiple-choice, but the questions feel more \"hands-on\" (e.g., \"Given this block of code, what happens if you run X?\").",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Hands-on with v1.12+: Do not skip this.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "I had no time for a final \"cram session.\" I went in relying entirely on the hands-on labs and the documentation I\u2019d written.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "After weeks of studying, labs, and practice tests, I'm sitting for the 004 exam tomorrow night.",
+   "kind": "post",
+   "id": "1rtxp0e",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "I have hands-on experience with Terraform.",
+   "kind": "post",
+   "id": "1rf5d2g",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  },
+  {
+   "text": "For anyone preparing, that\u2019s an excellent topic to reproduce in a small lab rather than simply memorize.",
+   "kind": "comment",
+   "id": "19toor1k749gi",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-12-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "Also agree on the hands-on part\u2026 just reading isn\u2019t enough for 004, you really need to see how Terraform reacts when stuff fails.",
+   "kind": "comment",
+   "id": "o53p9d6",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-02-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Certs lab supported me throughout my learning journey.",
+   "kind": "comment",
+   "id": "owb359a",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 1,
+   "post_score": 48,
+   "created": "2026-07-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "I see a big emphasis on exam prepping materials and not nearly enough hands-on materials.",
+   "kind": "comment",
+   "id": "o7grosu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Along with more mini hands on projects, which really does help.",
+   "kind": "comment",
+   "id": "o7idmf7",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Nice, sounds like having hands-on experience really made the difference, so others might want to focus more on real usage rather than just theory.",
+   "kind": "comment",
+   "id": "odnwy7w",
+   "post_id": "1s8ksvt",
+   "title": "Passed Terraform Associate 004",
+   "score": 2,
+   "post_score": 21,
+   "created": "2026-04-01",
+   "url": "https://www.reddit.com/r/terraform/comments/1s8ksvt/"
+  }
+ ],
+ "HashiCorp learning path / docs": [
+  {
+   "text": "\\- Video course with slides (Bryan Krausen's course), plus the official HashiCorp docs",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Practice tests on Udemy to find weak spots, then going back to the docs for every mistake",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "They updated the \"Associate 004\" learning path, and it covers the new Check Blocks and HCP Projects perfectly.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "If you know the docs, you\u2019ll know the answer.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "* Even if you use a course, read the actual HashiCorp documentation.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "I've been through the official study guide, spent hours in the HashiCorp documentation, and probably dreamed about HCL syntax at this point.",
+   "kind": "post",
+   "id": "1rtxp0e",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "Personally, I do feel like there are more differences than what HashiCorp officially posted, some of which you've mentioned here.",
+   "kind": "comment",
+   "id": "o06bvme",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 12,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "It's worth running through each of those links - [https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004)",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Doing a course is supplementary and works for understanding concepts well visually rather than reading the dry learning path listed on terraform.",
+   "kind": "comment",
+   "id": "paew6vh",
+   "post_id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 2,
+   "post_score": 19,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "text": "I hope that\u2019s all I need, apart from reviewing some official docs + practice tests + lab.",
+   "kind": "comment",
+   "id": "paek45p",
+   "post_id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 1,
+   "post_score": 19,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "text": "This is the official learning guide you are talking about right?",
+   "kind": "comment",
+   "id": "o3vp7hf",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 5,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "[https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004)",
+   "kind": "comment",
+   "id": "o3vp7hf",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 5,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  }
+ ],
+ "HCP Terraform / Terraform Cloud": [
+  {
+   "text": "**HCP Terraform (formerly Terraform Cloud)**: 004 renamed everything to HCP Terraform.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Covered everything from HCL basics and lifecycle rules to State management and Terraform Cloud.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "* There\u2019s a definite nudge toward TFC features, so don't skip those sections.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "Dont really work with terraform cloud so that's where i was lacking during these practice exams.",
+   "kind": "post",
+   "id": "1rm9rz2",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 8,
+   "post_score": 8,
+   "created": "2026-03-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "Hey buddies, I'm preparing for the HCP Terraform Associate (004) exam.",
+   "kind": "post",
+   "id": "1rf5d2g",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  },
+  {
+   "text": "Now, HCP Terraform topic is probably the biggest weakness of most people especially for people who haven't used it before like me.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "But OP should at least watch a few videos or watch the TFC part on udemy since he/she already has access to the practice exams.",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "I say this as someone who finished Bryan's course last week and did the practice exams as well so beyond the fact that TFC serves as an \"enhanced\" remote backend and it runs plan & apply in the cloud, there are some other stuff to take into consideration :) !",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "The core: init/plan/apply/destroy, state (remote backends, locking, import, moving resources), modules with inputs and outputs, variables and validation, workspaces, and the HCP Terraform features listed in the objectives.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  },
+  {
+   "text": "It's my understanding that a fair number of HCP Terraform questions will be on it as well.",
+   "kind": "comment",
+   "id": "ochtsvz",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 1,
+   "post_score": 4,
+   "created": "2026-03-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "Build a few small environments alongside it so you understand state, providers, modules, lifecycle, imports, and HCP Terraform instead of preparing through memorization.",
+   "kind": "comment",
+   "id": "p7u6bgs",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 3,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  },
+  {
+   "text": "I\u2019d imagine HCP Terraform related questions get updated to reflect newer features/changes on the platform.",
+   "kind": "comment",
+   "id": "nt0cima",
+   "post_id": "1pho01r",
+   "title": "better to take 003 than 004?",
+   "score": 1,
+   "post_score": 1,
+   "created": "2025-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1pho01r/"
+  }
+ ],
+ "YouTube / videos": [
+  {
+   "text": "* Explaining it to others built a mental model that stuck way better than just watching videos.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "I was watching this Terraform Exam tutorial video [https://www.youtube.com/watch?v=SPcwo0Gq9T8&t=5351s](https://www.youtube.com/watch?v=SPcwo0Gq9T8&t=5351s) and I know this video is a little outdated, but it has sections on Sentinel policies, Consul and HashiCorp Vault.",
+   "kind": "post",
+   "id": "1qmkugl",
+   "post_id": "1qmkugl",
+   "title": "Preparation for Terraform Associate 004 Exam. Is Sentinel, Consul and Vault included in the Exam ?",
+   "score": 6,
+   "post_score": 6,
+   "created": "2026-01-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1qmkugl/"
+  },
+  {
+   "text": "Bought the zeal vora course and watched the videos at like 1.5x speed and found it surprisingly effective at learning the concepts.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Ohh I Just visited your youtube profile!",
+   "kind": "comment",
+   "id": "o2q9xrn",
+   "post_id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 1,
+   "post_score": 13,
+   "created": "2026-01-31",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  },
+  {
+   "text": "Get a scoop in youtube about the cert and terraform",
+   "kind": "comment",
+   "id": "oyi2awn",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-07-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "text": "Did u find any cources on YouTube to be helpful?",
+   "kind": "comment",
+   "id": "ogwtq9o",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 2,
+   "post_score": 5,
+   "created": "2026-04-18",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "AI assistant": [
+  {
+   "text": "Utilising Claude on breaking down questions/answers",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I still use paper to take notes, is way more effective than just reading on a screen, fucking asking Claude is robbing you of even that.",
+   "kind": "comment",
+   "id": "o7fz2kc",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 11,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "You can get Claude or chatgpt to generate you other questions to make a recap of your knowledge.",
+   "kind": "comment",
+   "id": "oaj5d30",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 2,
+   "post_score": 20,
+   "created": "2026-03-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "I was trained by gemini and I passed it lol.",
+   "kind": "comment",
+   "id": "otenm5i",
+   "post_id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 5,
+   "post_score": 13,
+   "created": "2026-06-23",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "text": "Do some convs with claude or ani Ia tool qs/answer about the global structure,details,concepts about IAC",
+   "kind": "comment",
+   "id": "oyi2awn",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-07-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "text": "Review what you missed on a fresh timed set against the [official 004 objectives](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004?utm_source=chatgpt.com), then do a small module and state exercise without notes.",
+   "kind": "comment",
+   "id": "19tv6vrz3ltoi",
+   "post_id": "1yfjg6j",
+   "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams",
+   "score": 1,
+   "post_score": 0,
+   "created": "2026-12-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1yfjg6j/"
+  },
+  {
+   "text": "My study method: I got the basics from the Hashicorp site, then I generated labs with Claude using the certification objectives.",
+   "kind": "comment",
+   "id": "p2o1dos",
+   "post_id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-08-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1v2l41p/"
+  },
+  {
+   "text": "I also had Claude drill me on the objectives and used Bryan Krausen's practice exams.",
+   "kind": "comment",
+   "id": "p2o1dos",
+   "post_id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-08-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1v2l41p/"
+  },
+  {
+   "text": "For any questions I missed on drills or exams, I had Claude create labs, flashcards, and tests exams containing only the challenging/missed content.",
+   "kind": "comment",
+   "id": "p2o1dos",
+   "post_id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-08-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1v2l41p/"
+  },
+  {
+   "text": "Can you help me understand on what is **Claude create labs?**",
+   "kind": "comment",
+   "id": "pe5xcyy",
+   "post_id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-10-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1v2l41p/"
+  }
+ ],
+ "Own notes / cheat sheets": [
+  {
+   "text": "* I created my own preparation notes while studying.",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "* Common exam concepts questions and interview notes",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "Happy to help, and I hope the notes save someone a few hours of preparation.",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "I've been through the official study guide, spent hours in the HashiCorp documentation, and probably dreamed about HCL syntax at this point.",
+   "kind": "post",
+   "id": "1rtxp0e",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "With that said , is Zeal Voras course still the gold standard + note taking such that It could be taken in two weeks?",
+   "kind": "post",
+   "id": "1s3kow0",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 4,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "Read, understand, take notes, do the exercises.",
+   "kind": "comment",
+   "id": "o7fz2kc",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 11,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I still use paper to take notes, is way more effective than just reading on a screen, fucking asking Claude is robbing you of even that.",
+   "kind": "comment",
+   "id": "o7fz2kc",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 11,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "HashiCorp also makes this page available, with a study guide, objectives, and even a few questions that show you'll find true/false, multiple-choice, and multiple-select.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I'm old school I prefer a book, notes and doing examples.",
+   "kind": "comment",
+   "id": "ochhjzu",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 3,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "The official study guide is decent for structure but thin on the \"why\" behind concepts.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "Then tear it down and rebuild it without looking at your notes.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "Review what you missed on a fresh timed set against the [official 004 objectives](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004?utm_source=chatgpt.com), then do a small module and state exercise without notes.",
+   "kind": "comment",
+   "id": "19tv6vrz3ltoi",
+   "post_id": "1yfjg6j",
+   "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams",
+   "score": 1,
+   "post_score": 0,
+   "created": "2026-12-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1yfjg6j/"
+  }
+ ],
+ "Books": [
+  {
+   "text": "since I'm more into reading is there any books you'd recommend for this manner?",
+   "kind": "post",
+   "id": "1x10vy1",
+   "post_id": "1x10vy1",
+   "title": "Preparing for HTA (004)",
+   "score": 3,
+   "post_score": 3,
+   "created": "2026-10-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1x10vy1/"
+  },
+  {
+   "text": "I read the book Terraform Up and Running 3rd edition.",
+   "kind": "comment",
+   "id": "o7fz2kc",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 11,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": ">I just found out about this book and may try and look over it.",
+   "kind": "comment",
+   "id": "o7grosu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I think it would be helpful to go through that book.",
+   "kind": "comment",
+   "id": "o7lq2lf",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Unfortunately there's been major changes since the 3rd revision of that book (namely OpenTofu, stacks, encryption\\_at\\_rest, etc) so you have to take some liberty on certain patterns.",
+   "kind": "comment",
+   "id": "o7lq2lf",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I read Terraform Up and Running 3rd Ed.",
+   "kind": "comment",
+   "id": "o3wo88p",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 2,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "I'm old school I prefer a book, notes and doing examples.",
+   "kind": "comment",
+   "id": "ochhjzu",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 3,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "Recommend the book Terraform Up and Running 3rd edition.",
+   "kind": "comment",
+   "id": "ochhjzu",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 3,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "I'm new school and i hated books....",
+   "kind": "comment",
+   "id": "ocppkcc",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 1,
+   "post_score": 4,
+   "created": "2026-03-27",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "Until i read Terraform Up and Running",
+   "kind": "comment",
+   "id": "ocppkcc",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 1,
+   "post_score": 4,
+   "created": "2026-03-27",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "Bryan Cantrill's \"Terraform Up and Running\" (Brikman, 3rd edition) is the best supplemental resource if the official guide feels too surface-level.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "Tbh books are usually too slow for these types of certs.",
+   "kind": "comment",
+   "id": "pepvr6w",
+   "post_id": "1x10vy1",
+   "title": "Preparing for HTA (004)",
+   "score": 3,
+   "post_score": 3,
+   "created": "2026-10-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1x10vy1/"
+  }
+ ],
+ "Dumps / question-bank sites": [
+  {
+   "text": "I have been following everyone's recommendations (also no exam dumps just to be clear).",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I passed and i would recmmend eduusm and **dumpsspot** for real practice.",
+   "kind": "comment",
+   "id": "o64zrha",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-02-18",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "The practice exams are not dumps but rather similar questions that directly relate to the exam objectives.",
+   "kind": "comment",
+   "id": "o3vqekd",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 3,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "Thanks, I will check CertsTopic next then.",
+   "kind": "comment",
+   "id": "ogwxg9z",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-18",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "Congratulations for SAA CO3, I recently passed my Terraform-Associate-004 For practice tests, I spent a good amount of time using CertsTopic.",
+   "kind": "comment",
+   "id": "ogvaa4t",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 0,
+   "post_score": 5,
+   "created": "2026-04-18",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "State / locking": [
+  {
+   "text": "\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- State, locking and backends, and what actually gets written to state (secrets in plain text)",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "It\u2019s no longer just about variable \"validation\"; they want to see if you know how to verify infrastructure state after an apply.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Expect questions on ephemeral values (values not stored in state) and write-only arguments.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "It's all about reducing the \"blast radius\" of sensitive data in your state files.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "**State Refactoring**: I had two questions on moved blocks.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Those distinctions are worth understanding well beyond the exam, particularly the fact that marking something sensitive doesn\u2019t automatically keep it out of state.",
+   "kind": "comment",
+   "id": "19toor1k749gi",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-12-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "For anyone following this path, I would also recommend building a small configuration and experimenting with state, imports, modules and resource dependencies.",
+   "kind": "comment",
+   "id": "19tf36wjp2cbo",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* **A) Terraform will show that it needs to create all resources as new because it has no record of existing infrastructure.** (correct because I know Terraform will look at the state file, remote or local, and compare that against the desired state.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "If there is no state, Terraform believes it isn't managing any resources, so it will create all the resources as defined in the Terraform configuration.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "* **B) Terraform will automatically recover the state by querying the provider APIs to rebuild state information** (I know this is incorrect because this is not a feature that Terraform offers - how would it know what resources you want to manage with Terraform, or within this working directory)",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "* **C) Terraform will restore from the backup state file (.terraform.tfstate.backup) and continue working normally** (I know this is incorrect because while Terraform does automatically create the backup file, it does not automatically restore state from this file.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  }
+ ],
+ "CLI commands": [
+  {
+   "text": "\\- plan -refresh-only vs the old terraform refresh, drift and the import workflow",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Know the CLI commands and what files they create, not only the HCL syntax",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "While the core workflow (init, plan, apply) is still the bread and butter, here is where it got specific:",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* 60 minutes: Honestly, the time is plenty if you know the CLI commands, but the scenario questions on lifecycle logic can eat up minutes if you overthink them.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* State commands (`terraform state list`, `show`, `rm`)",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "* Terraform CLI commands and common flags",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "**After running** `terraform apply` **and provisioning new infrastructure, a team member accidentally deletes the** `terraform.tfstate` **file from the remote directory.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "What happens when you run** `terraform plan`**?**",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "While you can wrap the terraform plan in many ways to set the values passed to terraform variables, they can't vary at all within terraform.",
+   "kind": "comment",
+   "id": "o7lxguy",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "He did not touch on \"terraform console\" and and when to force a state unlock (at least as far I can recall, I did skip around a bit and might have missed it)",
+   "kind": "comment",
+   "id": "otexiy9",
+   "post_id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 1,
+   "post_score": 13,
+   "created": "2026-06-23",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "text": "The core: init/plan/apply/destroy, state (remote backends, locking, import, moving resources), modules with inputs and outputs, variables and validation, workspaces, and the HCP Terraform features listed in the objectives.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  },
+  {
+   "text": "Writing resource \"aws\\_vpc\" and running terraform plan teaches you more about VPCs than a multiple choice exam ever will.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  }
+ ],
+ "Modules": [
+  {
+   "text": "\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Module variable scope: child modules inherit nothing, everything is passed explicitly",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "If you\u2019re refactoring a module, they want you to know how to move resources without destroying them.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Private Modules: Know the syntax for calling a module from a GitHub repo vs.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Expect a lot on **Workflows**, **State/Backends**, and **Module** behavior.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "* Modules (Root Module, Child Module, Inputs & Outputs)",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "For anyone following this path, I would also recommend building a small configuration and experimenting with state, imports, modules and resource dependencies.",
+   "kind": "comment",
+   "id": "19tf36wjp2cbo",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "cfg = yamldecode(file(\"${path.module}/example_users.yaml\"))",
+   "kind": "comment",
+   "id": "o7grosu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "The core: init/plan/apply/destroy, state (remote backends, locking, import, moving resources), modules with inputs and outputs, variables and validation, workspaces, and the HCP Terraform features listed in the objectives.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  },
+  {
+   "text": "The exam tests HCL, state management, modules, providers, and workflow \u2014 not AWS/Azure specifics.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  },
+  {
+   "text": "* **Module patterns** \u2014 input/output contracts, when to use `count` vs `for_each`, how module sources resolve (registry, git, local).",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "For hands-on prep: build a real multi-environment setup (dev.tfvars + prod.tfvars deploying from the same modules with different configs).",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "Import / moved / refactor": [
+  {
+   "text": "\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- plan -refresh-only vs the old terraform refresh, drift and the import workflow",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "**State Refactoring**: I had two questions on moved blocks.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "If you\u2019re refactoring a module, they want you to know how to move resources without destroying them.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Open a terminal and actually write a check block or a moved block.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Watch the Verbs: Terraform exams love to swap import for state push or plan for validate.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "The part about check blocks + moved blocks is super helpful, not many people talk about that yet.",
+   "kind": "comment",
+   "id": "o53p9d6",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-02-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "The core: init/plan/apply/destroy, state (remote backends, locking, import, moving resources), modules with inputs and outputs, variables and validation, workspaces, and the HCP Terraform features listed in the objectives.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  },
+  {
+   "text": "It tests Terraform 1.12+ features including import blocks, moved blocks, and terraform test.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  },
+  {
+   "text": "* **State management** \u2014 what happens during import, taint, refresh, and state mv.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "The \"importing from AWS\" exhaustion you mentioned is actually great exam prep \u2014 `terraform import` behavior, state file structure, and resource addressing are all tested.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "Workspaces": [
+  {
+   "text": "Heavy focus on Projects (the new way to group workspaces), Variable Sets, and Drift Detection.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Make sure you know the difference between a workspace and a project.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Some topics like workspaces, ephemeral course helped me",
+   "kind": "comment",
+   "id": "ovj770i",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "The core: init/plan/apply/destroy, state (remote backends, locking, import, moving resources), modules with inputs and outputs, variables and validation, workspaces, and the HCP Terraform features listed in the objectives.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  },
+  {
+   "text": "8c: Describe how to organize and use HCP Terraform workspaces and projects",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "Providers / versions": [
+  {
+   "text": "\\- Variable precedence and version constraints (\\~>)",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* `.terraform.lock.hcl` and Terraform-generated files",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "* Be very clear on **Providers vs Backends** and **Variables vs Outputs**\u2014these are common areas where questions can be tricky.",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "* Know which files should and should not be committed to Git (`terraform.tfstate`, `.terraform/`, `.terraform.lock.hcl`, etc.).",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "* **B) Terraform will automatically recover the state by querying the provider APIs to rebuild state information** (I know this is incorrect because this is not a feature that Terraform offers - how would it know what resources you want to manage with Terraform, or within this working directory)",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Two independent providers, automatic replication, some (superficial) monitoring.",
+   "kind": "comment",
+   "id": "o7i0qlb",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Usually in my passed exams with other providers, we were permitted to either use pencil and paper or mini white board, which helped tremendously.",
+   "kind": "comment",
+   "id": "o7idmf7",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "A bit of a - medior level but not really asked, how can you store remote state on a cloud provider such as GCP, azure or aws?",
+   "kind": "comment",
+   "id": "oaj5d30",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 2,
+   "post_score": 20,
+   "created": "2026-03-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "There's hundreds of labs and certification prep for Hashicorp and all cloud providers.",
+   "kind": "comment",
+   "id": "o4piqkb",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-10",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "The exam tests HCL, state management, modules, providers, and workflow \u2014 not AWS/Azure specifics.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  },
+  {
+   "text": "* **Provider configuration** \u2014 required\\_providers blocks, alias providers for multi-region, version constraints syntax.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "Build a few small environments alongside it so you understand state, providers, modules, lifecycle, imports, and HCP Terraform instead of preparing through memorization.",
+   "kind": "comment",
+   "id": "p7u6bgs",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 3,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  }
+ ],
+ "Backends": [
+  {
+   "text": "\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* State Management (`terraform.tfstate`, remote state, state locking)",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "What can you do if your remote state gets locked ?",
+   "kind": "comment",
+   "id": "oaj5d30",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 2,
+   "post_score": 20,
+   "created": "2026-03-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "A bit of a - medior level but not really asked, how can you store remote state on a cloud provider such as GCP, azure or aws?",
+   "kind": "comment",
+   "id": "oaj5d30",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 2,
+   "post_score": 20,
+   "created": "2026-03-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "I say this as someone who finished Bryan's course last week and did the practice exams as well so beyond the fact that TFC serves as an \"enhanced\" remote backend and it runs plan & apply in the cloud, there are some other stuff to take into consideration :) !",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "It'll tell you what a backend is \u2014 it won't show you when S3+DynamoDB locking actually matters vs.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "Plan review": [
+  {
+   "text": "What happens when you run** `terraform plan`**?**",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "While you can wrap the terraform plan in many ways to set the values passed to terraform variables, they can't vary at all within terraform.",
+   "kind": "comment",
+   "id": "o7lxguy",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Writing resource \"aws\\_vpc\" and running terraform plan teaches you more about VPCs than a multiple choice exam ever will.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  }
+ ],
+ "Variables / outputs": [
+  {
+   "text": "\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Module variable scope: child modules inherit nothing, everything is passed explicitly",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Variable precedence and version constraints (\\~>)",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "It\u2019s no longer just about variable \"validation\"; they want to see if you know how to verify infrastructure state after an apply.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Heavy focus on Projects (the new way to group workspaces), Variable Sets, and Drift Detection.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Understanding how the CLI output looks when a postcondition fails is a common exam theme.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* **A) Terraform will show that it needs to create all resources as new because it has no record of existing infrastructure.** (correct because I know Terraform will look at the state file, remote or local, and compare that against the desired state.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "While you can wrap the terraform plan in many ways to set the values passed to terraform variables, they can't vary at all within terraform.",
+   "kind": "comment",
+   "id": "o7lxguy",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "You can auto-generate tfvars, pass them in env, etc.",
+   "kind": "comment",
+   "id": "o7lxguy",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "From terraform's perspective variables are absolutely static meaning they are what they are at the start of forming the plan.",
+   "kind": "comment",
+   "id": "o7lxguy",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "That's a little bit misleading since in the CLI you don't have concepts like Sentinel policies or Variable sets ...",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "Like what is a major difference between a variable block and an output block.",
+   "kind": "comment",
+   "id": "o1fx8n3",
+   "post_id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 2,
+   "post_score": 13,
+   "created": "2026-01-24",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  }
+ ],
+ "Lifecycle / depends_on": [
+  {
+   "text": "\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "**Lifecycle Rules & Downtime Prevention**: A lot of scenario-based questions on create\\_before\\_destroy.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* 60 minutes: Honestly, the time is plenty if you know the CLI commands, but the scenario questions on lifecycle logic can eat up minutes if you overthink them.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Covered everything from HCL basics and lifecycle rules to State management and Terraform Cloud.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "Time for one more review of those lifecycle rules and one last good night's sleep!",
+   "kind": "post",
+   "id": "1rtxp0e",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "Understand the lifecycle, not just the commands.",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  },
+  {
+   "text": "Build a few small environments alongside it so you understand state, providers, modules, lifecycle, imports, and HCP Terraform instead of preparing through memorization.",
+   "kind": "comment",
+   "id": "p7u6bgs",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 3,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  },
+  {
+   "text": "4f: depends_on and create_before_destroy lifecycle rules",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "Secrets / ephemeral": [
+  {
+   "text": "\\- State, locking and backends, and what actually gets written to state (secrets in plain text)",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- Ephemeral values vs sensitive vs write-only arguments",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "**Ephemeral Values & Security**: They\u2019ve leaned harder into secret management.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Expect questions on ephemeral values (values not stored in state) and write-only arguments.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "It's all about reducing the \"blast radius\" of sensitive data in your state files.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Security (`sensitive = true`, handling secrets)",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "Glad you highlighted ephemeral values, sensitive attributes, and write-only arguments.",
+   "kind": "comment",
+   "id": "19toor1k749gi",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-12-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "Those distinctions are worth understanding well beyond the exam, particularly the fact that marking something sensitive doesn\u2019t automatically keep it out of state.",
+   "kind": "comment",
+   "id": "19toor1k749gi",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 1,
+   "post_score": 141,
+   "created": "2026-12-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "When I took the TF Pro exam I expected it to have questions around check blocks, validations, and secrets management.",
+   "kind": "comment",
+   "id": "o0hiccd",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Some topics like workspaces, ephemeral course helped me",
+   "kind": "comment",
+   "id": "ovj770i",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "There's definitely no Consul-related content on the exam, but both Vault (in Objective 4h) and Sentinel (in Objective 8b) are mentioned.",
+   "kind": "comment",
+   "id": "o1ntwl1",
+   "post_id": "1qmkugl",
+   "title": "Preparation for Terraform Associate 004 Exam. Is Sentinel, Consul and Vault included in the Exam ?",
+   "score": 2,
+   "post_score": 6,
+   "created": "2026-01-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1qmkugl/"
+  },
+  {
+   "text": "4h: Ephemeral values and write-only arguments",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "for_each / count": [
+  {
+   "text": "* **Module patterns** \u2014 input/output contracts, when to use `count` vs `for_each`, how module sources resolve (registry, git, local).",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "Check blocks / conditions": [
+  {
+   "text": "I saw several questions on preconditions, postconditions, and check blocks.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "They updated the \"Associate 004\" learning path, and it covers the new Check Blocks and HCP Projects perfectly.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Open a terminal and actually write a check block or a moved block.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Understanding how the CLI output looks when a postcondition fails is a common exam theme.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Learn the new custom conditions, understand HCP Projects, and practice your state management commands.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "The part about check blocks + moved blocks is super helpful, not many people talk about that yet.",
+   "kind": "comment",
+   "id": "o53p9d6",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-02-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "When I took the TF Pro exam I expected it to have questions around check blocks, validations, and secrets management.",
+   "kind": "comment",
+   "id": "o0hiccd",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "4g: Validate configuration using custom conditions",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "HCP Terraform / Cloud": [
+  {
+   "text": "**HCP Terraform (formerly Terraform Cloud)**: 004 renamed everything to HCP Terraform.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* Covered everything from HCL basics and lifecycle rules to State management and Terraform Cloud.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "* There\u2019s a definite nudge toward TFC features, so don't skip those sections.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "Dont really work with terraform cloud so that's where i was lacking during these practice exams.",
+   "kind": "post",
+   "id": "1rm9rz2",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 8,
+   "post_score": 8,
+   "created": "2026-03-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "Hey buddies, I'm preparing for the HCP Terraform Associate (004) exam.",
+   "kind": "post",
+   "id": "1rf5d2g",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  },
+  {
+   "text": "Now, HCP Terraform topic is probably the biggest weakness of most people especially for people who haven't used it before like me.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "But OP should at least watch a few videos or watch the TFC part on udemy since he/she already has access to the practice exams.",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "I say this as someone who finished Bryan's course last week and did the practice exams as well so beyond the fact that TFC serves as an \"enhanced\" remote backend and it runs plan & apply in the cloud, there are some other stuff to take into consideration :) !",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "The core: init/plan/apply/destroy, state (remote backends, locking, import, moving resources), modules with inputs and outputs, variables and validation, workspaces, and the HCP Terraform features listed in the objectives.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  },
+  {
+   "text": "It's my understanding that a fair number of HCP Terraform questions will be on it as well.",
+   "kind": "comment",
+   "id": "ochtsvz",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 1,
+   "post_score": 4,
+   "created": "2026-03-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "Build a few small environments alongside it so you understand state, providers, modules, lifecycle, imports, and HCP Terraform instead of preparing through memorization.",
+   "kind": "comment",
+   "id": "p7u6bgs",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 3,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  },
+  {
+   "text": "I\u2019d imagine HCP Terraform related questions get updated to reflect newer features/changes on the platform.",
+   "kind": "comment",
+   "id": "nt0cima",
+   "post_id": "1pho01r",
+   "title": "better to take 003 than 004?",
+   "score": 1,
+   "post_score": 1,
+   "created": "2025-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1pho01r/"
+  }
+ ],
+ "Projects / variable sets / drift": [
+  {
+   "text": "Heavy focus on Projects (the new way to group workspaces), Variable Sets, and Drift Detection.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "They updated the \"Associate 004\" learning path, and it covers the new Check Blocks and HCP Projects perfectly.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Learn the new custom conditions, understand HCP Projects, and practice your state management commands.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "That's a little bit misleading since in the CLI you don't have concepts like Sentinel policies or Variable sets ...",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "8c: Describe how to organize and use HCP Terraform workspaces and projects",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "Sentinel / policy": [
+  {
+   "text": "I was watching this Terraform Exam tutorial video [https://www.youtube.com/watch?v=SPcwo0Gq9T8&t=5351s](https://www.youtube.com/watch?v=SPcwo0Gq9T8&t=5351s) and I know this video is a little outdated, but it has sections on Sentinel policies, Consul and HashiCorp Vault.",
+   "kind": "post",
+   "id": "1qmkugl",
+   "post_id": "1qmkugl",
+   "title": "Preparation for Terraform Associate 004 Exam. Is Sentinel, Consul and Vault included in the Exam ?",
+   "score": 6,
+   "post_score": 6,
+   "created": "2026-01-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1qmkugl/"
+  },
+  {
+   "text": "That's a little bit misleading since in the CLI you don't have concepts like Sentinel policies or Variable sets ...",
+   "kind": "comment",
+   "id": "oa5dy84",
+   "post_id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-03-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "text": "There's definitely no Consul-related content on the exam, but both Vault (in Objective 4h) and Sentinel (in Objective 8b) are mentioned.",
+   "kind": "comment",
+   "id": "o1ntwl1",
+   "post_id": "1qmkugl",
+   "title": "Preparation for Terraform Associate 004 Exam. Is Sentinel, Consul and Vault included in the Exam ?",
+   "score": 2,
+   "post_score": 6,
+   "created": "2026-01-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1qmkugl/"
+  }
+ ],
+ "Terraform vs OpenTofu": [
+  {
+   "text": "Unfortunately there's been major changes since the 3rd revision of that book (namely OpenTofu, stacks, encryption\\_at\\_rest, etc) so you have to take some liberty on certain patterns.",
+   "kind": "comment",
+   "id": "o7lq2lf",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I have some experience with TF mostly opentofu.",
+   "kind": "comment",
+   "id": "ovjewij",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  }
+ ],
+ "Functions": [
+  {
+   "text": "There are definitely functions and edge cases the cert looks for that don't always come up in a normal workday.",
+   "kind": "comment",
+   "id": "o82b4xn",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-03-01",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  }
+ ],
+ "Provisioners": [],
+ "IaC concepts": [
+  {
+   "text": "I came into wanting the terraform cert with literally zero background in it, and only a general understanding about the nature of iac.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "* **A) Terraform will show that it needs to create all resources as new because it has no record of existing infrastructure.** (correct because I know Terraform will look at the state file, remote or local, and compare that against the desired state.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Do some convs with claude or ani Ia tool qs/answer about the global structure,details,concepts about IAC",
+   "kind": "comment",
+   "id": "oyi2awn",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 1,
+   "post_score": 8,
+   "created": "2026-07-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "text": "I took his beginner courses and instantly understood the concept of IaC.",
+   "kind": "comment",
+   "id": "om42ek3",
+   "post_id": "1te9l1b",
+   "title": "Hashicorp Terraform Associate (004) - Bryan Krausen's past papers?",
+   "score": 2,
+   "post_score": 0,
+   "created": "2026-05-16",
+   "url": "https://www.reddit.com/r/terraform/comments/1te9l1b/"
+  }
+ ],
+ "Testing / validate": [
+  {
+   "text": "* Watch the Verbs: Terraform exams love to swap import for state push or plan for validate.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Get an AWS account on free trial, follow along with the tutorials on the Terraform 004 learning path, creating new infrastructure and destroying once you validate it has been created properly.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "It tests Terraform 1.12+ features including import blocks, moved blocks, and terraform test.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  },
+  {
+   "text": "4g: Validate configuration using custom conditions",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "Registry": [
+  {
+   "text": "* **Module patterns** \u2014 input/output contracts, when to use `count` vs `for_each`, how module sources resolve (registry, git, local).",
+   "kind": "comment",
+   "id": "ohb41f0",
+   "post_id": "1sorm3u",
+   "title": "Preparing for Terraform Associate 004 Certification Exam",
+   "score": 1,
+   "post_score": 5,
+   "created": "2026-04-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1sorm3u/"
+  }
+ ],
+ "HCL / expressions / data sources": [
+  {
+   "text": "\\- Know the CLI commands and what files they create, not only the HCL syntax",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* Covered everything from HCL basics and lifecycle rules to State management and Terraform Cloud.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "* `.terraform.lock.hcl` and Terraform-generated files",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "* Know which files should and should not be committed to Git (`terraform.tfstate`, `.terraform/`, `.terraform.lock.hcl`, etc.).",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "I've been through the official study guide, spent hours in the HashiCorp documentation, and probably dreamed about HCL syntax at this point.",
+   "kind": "post",
+   "id": "1rtxp0e",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "The exam tests HCL, state management, modules, providers, and workflow \u2014 not AWS/Azure specifics.",
+   "kind": "comment",
+   "id": "oksiuhy",
+   "post_id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 6,
+   "created": "2026-05-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  }
+ ],
+ "Dependency / graph": [
+  {
+   "text": "Also, depends\\_on popped up in cases where Terraform can't \"see\" a hidden dependency.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "4f: depends_on and create_before_destroy lifecycle rules",
+   "kind": "comment",
+   "id": "nwcsudr",
+   "post_id": "1pxpqxc",
+   "title": "TF Certification",
+   "score": 8,
+   "post_score": 0,
+   "created": "2025-12-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1pxpqxc/"
+  }
+ ],
+ "Time management / 60 minutes": [
+  {
+   "text": "* 57 questions (a mix of multiple-choice, multi-select, and \"fill in the blank\" syntax).",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "* 60 minutes: Honestly, the time is plenty if you know the CLI commands, but the scenario questions on lifecycle logic can eat up minutes if you overthink them.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  }
+ ],
+ "Question wording / long stems": [
+  {
+   "text": "\\- Read each question carefully, many differ by one word (NOT, FALSE, \"select two\")",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* Be very clear on **Providers vs Backends** and **Variables vs Outputs**\u2014these are common areas where questions can be tricky.",
+   "kind": "post",
+   "id": "1uz9shk",
+   "post_id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "post_score": 45,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "text": "The exam was not so hard, but a little tricky",
+   "kind": "post",
+   "id": "1unbwpx",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "In most situations I correctly pick the correct answer when it is down to the two possible options but either change the answer or mis read the question to in turn answering the question wrong.",
+   "kind": "comment",
+   "id": "o7idmf7",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "This is where I think it also gets tricky for my brain when it comes to HashiCorp Terraform, unfortunately its not disability friendly.",
+   "kind": "comment",
+   "id": "o7idmf7",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I took the 004 exam today, I thought it was straight-forward and not too difficult or tricky.",
+   "kind": "comment",
+   "id": "oahkkvu",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 3,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "text": "Please be careful, the exam has some tricky questions , i went very confident reading comments like OP's, the reality is different, you really need to grasp Terraform concepts a little deeper than people would like you to think.",
+   "kind": "comment",
+   "id": "o2nsmt4",
+   "post_id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 3,
+   "post_score": 13,
+   "created": "2026-01-30",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  },
+  {
+   "text": "Tricky for me when they were asking about some features I ve never heard of even if I did the official tutorial or went through Bryan exam questions on udemy.",
+   "kind": "comment",
+   "id": "o2oiu28",
+   "post_id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 2,
+   "post_score": 13,
+   "created": "2026-01-30",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  }
+ ],
+ "Flag and review": [
+  {
+   "text": "Then use practice questions to find gaps and go back to the docs for anything you miss.",
+   "kind": "comment",
+   "id": "19rg6sphjdz7n",
+   "post_id": "1xanya1",
+   "title": "Associate 004",
+   "score": 1,
+   "post_score": 7,
+   "created": "2026-10-21",
+   "url": "https://www.reddit.com/r/terraform/comments/1xanya1/"
+  }
+ ],
+ "Online proctoring / Certiverse": [
+  {
+   "text": "\\- Do the pre-flight check for the online proctoring well in advance",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* No Lab: It\u2019s still all proctored multiple-choice, but the questions feel more \"hands-on\" (e.g., \"Given this block of code, what happens if you run X?\").",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Is it true that the exam is administered through Certiverse and doesn't need to be scheduled?",
+   "kind": "post",
+   "id": "1uf3stt",
+   "post_id": "1uf3stt",
+   "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-06-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1uf3stt/"
+  },
+  {
+   "text": "I registered through certiverse and choose time that was available.",
+   "kind": "comment",
+   "id": "otornlz",
+   "post_id": "1uf3stt",
+   "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-06-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1uf3stt/"
+  }
+ ],
+ "Test centre / in-person": [
+  {
+   "text": "What is not useful is that Hashicorp exams does not have test centres to attend to complete the exam nor allow you to have a peice of paper and pencil during the exam.",
+   "kind": "comment",
+   "id": "o7idmf7",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  }
+ ],
+ "Result delay / Credly badge": [
+  {
+   "text": "\\[Certificate\\][https://www.credly.com/badges/10f58fd5-3dac-4243-a788-983c7f05f312/public\\_url](https://www.credly.com/badges/10f58fd5-3dac-4243-a788-983c7f05f312/public_url))",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "If this happens to you, **don't panic.** Support confirmed my submission was fine, and I got my results in 24 hours.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "Just passed the 004 Associate exam, it says likely within 48 hours I\u2019ll get my feeds.",
+   "kind": "post",
+   "id": "1v6gdx8",
+   "post_id": "1v6gdx8",
+   "title": "How long did it take to receive your 004 Certificate and Credly badge?",
+   "score": 0,
+   "post_score": 0,
+   "created": "2026-07-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1v6gdx8/"
+  },
+  {
+   "text": "Free Code Camp has a good 7 hour vid on the basics for prepping for 003 most of which still applies here but Udemy has some good courses on 004 tailored exam prep which is probably better but costs money.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  }
+ ],
+ "Retake / fail": [
+  {
+   "text": "I took both the 003 and 004 exams twice and failed both of them.",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  }
+ ],
+ "Price / voucher / discount": [
+  {
+   "text": "I had a couple of free days and a birthday voucher, so the whole thing cost me very little.",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "Wanted to know does hasicorp provides vouchers like AWS gives vouchers to write exams if yes how it's possible to get one and if no can i get zeal vora terraform Course at a discount it's like 1200\u20b9 for me.",
+   "kind": "post",
+   "id": "1w76nda",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  },
+  {
+   "text": "plz don't judge coz I just wanted to know if it's possible if not I will take the course and write it at full price",
+   "kind": "post",
+   "id": "1w76nda",
+   "post_id": "1w76nda",
+   "title": "Terraform 004",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1w76nda/"
+  },
+  {
+   "text": "Good afternoon, I\u2019ve recently been looking for discounts or vouchers to take the exam; are there any available?",
+   "kind": "post",
+   "id": "1uttwj0",
+   "post_id": "1uttwj0",
+   "title": "Is there any vouchers or discount for terraform 004?",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-07-11",
+   "url": "https://www.reddit.com/r/terraform/comments/1uttwj0/"
+  },
+  {
+   "text": "P.S.: In case it helps, I\u2019m a student (underage).",
+   "kind": "post",
+   "id": "1uttwj0",
+   "post_id": "1uttwj0",
+   "title": "Is there any vouchers or discount for terraform 004?",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-07-11",
+   "url": "https://www.reddit.com/r/terraform/comments/1uttwj0/"
+  },
+  {
+   "text": "Hey everyone, I\u2019m a broke college student trying to get certified in Terraform Associate (TA\u2011004).",
+   "kind": "post",
+   "id": "1ue8l0w",
+   "post_id": "1ue8l0w",
+   "title": "Any student discounts or vouchers for Terraform Associate 004 exam?",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-06-24",
+   "url": "https://www.reddit.com/r/terraform/comments/1ue8l0w/"
+  },
+  {
+   "text": "Does anybody have their exam voucher ?",
+   "kind": "comment",
+   "id": "o6eoa68",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-02-20",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Does anybody have their exam voucher ?",
+   "kind": "comment",
+   "id": "o2g8zti",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-01-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Happy to provide links/coupons if you want - I try not to spam my content here and would rather provide useful commentary where needed.",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Text-based teaching materials force the students to slow down so that they can really comprehend and chunk the materials being studied.",
+   "kind": "comment",
+   "id": "o7grosu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Any free vouchers available for this?",
+   "kind": "comment",
+   "id": "ovp40wx",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 2,
+   "post_score": 16,
+   "created": "2026-07-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "I love helping celebrate students' achievements.",
+   "kind": "comment",
+   "id": "oxiz82d",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 3,
+   "post_score": 8,
+   "created": "2026-07-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  }
+ ],
+ "Study duration": [
+  {
+   "text": "I had experience with Terraform 6-9 months",
+   "kind": "post",
+   "id": "1unbwpx",
+   "post_id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "text": "it took me about 3 weeks and 3 days in practice exams .",
+   "kind": "post",
+   "id": "1uw5uaj",
+   "post_id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 8,
+   "post_score": 8,
+   "created": "2026-07-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "text": "With that said , is Zeal Voras course still the gold standard + note taking such that It could be taken in two weeks?",
+   "kind": "post",
+   "id": "1s3kow0",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 4,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "I took 1.5 months to prepare and pass the exam.",
+   "kind": "comment",
+   "id": "paew6vh",
+   "post_id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 2,
+   "post_score": 19,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "text": "I got the cert a couple weeks back, exam wasn't too bad, but I have 2 years of Terraform experience from work.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "3 day free trial you can cram and use up, if you'd like.",
+   "kind": "comment",
+   "id": "ov1xi3w",
+   "post_id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 1,
+   "post_score": 13,
+   "created": "2026-07-02",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "text": "Two weeks is doable if you already use TF daily.",
+   "kind": "comment",
+   "id": "och3hkv",
+   "post_id": "1s3kow0",
+   "title": "Planning to take the Terraform Associate Exam - questions..",
+   "score": 2,
+   "post_score": 4,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1s3kow0/"
+  },
+  {
+   "text": "I prepared for about 4 weeks having never touched terraform before.",
+   "kind": "comment",
+   "id": "p2o1dos",
+   "post_id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-08-09",
+   "url": "https://www.reddit.com/r/terraform/comments/1v2l41p/"
+  },
+  {
+   "text": "Watch Bryan Kraussen Udemy, I did gave my exam today with 6 days of udemy course, and I passed.",
+   "kind": "comment",
+   "id": "phqxm5k",
+   "post_id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-10-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1v2l41p/"
+  },
+  {
+   "text": "I\u2019ve been using Terraform at work for about 6 months\u2014fixing modules and building projects\u2014but I\u2019ve noticed the exam hits on those 'fundamental' details we sometimes skip in daily tasks.",
+   "kind": "comment",
+   "id": "o82b4xn",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-03-01",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  }
+ ],
+ "Practice percentage": [
+  {
+   "text": "\\- Practice tests on Udemy to find weak spots, then going back to the docs for every mistake",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "\\- I decided to book the exam after the practice tests started going well",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "* Practice Tests: \\* Bryan Krausen (Udemy): Still the gold standard, but make sure you get his specific 004 updated course.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "If you\u2019ve worked with TF practically for a few months, you\u2019re likely 70% of the way there.",
+   "kind": "post",
+   "id": "1r579o8",
+   "post_id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "post_score": 48,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "text": "Using Bryan Krausen 003 and 004 practice exams and course materials",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Gone over everything that I needed to work on following the 003 exam and passing the practice exams for the 004, even retaking some of them.",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "as Bryan 004 course content is not available yet apart from the practice exams.",
+   "kind": "comment",
+   "id": "o0ev9z9",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 2,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "What percentage where you getting on Bryans 004 practice exams before you took this exam?",
+   "kind": "comment",
+   "id": "o0ev9z9",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 2,
+   "post_score": 94,
+   "created": "2026-01-19",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Also bought the super popular practice tests on udemy from whoever that guy is, I think he was mentioned in another comment.",
+   "kind": "comment",
+   "id": "o7g7pfu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 5,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Here's an example of what I mean (this is a question straight from my practice exam course):",
+   "kind": "comment",
+   "id": "o7i777u",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 3,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Pairing that with a few practice exams like you did seems like a solid approach.",
+   "kind": "comment",
+   "id": "odnwy7w",
+   "post_id": "1s8ksvt",
+   "title": "Passed Terraform Associate 004",
+   "score": 2,
+   "post_score": 21,
+   "created": "2026-04-01",
+   "url": "https://www.reddit.com/r/terraform/comments/1s8ksvt/"
+  },
+  {
+   "text": "The practice exams I did were similar to the actual test.",
+   "kind": "comment",
+   "id": "oahkkvu",
+   "post_id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 3,
+   "post_score": 20,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  }
+ ],
+ "No numeric score / section result": [
+  {
+   "text": "I had my test completed in 30 minutes with all sections in green(meets expectations)",
+   "kind": "comment",
+   "id": "o8s9kpj",
+   "post_id": "1rf5d2g",
+   "title": "HashiCorp Terraform 004 exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-03-05",
+   "url": "https://www.reddit.com/r/terraform/comments/1rf5d2g/"
+  }
+ ],
+ "003 vs 004 transition": [
+  {
+   "text": "I just wrapped up the new Terraform Associate 004 exam (which officially replaced the 003 version in Jan 2026).",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "If you\u2019ve been studying 003 materials, you\u2019ll be fine on the basics, but there are a few \"004-specific\" curveballs you need to be ready for.",
+   "kind": "post",
+   "id": "1qfomqq",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "post_score": 94,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "I took both the 003 and 004 exams twice and failed both of them.",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Using Bryan Krausen 003 and 004 practice exams and course materials",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "Gone over everything that I needed to work on following the 003 exam and passing the practice exams for the 004, even retaking some of them.",
+   "kind": "post",
+   "id": "1rex8pu",
+   "post_id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "post_score": 16,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "text": "I was preparing for Terraform 003 when I saw that Terraform 004 would be released soon.",
+   "kind": "post",
+   "id": "1qlhaqt",
+   "post_id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 13,
+   "post_score": 13,
+   "created": "2026-01-24",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  },
+  {
+   "text": "I\u2019ve been on 003 stuff mostly and this makes it clear what I need to update.",
+   "kind": "comment",
+   "id": "o53p9d6",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-02-13",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "I was fully prepared for 003 but now I don\u2019t feel confident enough to take the exam.",
+   "kind": "comment",
+   "id": "o085h4x",
+   "post_id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 1,
+   "post_score": 94,
+   "created": "2026-01-18",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "text": "Free Code Camp has a good 7 hour vid on the basics for prepping for 003 most of which still applies here but Udemy has some good courses on 004 tailored exam prep which is probably better but costs money.",
+   "kind": "comment",
+   "id": "o3xagfx",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 1,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "I was doing the Preparation for the 003 because I bought it previously.",
+   "kind": "comment",
+   "id": "otppd0p",
+   "post_id": "1uf3stt",
+   "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-06-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1uf3stt/"
+  },
+  {
+   "text": "I'm in the same boat and decided to go ahead with 003 (taking the test on Sunday).",
+   "kind": "comment",
+   "id": "ntkiykd",
+   "post_id": "1pho01r",
+   "title": "better to take 003 than 004?",
+   "score": 2,
+   "post_score": 1,
+   "created": "2025-12-12",
+   "url": "https://www.reddit.com/r/terraform/comments/1pho01r/"
+  },
+  {
+   "text": "From what I can tell, there\u2019s not much of a difference between 003 and 004.",
+   "kind": "comment",
+   "id": "nt0cima",
+   "post_id": "1pho01r",
+   "title": "better to take 003 than 004?",
+   "score": 1,
+   "post_score": 1,
+   "created": "2025-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1pho01r/"
+  }
+ ],
+ "ESL / extra time": [
+  {
+   "text": "\\- If English is not your first language, you can request +30 extra minutes on top of the standard 60 when you register for the exam",
+   "kind": "post",
+   "id": "1y8jpx0",
+   "post_id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "post_score": 141,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "text": "Hi!I\u2019m planning to take the exam soon, and English isn\u2019t my first language.",
+   "kind": "post",
+   "id": "1xhhwz7",
+   "post_id": "1xhhwz7",
+   "title": "Q: Associate 004 Exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-10-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1xhhwz7/"
+  },
+  {
+   "text": "Do you know whether extra time is available for non-native English speakers?",
+   "kind": "post",
+   "id": "1xhhwz7",
+   "post_id": "1xhhwz7",
+   "title": "Q: Associate 004 Exam",
+   "score": 1,
+   "post_score": 1,
+   "created": "2026-10-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1xhhwz7/"
+  }
+ ],
+ "Scheduling / slot availability": [
+  {
+   "text": "I am scheduled to take the Terraform Associate 004 exam and I am currently looking for learning materials I can use.",
+   "kind": "post",
+   "id": "1qxe20p",
+   "post_id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 14,
+   "post_score": 14,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "text": "Is it true that the exam is administered through Certiverse and doesn't need to be scheduled?",
+   "kind": "post",
+   "id": "1uf3stt",
+   "post_id": "1uf3stt",
+   "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation",
+   "score": 2,
+   "post_score": 2,
+   "created": "2026-06-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1uf3stt/"
+  },
+  {
+   "text": "Go ahead and schedule it; otherwise, you'll become more anxious.",
+   "kind": "comment",
+   "id": "19tsgq2epi7pd",
+   "post_id": "1yfjg6j",
+   "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams",
+   "score": 3,
+   "post_score": 0,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/terraform/comments/1yfjg6j/"
+  },
+  {
+   "text": "I registered through certiverse and choose time that was available.",
+   "kind": "comment",
+   "id": "otornlz",
+   "post_id": "1uf3stt",
+   "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation",
+   "score": 1,
+   "post_score": 2,
+   "created": "2026-06-25",
+   "url": "https://www.reddit.com/r/terraform/comments/1uf3stt/"
+  }
+ ]
+}

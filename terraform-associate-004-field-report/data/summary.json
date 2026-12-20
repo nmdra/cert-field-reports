@@ -1,0 +1,628 @@
+{
+ "posts": 33,
+ "posts_with_text": 33,
+ "threads_with_comments": 32,
+ "comments": 312,
+ "dates": [
+  1765227211,
+  1796690207
+ ],
+ "date_range": [
+  "2025-12-08",
+  "2026-12-08"
+ ],
+ "median_post_score": 6,
+ "median_post_comments": 5,
+ "versions": {
+  "threads_mentioning_004": 33,
+  "threads_mentioning_003": 7,
+  "threads_mentioning_both": 7
+ },
+ "resources_docs": {
+  "Udemy / other courses": 24,
+  "Practice exams (generic)": 21,
+  "HashiCorp learning path / docs": 18,
+  "Hands-on labs / projects": 17,
+  "Bryan Krausen": 16,
+  "HCP Terraform / Terraform Cloud": 11,
+  "Own notes / cheat sheets": 9,
+  "Zeal Vora": 8,
+  "AI assistant": 6,
+  "Books": 6,
+  "YouTube / videos": 6,
+  "Dumps / question-bank sites": 5,
+  "KodeKloud": 3
+ },
+ "resources_mentions": {
+  "Udemy / other courses": 106,
+  "Practice exams (generic)": 74,
+  "Hands-on labs / projects": 45,
+  "HashiCorp learning path / docs": 32,
+  "Bryan Krausen": 29,
+  "HCP Terraform / Terraform Cloud": 23,
+  "Books": 18,
+  "Own notes / cheat sheets": 17,
+  "Zeal Vora": 17,
+  "AI assistant": 11,
+  "Dumps / question-bank sites": 8,
+  "YouTube / videos": 7,
+  "KodeKloud": 3
+ },
+ "topics_docs": {
+  "State / locking": 18,
+  "Modules": 12,
+  "HCP Terraform / Cloud": 11,
+  "CLI commands": 10,
+  "Providers / versions": 10,
+  "Variables / outputs": 10,
+  "Lifecycle / depends_on": 7,
+  "Backends": 6,
+  "Import / moved / refactor": 6,
+  "Secrets / ephemeral": 6,
+  "Workspaces": 6,
+  "HCL / expressions / data sources": 5,
+  "IaC concepts": 5,
+  "Testing / validate": 4,
+  "Projects / variable sets / drift": 3,
+  "Check blocks / conditions": 2,
+  "Dependency / graph": 2,
+  "Functions": 2,
+  "Plan review": 2,
+  "Registry": 2,
+  "Sentinel / policy": 2,
+  "Terraform vs OpenTofu": 2,
+  "for_each / count": 2,
+  "Provisioners": 0
+ },
+ "topics_mentions": {
+  "State / locking": 75,
+  "Variables / outputs": 74,
+  "Modules": 30,
+  "Secrets / ephemeral": 27,
+  "HCP Terraform / Cloud": 23,
+  "Providers / versions": 23,
+  "CLI commands": 20,
+  "Import / moved / refactor": 16,
+  "Check blocks / conditions": 10,
+  "Lifecycle / depends_on": 10,
+  "Backends": 9,
+  "Workspaces": 9,
+  "IaC concepts": 7,
+  "HCL / expressions / data sources": 6,
+  "Functions": 5,
+  "Projects / variable sets / drift": 5,
+  "Sentinel / policy": 4,
+  "Testing / validate": 4,
+  "for_each / count": 4,
+  "Plan review": 3,
+  "Dependency / graph": 2,
+  "Registry": 2,
+  "Terraform vs OpenTofu": 2,
+  "Provisioners": 0
+ },
+ "logistics_docs": {
+  "Practice percentage": 21,
+  "Study duration": 11,
+  "Price / voucher / discount": 10,
+  "003 vs 004 transition": 8,
+  "Question wording / long stems": 8,
+  "Result delay / Credly badge": 4,
+  "No numeric score / section result": 3,
+  "Online proctoring / Certiverse": 3,
+  "Retake / fail": 3,
+  "Scheduling / slot availability": 3,
+  "ESL / extra time": 2,
+  "Flag and review": 2,
+  "Test centre / in-person": 1,
+  "Time management / 60 minutes": 1
+ },
+ "logistics_mentions": {
+  "Practice percentage": 80,
+  "Price / voucher / discount": 36,
+  "003 vs 004 transition": 21,
+  "Study duration": 16,
+  "Question wording / long stems": 11,
+  "Result delay / Credly badge": 11,
+  "Scheduling / slot availability": 6,
+  "ESL / extra time": 5,
+  "Retake / fail": 5,
+  "No numeric score / section result": 4,
+  "Online proctoring / Certiverse": 4,
+  "Flag and review": 2,
+  "Time management / 60 minutes": 2,
+  "Test centre / in-person": 1
+ },
+ "duration_buckets": {
+  "<=2 weeks": 1,
+  "3-6 weeks": 4,
+  "2-3 months": 2,
+  "4+ months": 0
+ },
+ "duration_threads": 7,
+ "duration_reports": [
+  {
+   "id": "1wimry3",
+   "title": "Passed TA-004!",
+   "raw": "1.5 months",
+   "days": 45.7,
+   "bucket": "2-3 months",
+   "text": "I took 1.5 months to prepare and pass the exam."
+  },
+  {
+   "id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "raw": "4 weeks",
+   "days": 28.0,
+   "bucket": "3-6 weeks",
+   "text": "I prepared for about 4 weeks having never touched terraform before."
+  },
+  {
+   "id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "raw": "3 weeks",
+   "days": 21.0,
+   "bucket": "3-6 weeks",
+   "text": "it took me about 3 weeks and 3 days in practice exams ."
+  },
+  {
+   "id": "1uf3stt",
+   "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation",
+   "raw": "two months",
+   "days": 60.9,
+   "bucket": "2-3 months",
+   "text": "I prepared about two months, because the topic was new for my."
+  },
+  {
+   "id": "1ue8l0w",
+   "title": "Any student discounts or vouchers for Terraform Associate 004 exam?",
+   "raw": "three weeks",
+   "days": 21.0,
+   "bucket": "3-6 weeks",
+   "text": "I studied for about three weeks, finished Bryan Krausen\u2019s course in the first week, then focused on practice exams after that."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "raw": "3 days",
+   "days": 3.0,
+   "bucket": "<=2 weeks",
+   "text": "Just do it, took me 3 days of studying to pass it."
+  },
+  {
+   "id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "raw": "few weeks",
+   "days": 21.0,
+   "bucket": "3-6 weeks",
+   "text": "After basically speed running all of that in a few weeks, the test was super easy."
+  }
+ ],
+ "practice_percent_mentions": {
+  "70": 1,
+  "75": 1,
+  "80": 3,
+  "85": 2,
+  "90": 1,
+  "96": 1
+ },
+ "practice_percent_buckets": {
+  "<60%": 0,
+  "60-69%": 0,
+  "70-79%": 2,
+  "80-89%": 5,
+  "90-100%": 2
+ },
+ "practice_reports": [
+  {
+   "id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "value": 90.0,
+   "bucket": "90-100%",
+   "text": "I rinsed and repeated until I was getting 90%+ on practice exams."
+  },
+  {
+   "id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "value": 96.0,
+   "bucket": "90-100%",
+   "text": "My practice tests were 96% ( +1 plus 6 tests)."
+  },
+  {
+   "id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "value": 85.0,
+   "bucket": "80-89%",
+   "text": "I've done the KodeKloud course and the practice exams from Krausen on Udemy, hitting 80-85% on them, would that do?"
+  },
+  {
+   "id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "value": 80.0,
+   "bucket": "80-89%",
+   "text": "bryan krausen on udemy, the real test was even easier for me, do all the tests, try to score at least 80%"
+  },
+  {
+   "id": "1te9l1b",
+   "title": "Hashicorp Terraform Associate (004) - Bryan Krausen's past papers?",
+   "value": 85.0,
+   "bucket": "80-89%",
+   "text": "If you're consistently scoring in the 85%+ range on his papers, you should be in a great spot for the real 004 exam."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 80.0,
+   "bucket": "80-89%",
+   "text": "If you're hitting 80% consistently you're more than ready."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 70.0,
+   "bucket": "70-79%",
+   "text": "I was scoring around 70% on his tests and still passed comfortably."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 80.0,
+   "bucket": "80-89%",
+   "text": "If you average above 80% you should pass with flying colors !"
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 75.0,
+   "bucket": "70-79%",
+   "text": "If you\u2019re getting over 75% on practice tests consistently then you will be fine."
+  }
+ ],
+ "practice_evidence": [
+  {
+   "id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "value": 90.0,
+   "bucket": "90-100%",
+   "text": "I rinsed and repeated until I was getting 90%+ on practice exams."
+  },
+  {
+   "id": "1v2l41p",
+   "title": "Terraform Associate 004 - exam prep",
+   "value": 96.0,
+   "bucket": "90-100%",
+   "text": "My practice tests were 96% ( +1 plus 6 tests)."
+  },
+  {
+   "id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "value": 85.0,
+   "bucket": "80-89%",
+   "text": "I've done the KodeKloud course and the practice exams from Krausen on Udemy, hitting 80-85% on them, would that do?"
+  },
+  {
+   "id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "value": 80.0,
+   "bucket": "80-89%",
+   "text": "bryan krausen on udemy, the real test was even easier for me, do all the tests, try to score at least 80%"
+  },
+  {
+   "id": "1te9l1b",
+   "title": "Hashicorp Terraform Associate (004) - Bryan Krausen's past papers?",
+   "value": 85.0,
+   "bucket": "80-89%",
+   "text": "If you're consistently scoring in the 85%+ range on his papers, you should be in a great spot for the real 004 exam."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 80.0,
+   "bucket": "80-89%",
+   "text": "If you're hitting 80% consistently you're more than ready."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 70.0,
+   "bucket": "70-79%",
+   "text": "I was scoring around 70% on his tests and still passed comfortably."
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 80.0,
+   "bucket": "80-89%",
+   "text": "If you average above 80% you should pass with flying colors !"
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "value": 75.0,
+   "bucket": "70-79%",
+   "text": "If you\u2019re getting over 75% on practice tests consistently then you will be fine."
+  }
+ ],
+ "money_evidence": [
+  {
+   "id": "1t6kvpr",
+   "amount": 70.5,
+   "currency": "USD",
+   "text": "ou wait and do a cloud cert first, you're delaying by months for minimal benefit. 4. At $70.50 it's the best value cert in DevOps. Compare that to $100-$150 for cloud foundational cert"
+  },
+  {
+   "id": "1t6kvpr",
+   "amount": 100.0,
+   "currency": "USD",
+   "text": "s for minimal benefit. 4. At $70.50 it's the best value cert in DevOps. Compare that to $100-$150 for cloud foundational certs that test much less practical knowledge. One sugge"
+  },
+  {
+   "id": "1t6kvpr",
+   "amount": 150.0,
+   "currency": "USD",
+   "text": "minimal benefit. 4. At $70.50 it's the best value cert in DevOps. Compare that to $100-$150 for cloud foundational certs that test much less practical knowledge. One suggestion"
+  },
+  {
+   "id": "1t6kvpr",
+   "amount": 100.0,
+   "currency": "USD",
+   "text": "onuses when the partner requirements changed, \"Get these specific certs and get and extra $100\" Yeah, you have the right mindset. It's not just this industry, either. Universities and"
+  }
+ ],
+ "scores": {},
+ "score_count": 0,
+ "score_median": null,
+ "score_mean": null,
+ "score_evidence": [],
+ "title_claims": {
+  "posts_with_pass_in_title": 9,
+  "posts_with_fail_in_title": 1,
+  "posts_with_retake_in_title": 0,
+  "posts_with_004_in_title": 29,
+  "posts_with_003_in_title": 1,
+  "posts_with_score_in_title": 0
+ },
+ "top_posts": [
+  {
+   "id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "comments": 24,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "comments": 5,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "comments": 20,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "comments": 11,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "id": "1s8ksvt",
+   "title": "Passed Terraform Associate 004",
+   "score": 21,
+   "comments": 10,
+   "created": "2026-03-31",
+   "url": "https://www.reddit.com/r/terraform/comments/1s8ksvt/"
+  },
+  {
+   "id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "comments": 9,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 19,
+   "comments": 4,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "comments": 29,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 16,
+   "comments": 11,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 14,
+   "comments": 9,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 13,
+   "comments": 8,
+   "created": "2026-06-23",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 13,
+   "comments": 5,
+   "created": "2026-01-24",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  },
+  {
+   "id": "1qp84l4",
+   "title": "Course recommendations for the Terraform Associate Exam 004",
+   "score": 9,
+   "comments": 3,
+   "created": "2026-01-28",
+   "url": "https://www.reddit.com/r/terraform/comments/1qp84l4/"
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 8,
+   "comments": 12,
+   "created": "2026-03-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 8,
+   "comments": 8,
+   "created": "2026-07-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  }
+ ],
+ "top_threads": [
+  {
+   "id": "1y8jpx0",
+   "title": "Passed Terraform Associate (004), sharing how I prepared",
+   "score": 141,
+   "comments": 24,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/terraform/comments/1y8jpx0/"
+  },
+  {
+   "id": "1qfomqq",
+   "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways",
+   "score": 94,
+   "comments": 5,
+   "created": "2026-01-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1qfomqq/"
+  },
+  {
+   "id": "1r579o8",
+   "title": "Passed Terraform Associate (004) - some honest thoughts",
+   "score": 48,
+   "comments": 20,
+   "created": "2026-02-15",
+   "url": "https://www.reddit.com/r/terraform/comments/1r579o8/"
+  },
+  {
+   "id": "1rex8pu",
+   "title": "Failed exam twice - Terraform Associate",
+   "score": 16,
+   "comments": 29,
+   "created": "2026-02-26",
+   "url": "https://www.reddit.com/r/terraform/comments/1rex8pu/"
+  },
+  {
+   "id": "1uz9shk",
+   "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used",
+   "score": 45,
+   "comments": 11,
+   "created": "2026-07-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1uz9shk/"
+  },
+  {
+   "id": "1s8ksvt",
+   "title": "Passed Terraform Associate 004",
+   "score": 21,
+   "comments": 10,
+   "created": "2026-03-31",
+   "url": "https://www.reddit.com/r/terraform/comments/1s8ksvt/"
+  },
+  {
+   "id": "1unbwpx",
+   "title": "Cleared Terraform Certification",
+   "score": 16,
+   "comments": 11,
+   "created": "2026-07-04",
+   "url": "https://www.reddit.com/r/terraform/comments/1unbwpx/"
+  },
+  {
+   "id": "1rtxp0e",
+   "title": "24 hours until my Terraform Associate 004 exam",
+   "score": 20,
+   "comments": 9,
+   "created": "2026-03-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1rtxp0e/"
+  },
+  {
+   "id": "1rm9rz2",
+   "title": "Terraform Associate 004 Guidance",
+   "score": 8,
+   "comments": 12,
+   "created": "2026-03-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1rm9rz2/"
+  },
+  {
+   "id": "1qxe20p",
+   "title": "Terraform Associate 004",
+   "score": 14,
+   "comments": 9,
+   "created": "2026-02-06",
+   "url": "https://www.reddit.com/r/terraform/comments/1qxe20p/"
+  },
+  {
+   "id": "1udt01o",
+   "title": "HashiCorp Certified: Terraform Associate 004",
+   "score": 13,
+   "comments": 8,
+   "created": "2026-06-23",
+   "url": "https://www.reddit.com/r/terraform/comments/1udt01o/"
+  },
+  {
+   "id": "1wimry3",
+   "title": "Passed TA-004!",
+   "score": 19,
+   "comments": 4,
+   "created": "2026-09-17",
+   "url": "https://www.reddit.com/r/terraform/comments/1wimry3/"
+  },
+  {
+   "id": "1uw5uaj",
+   "title": "HCTA0-004 Pass!",
+   "score": 8,
+   "comments": 8,
+   "created": "2026-07-14",
+   "url": "https://www.reddit.com/r/terraform/comments/1uw5uaj/"
+  },
+  {
+   "id": "1qlhaqt",
+   "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone.",
+   "score": 13,
+   "comments": 5,
+   "created": "2026-01-24",
+   "url": "https://www.reddit.com/r/terraform/comments/1qlhaqt/"
+  },
+  {
+   "id": "1t6kvpr",
+   "title": "Terraform Associate 004",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-05-07",
+   "url": "https://www.reddit.com/r/terraform/comments/1t6kvpr/"
+  }
+ ]
+}

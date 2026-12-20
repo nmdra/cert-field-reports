@@ -1,0 +1,109 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A four-week plan, a daily study loop, and the triggers for booking or waiting.},
+ contents={7\quad The four weeks\\ 8\quad Decision triggers\\ 9\quad Exam-day checklist\\ 10\quad Result reporting}}
+
+\section{The four weeks}\label{sec:plan}
+
+The sample ranges from one commenter who passed after 3 days to a complete beginner who prepared for about 4 weeks, and others who took 2 to 3 months. The month below sits between those cases. It assumes 8 to 12 hours a week and a free-tier cloud account, with the exam booked for the end of week 4. If you already use Terraform daily, compress weeks 2 and 3; if the topic is new, allow 2 to 3 months.
+
+\begin{manualtable}[caption={Four-week plan for version 004},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+Week & Work & Done when\\\midrule
+1 & Workflow and commands. Build and destroy a small stack with init, plan, apply. Rebuild it with variables and outputs. & You can say what state records and what each command writes.\\
+2 & State and modules. Move state to a remote backend with locking. Write one module and call it twice. & Inputs are passed explicitly; you can show a lock and say where secrets sit in state.\\
+3 & The 004 additions: check blocks, pre/postconditions, ephemeral values, and moved blocks. Then HCP Terraform Projects, variable sets, and drift detection. & You can write each new block and explain Projects versus workspaces.\\
+4 & Practice sets from two vendors. Review every miss in writing. No new material in the last three days. & Two timed sets at 80\%+ from different vendors, with every missed answer explained.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily loop}
+
+The smallest useful day fits in about 90 minutes. It follows the loop described by pass reports: read, build, test, then write up the misses.
+
+\begin{enumerate}
+\item \textbf{Docs, 30 minutes.} Read the day's objective in the official exam guide or 004 learning path. One pass author calls the official docs the source of truth for exam phrasing.
+\item \textbf{Terminal, 45 minutes.} Write a small configuration from a blank file, not a copied example. Building modules, variables versus locals, a remote backend, import, and lifecycle rules yourself was central to one pass author's routine. Replies to the failing author make the same point.
+\item \textbf{Questions, 20.} Take a timed mixed set. On the weekend, replace this with one full practice exam; one commenter took one exam every weekend in 30 to 40 minutes, then reviewed every mistake before taking the rest.
+\item \textbf{Miss log, 15 minutes.} For each wrong answer, write why the chosen option is wrong and why the right one is right. One pass author went back to the docs for every missed practice question; another described hammering weak areas between full tests.
+\end{enumerate}
+
+\subsection{Adjusting the pace}
+
+\begin{manualtable}[caption={Adjusting the four-week plan},label=tab:pace]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Starting point & Adjustment\\\midrule
+Using Terraform daily & Run weeks 1 to 3 faster and spend the time on HCP Terraform and the 004 additions. One commenter says two weeks is doable if you already use Terraform daily; another says regular users may not need an in-depth course.\\
+New to Terraform & Keep all four weeks and allow 2 to 3 months if needed. One complete beginner prepared for about 4 weeks; another took about 2 months because the topic was new.\\
+Exam booked under 2 weeks away & Do not rely on a crash pass. Short runs exist, including one commenter who passed after 3 days and another after 6 days of a course, but the common report is 3 to 6 weeks. Move the date if the practice checkpoint is not met.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section{Decision triggers}\label{sec:triggers}
+
+Most questions reduce to one phrase and one feature. Table~\ref{tab:triggers} is the short list from the posts and the most discussed services.
+
+\begin{manualtable}[caption={Question phrase to answer},label=tab:triggers]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+Replace without downtime & create\_before\_destroy, and check the graph order first\\
+Dependency Terraform cannot see & depends\_on\\
+Fail the apply on a condition & Precondition, postcondition, or a check block for a warning\\
+Secret must not reach state & Ephemeral value, or a write-only argument\\
+Rename without destroy & moved block, then confirm the plan moves and does not replace\\
+Which value wins & Precedence: environment, terraform.tfvars, *.auto.tfvars, command line\\
+Share state with a team & Remote backend with locking, or HCP Terraform workspaces\\
+Separate environments & Separate directories and states, not workspaces, when blast radius matters\\
+Group workspaces & HCP Terraform projects\\
+Pin a provider version & required\_providers with a pessimistic constraint and the lock file\\
+Existing resource under management & import, then check the plan for unwanted changes\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{Ready to book?}
+
+The sample's practice thresholds cluster at 80\% and above: five of nine statements sit in the 80--89\% bucket, and two in 90--100\%. One commenter calls 85\%+ a great spot, another says 80\%+ is ready, and one says 75\%+ consistently was enough. Treat the numbers as signs, not a guarantee. One failing author had passed the 004 practice exams, and one commenter warns that memorising repeated questions is not enough.
+
+Book when all four are true:
+\begin{itemize}
+\item Two recent timed sets from different vendors are at 80\% or better, and you can explain every miss in writing.
+\item You can build a small module and a remote-state exercise without notes, then explain why the wrong answers are wrong. One commenter's booking test was exactly this.
+\item You can describe HCP Terraform Projects, variable sets, and drift detection. One candidate who used Terraform at work said practice questions on HCP Terraform were where they struggled because they did not use it daily.
+\item You have checked the current objectives in the official exam guide.
+\end{itemize}
+
+\begin{tipbox}
+If a set is below 75\%, extend the plan rather than booking from one score. Spend the next week on the most discussed topics in the sample, state and locking (18 of 33 posts) and modules (12 of 33), then take a fresh timed set.
+\end{tipbox}
+
+\section{Exam-day checklist}\label{sec:checklist}
+
+\begin{enumerate}
+\item Ask for the 30-minute extension at registration if English is not your first language.
+\item Confirm your Certiverse slot and time.
+\item Run the proctoring system check the day before. One pass author recommends doing it the night before in case the camera, microphone, or screen share fails.
+\item Read the last line of the question first, then the options, then the full text. Many questions differ by one word such as NOT, FALSE, or select two.
+\item Count required answers before reading options on select-two questions.
+\item If two answers remain, re-read the stem before switching; the failing author lost marks by changing answers or misreading.
+\item Mark uncertain questions for review and return at the end. One pass author had plenty of time after marking several.
+\item Keep moving. One pass author says scenario questions on lifecycle logic can eat minutes if you overthink them.
+\end{enumerate}
+
+\begin{impbox}
+Reports disagree on difficulty. One pass author calls the exam very fair. Another warns that the questions are tricky and need deeper understanding.
+\end{impbox}
+
+\section{Result reporting}\label{sec:result}
+
+There is no percentage on the result page. HashiCorp marks each section as meets expectations or needs improvement, and the badge arrives through Credly. One author met expectations in six of eight sections. Another received results 24 hours after a browser crash; one post says the Credly badge is likely within 48 hours.
+
+\begin{notebox}
+There is no score, so a post that says ``passed'' tells you less than one with practice scores and study time. If the result is not a pass, use the section-level feedback to choose the next topic, then rebuild it with a small hands-on exercise before rebooking.
+\end{notebox}
+
+\clearpage

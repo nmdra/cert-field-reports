@@ -1,0 +1,127 @@
+\ManualPart{number={1}, title={The Exam},
+ deck={What version 004 asks, how the questions read, and where people lose marks.},
+ contents={1\quad The exam experience\\ 2\quad What 004 changed\\ 3\quad Question logic\\ 4\quad Topics that repeat}}
+
+\section{The exam experience}\label{sec:exam}
+
+Version 004 is an exam about knowing the tool, not about writing code under time pressure. There is no lab. Every question is a choice or a short text answer, and many describe a situation first.
+
+\begin{impbox}
+One commenter finished in about 20 minutes. Another with three years of Terraform experience finished in 30 with all sections marked meets expectations. A third marked uncertain questions for review and still found plenty of time.
+\end{impbox}
+
+\subsection{The facts}
+
+\begin{manualtable}[caption={Exam facts for version 004},label=tab:facts]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Detail\\\midrule
+Questions & 57. Multiple choice, multiple response, and fill-in-the-blank syntax\\
+Time & 60 minutes. Non-native English speakers can request 30 extra minutes when registering\\
+Format & Online proctored through Certiverse. No lab. One commenter says HashiCorp has no test centres\\
+Pass rule & No numeric score. Each section is marked meets expectations or needs improvement\\
+Result & One author met expectations in 6 of 8 sections. Another received results in 24 hours after a browser crash. A pass post says the Credly badge is likely within 48 hours\\
+Price & About 70.50 US dollars in one comment. One pass author used a birthday voucher\\
+Version & 004 replaced 003 in January 2026; one post names 8 January, another says 7 January was the last day for 003\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{Time discipline}
+
+The reports agree on one habit: answer, then move. One commenter marked uncertain questions for review and returned to them at the end. One post calls the 60 minutes ``plenty if you know the CLI commands,'' but warns that scenario questions on lifecycle logic can eat up minutes if you overthink them.
+
+The failure story in the sample is different. One author reports failing both the 003 and 004 exams and described being split between two answers: ``I correctly pick the correct answer when it is down to the two possible options but either change the answer or mis read the question to in turn answering the question wrong.''
+
+\begin{itemize}
+\item Read the last line first. It carries the verb: select two, which is false, what happens next.
+\item Count the required answers before reading the options on a select-two question.
+\item When two answers remain, re-read the stem before changing your first choice.
+\item Mark uncertain questions for review, then return to them if time allows.
+\end{itemize}
+
+\section{What version 004 changed}\label{sec:changed}
+
+Version 004 keeps the 003 basics and adds production-safety topics. The table below comes from the posts that compare the two versions, plus the ones that list what appeared on their exam.
+
+\begin{manualtable}[caption={New or heavier topics in version 004},label=tab:changed]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Topic & What the reports say\\\midrule
+Custom validation and checks & Preconditions, postconditions, and check blocks. One author calls this ``a big 004 focus'' and says questions ask how a failed check appears in output\\
+Lifecycle rules & Use create\_before\_destroy for zero-downtime replacement, and depends\_on for hidden dependencies Terraform cannot see\\
+Ephemeral values and secrets & Values not stored in state and write-only arguments. One commenter notes that marking a value sensitive does not by itself keep it out of state\\
+State refactoring & moved blocks to rename or re-nest a resource without destroying it. One author reports two moved-block questions\\
+HCP Terraform & Projects as a grouping above workspaces, variable sets, and drift detection. 004 also renamed Terraform Cloud to HCP Terraform\\
+State workflow & Import workflow, refresh-only plan versus the older refresh, drift, and what gets written to state\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Bryan Krausen, who says he helped write many of the questions, replies to one report: ``I do feel like there are more differences than what HashiCorp officially posted.'' Treat the table above as a floor, not a ceiling.
+\end{notebox}
+
+\section{Question logic}
+
+Most questions give a situation and ask for the command, the block, or the consequence. One pass author says the questions feel ``hands-on'' even though they are multiple choice, with stems such as ``Given this block of code, what happens if you run X?''
+
+Reports disagree on difficulty. One author calls the exam very fair and says ``If you know the docs, you'll know the answer.'' Another warns that the reality is different: ``you really need to grasp Terraform concepts a little deeper than people would like you to think.'' A third says many questions differ by one word (NOT, FALSE, ``select two'').
+
+\begin{itemize}
+\item \textbf{Command questions.} Which command produces this output, or what does it change in state.
+\item \textbf{Block questions.} Given this configuration, what happens on apply. Lifecycle and dependency order are common cases.
+\item \textbf{Precedence questions.} Which value wins. Variable precedence and provider version constraints appear in several reports.
+\item \textbf{Safety questions.} How to avoid a destroy, how to keep a secret out of state, and how to verify a result after apply.
+\end{itemize}
+
+\begin{tipbox}
+Do not memorise practice answers. One commenter warns that the practical scenarios matter more than memorising slides. The course author replies that wrong answers are usually legitimate commands or parameters, so ask why each option is wrong.
+\end{tipbox}
+
+\section{Topics that repeat}
+
+Figure~\ref{fig:topics} counts the 33 posts that name each topic. Topics are matched by keyword, so a post that mentions state once counts the same as one that discusses it at length.
+
+\begin{manualfigure}[type={Chart}, title={Topics named in exam reports}, label=fig:topics,
+ caption={Posts naming each topic, out of 33. Purple marks the five most common topics, teal the next group, amber the tail.}, source={r/terraform, December 2025 to December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=5.2pt, bar shift=0pt, width=0.84\linewidth, height=8.6cm,
+  enlarge y limits=0.03, xmin=0, xmax=21,
+  xlabel={posts}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=false, xmajorgrids=true,
+  grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,17},
+  yticklabels={{State / locking},{Modules},{HCP Terraform},{CLI commands},{Providers / versions},
+    {Variables / outputs},{Lifecycle / depends\_on},{Backends},{Import / moved},
+    {Secrets / ephemeral},{Workspaces},{HCL / expressions},{IaC concepts},
+    {Testing / validate},{Projects / drift},{Check blocks},{Dependency / graph}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {(18,1) (12,2) (11,3) (10,4) (10,5)};
+\addplot[fill=ChartAqua!75,draw=ChartAqua] coordinates {(10,6) (7,7) (6,8) (6,9)};
+\addplot[fill=ChartPlum!75,draw=ChartPlum] coordinates {(6,10) (6,11) (5,12) (5,13) (4,14) (3,15) (2,16) (2,17)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\subsection{What that means for study order}
+
+State first, because it appears in 18 of 33 posts and one detailed report tells readers to expect a lot on workflows, state and backends, and module behaviour. Then the command set, because several questions ask what a command does rather than what a block means. Then modules and import, which carry the state conversation into larger codebases.
+
+\begin{manualtable}[caption={Topic to study action},label=tab:study]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Topic & Study action\\\midrule
+State and locking & Build a remote backend on S3 with a lock table, then break it on purpose and read the error\\
+CLI commands & Run init, plan, apply, fmt, validate, state list, state mv, import, output, graph at least once each\\
+Modules & Write a module with two inputs and one output. Call it twice with different values\\
+Import and moved blocks & Import one existing resource, then rename it with a moved block and confirm no destroy in the plan\\
+Workspaces & Run the same code in two workspaces, then decide why that is worse than two directories\\
+Providers & Pin a provider with required\_providers and a pessimistic constraint, then read the lock file\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\clearpage

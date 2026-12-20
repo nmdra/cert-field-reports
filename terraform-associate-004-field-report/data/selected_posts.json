@@ -1,0 +1,332 @@
+[
+ {
+  "author": "albionandrew",
+  "created_utc": 1796690207,
+  "id": "1yfjg6j",
+  "link_flair_text": "Discussion",
+  "num_comments": 7,
+  "score": 0,
+  "selftext": "Hi,\n\nI've done Zeal Voras course and Bryan Krausen - Terraform Associate 004 Certification Practice Exams. \n\nDoes anyone have any thoughts as to when I'm ready based on the practice scores? \n\n  \nScores 71, 63, 73, 73, 77, 80\n\nI've never taken a terraform exam so am a little apprehensive.\n\nThanks",
+  "title": "When am I ready ? Bryan Krausen - Terraform Associate 004 Certification Practice Exams"
+ },
+ {
+  "author": "Jealous_March8651",
+  "created_utc": 1795972132,
+  "id": "1y8jpx0",
+  "link_flair_text": null,
+  "num_comments": 24,
+  "score": 141,
+  "selftext": "Hi all,\n\n\n\nI passed the Terraform Associate (004) exam yesterday and wanted to share my experience, since this sub helped me a lot while studying.\n\n\n\nBackground: developer, with RHCSA/RHCE (Ansible) and AWS SAA/DVA behind me. I had a couple of free days and a birthday voucher, so the whole thing cost me very little. Personally I found the exam fairly easy, but I already had hands-on Linux/AWS/Ansible experience, so your mileage may vary.\n\n\n\nHow I prepared:\n\n\\- Video course with slides (Bryan Krausen's course), plus the official HashiCorp docs\n\n\\- Practice tests on Udemy to find weak spots, then going back to the docs for every mistake\n\n\\- Writing small configs myself instead of only reading: modules, variables vs locals, remote backend, import, lifecycle rules\n\n\\- I decided to book the exam after the practice tests started going well\n\n\n\nTopics that took me the most time to really understand:\n\n\\- Module variable scope: child modules inherit nothing, everything is passed explicitly\n\n\\- State, locking and backends, and what actually gets written to state (secrets in plain text)\n\n\\- Ephemeral values vs sensitive vs write-only arguments\n\n\\- plan -refresh-only vs the old terraform refresh, drift and the import workflow\n\n\\- Variable precedence and version constraints (\\~>)\n\n\n\nTips:\n\n\\- If English is not your first language, you can request +30 extra minutes on top of the standard 60 when you register for the exam\n\n\\- Read each question carefully, many differ by one word (NOT, FALSE, \"select two\")\n\n\\- Know the CLI commands and what files they create, not only the HCL syntax\n\n\\- Do the pre-flight check for the online proctoring well in advance",
+  "title": "Passed Terraform Associate (004), sharing how I prepared"
+ },
+ {
+  "author": "limaunion",
+  "created_utc": 1793174025,
+  "id": "1xhhwz7",
+  "link_flair_text": "Discussion",
+  "num_comments": 0,
+  "score": 1,
+  "selftext": "Hi!I\u2019m planning to take the exam soon, and English isn\u2019t my first language. Do you know whether extra time is available for non-native English speakers? I know some other certification exams offer this accommodation.\n\nThanks!",
+  "title": "Q: Associate 004 Exam"
+ },
+ {
+  "author": "roni4486",
+  "created_utc": 1792490080,
+  "id": "1xanya1",
+  "link_flair_text": "Discussion",
+  "num_comments": 7,
+  "score": 7,
+  "selftext": "Hi\n\n  \nhow did you perp for the exam i get do Udemy and examine question and filed   \n",
+  "title": "Associate 004"
+ },
+ {
+  "author": "GingizaXTron",
+  "created_utc": 1791489135,
+  "id": "1x10vy1",
+  "link_flair_text": "Discussion",
+  "num_comments": 2,
+  "score": 3,
+  "selftext": "Hi guys, I hope you're doing great.\n\nso I'm preparing to take the Hashicorp Terraform Associate (004) and I'm trying to find any ressources that might help.\n\nsince I'm more into reading is there any books you'd recommend for this manner?\n\n  \nthanks",
+  "title": "Preparing for HTA (004)"
+ },
+ {
+  "author": "DisastrousNinja911",
+  "created_utc": 1789628794,
+  "id": "1wimry3",
+  "link_flair_text": "Announcement",
+  "num_comments": 4,
+  "score": 19,
+  "selftext": "Resources I used to pass terraform associate 004\n\n1. Zeal vora complete course also includes practice tests (Absolute best for understanding terraform concepts from scratch)\n\n2. Bryan krausen practice tests. Great for understanding how exam tests you on concepts and understanding scenario based questions)\n\n3. Terraform official documentation.(Read this before sitting for the exam as it has more to offer than these courses. Took me 2 days to go through these. Look for the links provided in the exam content section. Refer those)\n\nMy tip:\n\nFocus a bit more on HPC Terraform section. As its not something you can interact due to pricing tiers but the screenshot in the Udemy course and official docs will help you understand this). All the other sections are easy to mid depending on how you grasp it well.\n\nThat's it! Good luck to all.",
+  "title": "Passed TA-004!"
+ },
+ {
+  "author": "IntelligentTea1934",
+  "created_utc": 1788533661,
+  "id": "1w76nda",
+  "link_flair_text": "Help Wanted",
+  "num_comments": 3,
+  "score": 2,
+  "selftext": "Wanted to know does hasicorp provides vouchers like AWS gives vouchers to write exams if yes how it's possible to get one and if no can i get zeal vora terraform Course at a discount it's like 1200\u20b9 for me.\n\nplz don't judge coz I just wanted to know if it's possible if not I will take the course and write it at full price",
+  "title": "Terraform 004"
+ },
+ {
+  "author": "vaporizers123reborn",
+  "created_utc": 1785005091,
+  "id": "1v6gdx8",
+  "link_flair_text": "Discussion",
+  "num_comments": 1,
+  "score": 0,
+  "selftext": "Just passed the 004 Associate exam, it says likely within 48 hours I\u2019ll get my feeds. Do you typically  receive it sooner?",
+  "title": "How long did it take to receive your 004 Certificate and Credly badge?"
+ },
+ {
+  "author": "Born_Accident5248",
+  "created_utc": 1784646397,
+  "id": "1v2l41p",
+  "link_flair_text": "Discussion",
+  "num_comments": 3,
+  "score": 2,
+  "selftext": "I've been using HCP dev tutorials for my prep, anyone found any other training material to be more suitable or is this the best o learn from? ",
+  "title": "Terraform Associate 004 - exam prep"
+ },
+ {
+  "author": "Raghul-M01",
+  "created_utc": 1784316879,
+  "id": "1uz9shk",
+  "link_flair_text": "Discussion",
+  "num_comments": 11,
+  "score": 45,
+  "selftext": "I took the **HashiCorp Certified: Terraform Associate (004)** exam recently and I'm happy to share that I passed! \ud83c\udf89\n\nHere are the resources and tips that helped me:\n\n* I completed **Bryan Krausen's Terraform Associate course**, which does an excellent job explaining the core Terraform concepts.\n* I created my own preparation notes while studying. I've made them open source on GitHub: [**https://github.com/Raghul-M/Terraform-Associate-Certification**](https://github.com/Raghul-M/Terraform-Associate-Certification) \n\n**The repository covers:**\n\n* Terraform workflow (`init`, `plan`, `apply`, `destroy`)\n* Providers & Resources\n* Variables and `terraform.tfvars`\n* Modules (Root Module, Child Module, Inputs & Outputs)\n* State Management (`terraform.tfstate`, remote state, state locking)\n* Backends\n* HCP Terraform\n* Security & Secret Management\n* Common exam concepts questions and interview notes\n\n# Important topics to focus on:\n\n* Terraform workflow\n* State & Remote Backends\n* Providers vs Backends\n* Variables (`variables.tf`, `terraform.tfvars`, environment variables)\n* Modules (especially Inputs vs Outputs)\n* HCP Terraform\n* State commands (`terraform state list`, `show`, `rm`)\n* Security (`sensitive = true`, handling secrets)\n* `.terraform.lock.hcl` and Terraform-generated files\n* Terraform CLI commands and common flags\n\n# My preparation tips:\n\n* Don't just memorize commands understand **why** Terraform maintains a state file and how it uses it during `plan` and `apply`.\n* Practice creating small reusable modules and understand how values flow between parent and child modules.\n* Be very clear on **Providers vs Backends** and **Variables vs Outputs**\u2014these are common areas where questions can be tricky.\n* Know which files should and should not be committed to Git (`terraform.tfstate`, `.terraform/`, `.terraform.lock.hcl`, etc.).\n* If you're already familiar with Kubernetes or cloud platforms, relate Terraform concepts to real infrastructure instead of treating them as isolated exam topics.\n\nIf anyone is preparing for the Terraform Associate exam and has questions, feel free to ask. Happy to help, and I hope the notes save someone a few hours of preparation.\n\nGood luck with your exam! \ud83d\ude80",
+  "title": "Passed the HashiCorp Terraform Associate (004) Exam \u2013 Here are the exact resources and roadmap I used"
+ },
+ {
+  "author": "Salty_Nothing_5609",
+  "created_utc": 1784028095,
+  "id": "1uw5uaj",
+  "link_flair_text": "Discussion",
+  "num_comments": 8,
+  "score": 8,
+  "selftext": "ive passed the HashiCorp Terraform assosiate 004 finally.  \nit took me about 3 weeks and 3 days in practice exams .  \ni used Bryan Krausen's course on kodekloud + its practice exams on udemy .  \nthe exam was as good as u take it seriously dont panic !   \nwish all good luck ! am here if u need help to prepare or advices Thank u! ",
+  "title": "HCTA0-004 Pass!"
+ },
+ {
+  "author": "AdministrationKey305",
+  "created_utc": 1783799610,
+  "id": "1uttwj0",
+  "link_flair_text": "Discussion",
+  "num_comments": 1,
+  "score": 2,
+  "selftext": "Good afternoon,  I\u2019ve recently been looking for discounts or vouchers to take the exam; are there any available? P.S.: In case it helps, I\u2019m a student (underage).",
+  "title": "Is there any vouchers or discount for terraform 004?"
+ },
+ {
+  "author": "Actual-Cockroach-303",
+  "created_utc": 1783178879,
+  "id": "1unbwpx",
+  "link_flair_text": "Discussion",
+  "num_comments": 11,
+  "score": 16,
+  "selftext": "I have successfully cleared the 004 certification \n\nI had experience with Terraform 6-9 months \n\nFollowed zeal vora's Udemy course \n\nDid his practice tests\n\nThe exam was not so hard, but a little tricky\n\nIf you prepare correctly, it is easy to crack. ",
+  "title": "Cleared Terraform Certification"
+ },
+ {
+  "author": "senexel",
+  "created_utc": 1782374625,
+  "id": "1uf3stt",
+  "link_flair_text": "Discussion",
+  "num_comments": 5,
+  "score": 2,
+  "selftext": "Is it true that the exam is administered through Certiverse and doesn't need to be scheduled?\n\nHow is the difficulty of the exam compared with, for example, the AWS Solution Architect Associate or the AWS Data Engineer Associate?\n\n   \nAre there tips for preparing?  \nWhich material did you used?",
+  "title": "Terraform HCTA0-004 Associate Certification: Scheduling, Level of difficulty, Preparation"
+ },
+ {
+  "author": "Stefodan",
+  "created_utc": 1782292943,
+  "id": "1ue8l0w",
+  "link_flair_text": "Help Wanted",
+  "num_comments": 1,
+  "score": 2,
+  "selftext": "Hey everyone, I\u2019m a broke college student trying to get certified in Terraform Associate (TA\u2011004). Does HashiCorp offer any student discounts, vouchers, or promos for the exam? I\u2019ve seen AWS and Microsoft give student pricing, but not sure if HashiCorp does the same. Any tips or current offers would help a lot!",
+  "title": "Any student discounts or vouchers for Terraform Associate 004 exam?"
+ },
+ {
+  "author": "Salty_Nothing_5609",
+  "created_utc": 1782247538,
+  "id": "1udt01o",
+  "link_flair_text": "Discussion",
+  "num_comments": 8,
+  "score": 13,
+  "selftext": "i want to ask about practice exams for the cert ! what are best ones and where to buy them ? thank u!",
+  "title": "HashiCorp Certified: Terraform Associate 004"
+ },
+ {
+  "author": "Designer_Canary_7646",
+  "created_utc": 1778880040,
+  "id": "1te9l1b",
+  "link_flair_text": "Discussion",
+  "num_comments": 5,
+  "score": 0,
+  "selftext": "Hey all, \n\nLooking to take the 004 exam having completed Bryan Krausen's past papers for practice (on udemy). \n\nThose of you who're familiar and who've taken the 004 exam - how similar to the exam would you say Krausen's past papers were, and how good of an indicator of performance are scores on those papers?  \n\nThanks!",
+  "title": "Hashicorp Terraform Associate (004) - Bryan Krausen's past papers?"
+ },
+ {
+  "author": "gmerootie",
+  "created_utc": 1778182336,
+  "id": "1t6kvpr",
+  "link_flair_text": "Discussion",
+  "num_comments": 8,
+  "score": 6,
+  "selftext": "I\u2019m looking to get certified in Terraform, but I\u2019m at a crossroads. I\u2019m already comfortable working in the CLI and have a foundational understanding of cloud concepts, but no formal cloud certifications yet.\n\nFor those in the field: Does it make more sense to knock out a Cloud Practitioner/Associate cert (AWS/Azure) first to understand the resources I\u2019ll be provisioning, or should I jump straight into the Terraform Associate?",
+  "title": "Terraform Associate 004"
+ },
+ {
+  "author": "Substantial_Chef_857",
+  "created_utc": 1776499646,
+  "id": "1sorm3u",
+  "link_flair_text": "Discussion",
+  "num_comments": 4,
+  "score": 5,
+  "selftext": "HELP!  \nI just passed AWS SAA C03 certification exam, and now I am thinking about getting Terraform Certified. I visited their site and found this \" [https://developer.hashicorp.com/terraform/tutorials/certification-004](https://developer.hashicorp.com/terraform/tutorials/certification-004) \" guide there. How helpful is this guide, or do I prepare from other materials.  \n  \nBackground: \n\n*  Used Terraform at work and managed the Infra from GUI afterwards because importing to terraform from AWS and then changing the code seemed exhaustive.  \n* Know basics on using tfvars, blocks like resource, dynamic, depends on... output and variables ",
+  "title": "Preparing for Terraform Associate 004 Certification Exam"
+ },
+ {
+  "author": "PhysicsRelative5720",
+  "created_utc": 1774956632,
+  "id": "1s8ksvt",
+  "link_flair_text": "Discussion",
+  "num_comments": 10,
+  "score": 21,
+  "selftext": "Just passed the exam. Kinda straight forward. I only practiced Bryan's exams on udemy as a form of preparation and revision but i am not a beginner and been working with terraform for the past few years.\nIf you have experience and just looking to get the cert. You can follow this pattern. Thanks to this community for all the help.",
+  "title": "Passed Terraform Associate 004"
+ },
+ {
+  "author": "Grand-Ambassador2937",
+  "created_utc": 1774466984,
+  "id": "1s3kow0",
+  "link_flair_text": "Discussion",
+  "num_comments": 7,
+  "score": 4,
+  "selftext": "Planned on taking this a while back but from my understanding the course was changed. I use terraform, and usually google my way through things, or use GenAI to help explain or show me some examples of XYZ, that I could implement. With that said , is Zeal Voras course still the gold standard + note taking such that It could be taken in two weeks?",
+  "title": "Planning to take the Terraform Associate Exam - questions.."
+ },
+ {
+  "author": "Mobile-Neck432",
+  "created_utc": 1773529155,
+  "id": "1rtxp0e",
+  "link_flair_text": "Discussion",
+  "num_comments": 9,
+  "score": 20,
+  "selftext": "Hey r/Terraform community!\n\nAfter weeks of studying, labs, and practice tests, I'm sitting for the 004 exam tomorrow night. Feeling a mix of confidence and nerves!\n\nI've been through the official study guide, spent hours in the HashiCorp documentation, and probably dreamed about HCL syntax at this point.\n\n**For those who've recently passed:**\n\n* Any last-minute topics I should glance at before walking in?\n* What surprised you most about the actual exam vs practice tests?\n* Any tips for staying calm during the questions?\n\n**For everyone else:**\u00a0Wish me luck! \ud83e\udd1e\n\nI'll update this post with my result (hopefully with a \"Certified\" flair!).\n\nThanks to this community for all the helpful discussions and resources along the way. Time for one more review of those lifecycle rules and one last good night's sleep!",
+  "title": "24 hours until my Terraform Associate 004 exam"
+ },
+ {
+  "author": "PhysicsRelative5720",
+  "created_utc": 1772790531,
+  "id": "1rm9rz2",
+  "link_flair_text": "Discussion",
+  "num_comments": 12,
+  "score": 8,
+  "selftext": "Hey folks, planning to go for terraform associate exam. Use terraform kinda on a daily basis or at least once or twice a week. Practiced Bryan Krausen Udemy exams. Was able to get 80+ on every exam. Dont really work with terraform cloud so that's where i was lacking during these practice exams. Didn't do any crash course as i already use terraform enough in my job. Any recommendations suggestions that i need to take care of before the exam. Is this good enough practice from the exam perspective or do you guys suggest anything else. My exam is by the end of this month.",
+  "title": "Terraform Associate 004 Guidance"
+ },
+ {
+  "author": "Surendharfx",
+  "created_utc": 1772096683,
+  "id": "1rf5d2g",
+  "link_flair_text": "Discussion",
+  "num_comments": 4,
+  "score": 1,
+  "selftext": "Hey buddies, I'm preparing for the HCP Terraform Associate (004) exam. Please share some tips to help me pass. I have hands-on experience with Terraform. I bought Bryan Krausen\u2019s course on Udemy.   \n  \nPlease help me - like what are all the things I need to improve to clear the exam.",
+  "title": "HashiCorp Terraform 004 exam"
+ },
+ {
+  "author": "OceanAnonymous",
+  "created_utc": 1772071051,
+  "id": "1rex8pu",
+  "link_flair_text": null,
+  "num_comments": 29,
+  "score": 16,
+  "selftext": "I am not sure where I am going wrong.\n\nI took both the 003 and 004 exams twice and failed both of them. Unfortunately, HashiCorp do not provide exact percentage scores.\n\nI have been following everyone's recommendations (also no exam dumps just to be clear).\n\n1. Using Bryan Krausen 003 and 004 practice exams and course materials \n\n2. Utilising Claude on breaking down questions/answers \n\n3. Completing Labs\n\n4. Building personal projects with Terraform \n\n5. Using Hashicorp own website, which I dont find particular clear. \n\n6. Diagrams/Visual Aids for revision\n\nI do not come from a a background that uses Terraform. I am new to Terraform (on and off usage for the past year, not used for work, mostly used for project's) and had requested extra time due to being Dyslexia. Nothing seems to work.\n\nNow I am lost. I have studied so hard for it and I was sure I would pass this time round as I really tried etc. Gone over everything that I needed to work on following the 003 exam and passing the practice exams for the 004, even retaking some of them.\n\nAny one in similar boat here? with exams in general or those who are Neurodivergent?",
+  "title": "Failed exam twice - Terraform Associate"
+ },
+ {
+  "author": "isbhuvan",
+  "created_utc": 1771136069,
+  "id": "1r579o8",
+  "link_flair_text": "Discussion",
+  "num_comments": 20,
+  "score": 48,
+  "selftext": "I cleared the HashiCorp Terraform Associate (004) exam recently. I wanted to share a quick recap for anyone currently in the trenches, especially since I dealt with some \"real life\" chaos right before the finish line.\n\n\\[Certificate\\][https://www.credly.com/badges/10f58fd5-3dac-4243-a788-983c7f05f312/public\\_url](https://www.credly.com/badges/10f58fd5-3dac-4243-a788-983c7f05f312/public_url))\n\nI\u2019m a chronic procrastinator. To fight this, I forced myself to **publicly blog** about every topic as I learned it.\n\n* Covered everything from HCL basics and lifecycle rules to State management and Terraform Cloud.\n* Explaining it to others built a mental model that stuck way better than just watching videos.\n\nI had late-night production issues in work and got almost zero sleep. I had no time for a final \"cram session.\" I went in relying entirely on the hands-on labs and the documentation I\u2019d written.\n\nThe exam is very fair. It feels like \"pattern recognition\" if you\u2019ve actually used the CLI.\n\n* Expect a lot on **Workflows**, **State/Backends**, and **Module** behavior.\n* There\u2019s a definite nudge toward TFC features, so don't skip those sections.\n* Unlike some vendors (looking at you, AWS), the questions were straightforward. If you know the docs, you\u2019ll know the answer.\n* Even if you use a course, read the actual HashiCorp documentation. It\u2019s the source of truth for the exam phrasing.\n* **CLI > Theory:** Knowing the difference between `plan`, `apply`, and `refresh` behavior is vital.\n\nMy Chrome browser crashed right after the exit survey. If this happens to you, **don't panic.** Support confirmed my submission was fine, and I got my results in 24 hours.\n\n**Overall:** It\u2019s a solid, practical cert. If you\u2019ve worked with TF practically for a few months, you\u2019re likely 70% of the way there.\n\n**Blogs**:   [List: Late Night Terraform | Medium](https://medium.com/@isbhuvan/list/late-night-terraform-cdd130b8ba53)\n\n**Happy to answer any specific questions about the 004 objectives or my study flow in the comments!**",
+  "title": "Passed Terraform Associate (004) - some honest thoughts"
+ },
+ {
+  "author": "gvcucio",
+  "created_utc": 1770373608,
+  "id": "1qxe20p",
+  "link_flair_text": "Discussion",
+  "num_comments": 9,
+  "score": 14,
+  "selftext": "Good day folks!\n\nI am scheduled to take the Terraform Associate 004 exam and I am currently looking for learning materials I can use.\n\nSo far, the only one I saw is the 004 practice exam made by Bryan in Udemy.\n\nAppreciate any leads for those who have taken it already. Thank you!",
+  "title": "Terraform Associate 004"
+ },
+ {
+  "author": "Pacific_Blue",
+  "created_utc": 1769597344,
+  "id": "1qp84l4",
+  "link_flair_text": "Discussion",
+  "num_comments": 3,
+  "score": 9,
+  "selftext": "What are some good Terraform courses for the 004 associate exam? I know that going through the docs is the best and I've been doing that so far, but the docs are obviously very comprehensive and I'm under pressure from my employer to take the exam as soon as possible.\n\nI'd be thankful if anyone had any good recommendations please. I've seen some potentially good options on Udemy but I wanted to hear from other people's experiences before I buy anything.\n\n  \nThanks! ",
+  "title": "Course recommendations for the Terraform Associate Exam 004"
+ },
+ {
+  "author": "Mykoliux-1",
+  "created_utc": 1769352098,
+  "id": "1qmkugl",
+  "link_flair_text": "Help Wanted",
+  "num_comments": 3,
+  "score": 6,
+  "selftext": "Hello. I was watching this Terraform Exam tutorial video [https://www.youtube.com/watch?v=SPcwo0Gq9T8&t=5351s](https://www.youtube.com/watch?v=SPcwo0Gq9T8&t=5351s) and I know this video is a little outdated, but it has sections on Sentinel policies, Consul and HashiCorp Vault. \n\nI was wondering does Terraform Associate 004 exam involves any of these three subjects ? Maybe someone who has taken the exam already can comment.",
+  "title": "Preparation for Terraform Associate 004 Exam. Is Sentinel, Consul and Vault included in the Exam ?"
+ },
+ {
+  "author": "Impressive_Basket434",
+  "created_utc": 1769241985,
+  "id": "1qlhaqt",
+  "link_flair_text": "Discussion",
+  "num_comments": 5,
+  "score": 13,
+  "selftext": "I was preparing for Terraform 003 when I saw that Terraform 004 would be released soon. Initially, I was scared and decided not to take the new version. However, the last day to take version 003 was January 7, and I didn\u2019t want to rush to take it on or before that date. \n\n\n\nSo, I checked the new 004 topics on the HashiCorp website and realized that most of them were areas I was already familiar with. I did some additional brushing up, took the exam, and passed it confidently. I met expectations in 6 out of 8 sections.",
+  "title": "I passed the newly released Terraform 004 Associate, 2 days after it was officially released. It was my first HashiCorp exam. In the video, I shared some resources used in preparing. Hope it helps someone."
+ },
+ {
+  "author": "Street_Weather_4316",
+  "created_utc": 1768683450,
+  "id": "1qfomqq",
+  "link_flair_text": "Discussion",
+  "num_comments": 5,
+  "score": 94,
+  "selftext": "I just wrapped up the new Terraform Associate 004 exam (which officially replaced the 003 version in Jan 2026). it actually shifts the focus toward how teams operate Terraform safely in production.\n\nIf you\u2019ve been studying 003 materials, you\u2019ll be fine on the basics, but there are a few \"004-specific\" curveballs you need to be ready for.\n\n**What actually appeared on my exam (The 004 Updates)**\n\nThe exam covers Terraform v1.12+ concepts. While the core workflow (init, plan, apply) is still the bread and butter, here is where it got specific:\n\n**Lifecycle Rules & Downtime Prevention**: A lot of scenario-based questions on create\\_before\\_destroy. You need to know exactly when to use this to avoid accidental outages during resource replacement. Also, depends\\_on popped up in cases where Terraform can't \"see\" a hidden dependency.\n\n**Custom Validation & Checks**: This is a big 004 focus. I saw several questions on preconditions, postconditions, and check blocks. It\u2019s no longer just about variable \"validation\"; they want to see if you know how to verify infrastructure state after an apply.\n\n**Ephemeral Values & Security**: They\u2019ve leaned harder into secret management. Expect questions on ephemeral values (values not stored in state) and write-only arguments. It's all about reducing the \"blast radius\" of sensitive data in your state files.\n\n**HCP Terraform (formerly Terraform Cloud)**: 004 renamed everything to HCP Terraform. Heavy focus on Projects (the new way to group workspaces), Variable Sets, and Drift Detection. Make sure you know the difference between a workspace and a project.\n\n**State Refactoring**: I had two questions on moved blocks. If you\u2019re refactoring a module, they want you to know how to move resources without destroying them.\n\n**Exam Format Notes**\n\n* 57 questions (a mix of multiple-choice, multi-select, and \"fill in the blank\" syntax).\n* 60 minutes: Honestly, the time is plenty if you know the CLI commands, but the scenario questions on lifecycle logic can eat up minutes if you overthink them.\n* No Lab: It\u2019s still all proctored multiple-choice, but the questions feel more \"hands-on\" (e.g., \"Given this block of code, what happens if you run X?\").\n\n**What I used for preparation**\n\n* HashiCorp Developer Tutorials: Start here. They updated the \"Associate 004\" learning path, and it covers the new Check Blocks and HCP Projects perfectly.\n* Hands-on with v1.12+: Do not skip this. Open a terminal and actually write a check block or a moved block. Understanding how the CLI output looks when a postcondition fails is a common exam theme.\n* Practice Tests: \\* Bryan Krausen (Udemy): Still the gold standard, but make sure you get his specific 004 updated course.\n\nThe \"Official\" Sample Questions: HashiCorp has a small set of 004 sample questions on their site. Treat these as a \"vibe check\", if you struggle with those, you aren't ready for the real thing.\n\n**Pro-Tips for Exam Day**\n\n* Watch the Verbs: Terraform exams love to swap import for state push or plan for validate. Read the command carefully.\n* Public vs. Private Modules: Know the syntax for calling a module from a GitHub repo vs. the Terraform Registry vs. a local folder.\n* Variable Precedence: This is a classic \"easy\" question that people miss. Memorize the order: environment variables < terraform.tfvars < \\*.auto.tfvars < -var flags.\n\nTL;DR: 004 is about Safety and Scale. Learn the new custom conditions, understand HCP Projects, and practice your state management commands.",
+  "title": "Passed HashiCorp Terraform Associate (004) Exam \u2013 My Experience & Takeaways"
+ },
+ {
+  "author": "Interesting-Pen5043",
+  "created_utc": 1766923258,
+  "id": "1pxpqxc",
+  "link_flair_text": "Discussion",
+  "num_comments": 2,
+  "score": 0,
+  "selftext": "Will there be any significant differences between the 003 and 004 TF Associate certification since I plan on waiting till the 004 drops?",
+  "title": "TF Certification"
+ },
+ {
+  "author": "HoneyEatingPunkKid",
+  "created_utc": 1765227211,
+  "id": "1pho01r",
+  "link_flair_text": "Help Wanted",
+  "num_comments": 3,
+  "score": 1,
+  "selftext": "Hi guys, I need your opinions on this.\n\nI was about to take the Terraform Associate Certification, and then I saw this notice on the site:\n\n**Exam update:** The Terraform Associate (003) exam will be replaced by the Terraform Associate (004) exam on January 8, 2026.\n\nSince I\u2019m already prepared for the 003, is it better to take it now, or should I wait and take the 004 instead?",
+  "title": "better to take 003 than 004?"
+ }
+]

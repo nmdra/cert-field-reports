@@ -1,14 +1,16 @@
-# Non-Kubernetes sibling projects in this workspace
+# Non-report sibling projects in this workspace
 /aws-*-field-report/
 /.ruff_cache/
 
 # Raw crawl caches (large and reproducible with scripts/crawl_posts.py)
-kubernetes-*/data/raw_*.json
-kubernetes-*/data/candidates.json
-kubernetes-*/data/*.log
+*/data/raw_*.json
+*/data/raw_posts.json
+*/data/candidates.json
+*/data/*.backup.json
+*/data/*.log
 
 # Build artifacts and Python caches
-kubernetes-*/report/build/
+*/report/build/
 **/__pycache__/
 *.pyc
 .DS_Store

@@ -1,0 +1,91 @@
+\section{Study resources}\label{sec:resources}
+
+Courses and practice sets dominate. Hands-on labs and projects appear almost as often. The chart below counts the 33 posts that name each resource.
+
+\begin{manualfigure}[type={Chart}, title={Resources named in the 004 reports}, label=fig:res,
+ caption={Posts naming each resource, out of 33. Purple marks the five most used sources, teal the middle group, amber the tail.}, source={r/terraform, December 2025 to December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=5.5pt, bar shift=0pt, width=0.84\linewidth, height=6.2cm,
+  enlarge y limits=0.05, xmin=0, xmax=27,
+  xlabel={posts}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,13},
+  yticklabels={{Courses (Udemy / other)},{Practice exams},{HashiCorp docs / path},
+    {Hands-on labs / projects},{Bryan Krausen},{HCP Terraform},{Own notes},
+    {Zeal Vora},{AI assistant},{Books},{YouTube / videos},{Dumps / question-bank},{KodeKloud}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {(24,1) (21,2) (18,3) (17,4) (16,5)};
+\addplot[fill=ChartAqua!75,draw=ChartAqua] coordinates {(11,6) (9,7) (8,8)};
+\addplot[fill=ChartPlum!75,draw=ChartPlum] coordinates {(6,9) (6,10) (6,11) (5,12) (3,13)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\subsection{What each resource is good for}
+
+\begin{manualtable}[caption={Resources and their verdicts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Resource & Verdict from the posts\\\midrule
+Hands-on labs or projects & 17 posts. Free-tier account or local emulator such as Ministack. One report says hands-on with v1.12+ is a ``Do not skip this.''\\
+Bryan Krausen course and practice exams & 16 posts. The most repeated recommendation. One author calls the tests the ``gold standard'' but says to get the 004-updated course.\\
+HashiCorp learning path and docs & 18 posts. Free. The updated 004 path covers check blocks and HCP Projects. ``If you know the docs, you'll know the answer.''\\
+HCP Terraform / Terraform Cloud & 11 posts. For Projects, variable sets, and drift detection. ``There's a definite nudge toward TFC features, so don't skip those sections.''\\
+Practice exams (generic) & 21 posts. Used to find weak spots, then go back to the docs for every mistake. Most thresholds sit at 80\% or higher.\\
+Udemy / other courses & 24 posts, including Bryan Krausen (16), Zeal Vora (8), and KodeKloud (3). Zeal Vora gets praise from beginners and complaints that it is slow.\\
+Own notes and cheat sheets & 9 posts. One author published notes on GitHub; another describes paper notes and worked examples.\\
+Books, videos, and AI assistants & 6 posts each. Books means mostly \emph{Terraform: Up and Running}; AI assistants are used for labs, flashcards, and extra questions.\\
+Dumps and question-bank sites & 5 posts. Two threads reject dumps. Others name DumpSpot, CertsTopic, p2pcerts, or AllExamTopics. Unverified third-party sites, not official material.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{Practice score against the real exam}
+
+The exam gives no numeric score, so practice sets are the only feedback loop. Table~\ref{tab:thresholds} collects nine statements from five threads. One commenter says to use them to gauge your level and not memorise answers, since exam questions are slightly different; another suggests asking an AI assistant for fresh questions.
+
+\begin{manualtable}[caption={Practice score claims in the sample},label=tab:thresholds]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Claim & Detail\\\midrule
+90\%+ and 96\% on practice sets & One commenter repeated sets until 90\%+. Another passed after six days of the Udemy course with 96\% on practice tests\\
+80 to 85\% consistently & Most common: 85\%+ a great spot, 80\%+ ready; one asks if 80--85\% is enough\\
+Around 70 to 79\% & One passed around 70\%; another calls 75\%+ consistently fine\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{How long people study}
+
+\begin{manualtable}[caption={Study duration named in posts and comments},label=tab:duration]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Duration & What those statements say\\\midrule
+3 days & One commenter who passed after three days of studying\\
+3 to 6 weeks & Four statements: a beginner at 4 weeks, and one finished the course in week 1\\
+2 to 3 months & Two statements, from people new to the topic or the course material\\
+4+ months & None in the sample\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+These are statements, not verified study logs; some give advice rather than personal results.
+
+\section{Why people fail}\label{sec:fail}
+
+Only one post reports a fail in the title, and its author failed both the 003 and 004 exams. Another commenter failed once and will retry in December.
+
+\begin{itemize}
+\item \textbf{Splitting between two answers.} The failing author said they correctly pick between two options but then change the answer or misread the question.
+\item \textbf{Reading too fast.} Several reports call the wording tricky. One pass author says many questions differ by one word such as NOT, FALSE, or select two.
+\item \textbf{Watching instead of building.} The failing author copied and pasted parts of labs. Replies recommended writing configurations from scratch.
+\item \textbf{Confusing similar terms.} The thread includes detailed discussion of variables versus locals, plus state, modules, and CLI practice.
+\item \textbf{Mixing 003 material.} The failing author used both 003 and 004 materials. Pass reports say 003 misses newer 004 topics.
+\item \textbf{Passing practice sets alone.} The failing author had passed the 004 practice exams, even retaking some.
+\end{itemize}
+
+In the sample, pass reports that describe a routine all mention hands-on CLI work, not only videos.
+
+\clearpage

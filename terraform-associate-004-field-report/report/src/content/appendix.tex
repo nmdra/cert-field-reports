@@ -1,0 +1,105 @@
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the ten highest-ranked selected 004 posts, with titles shortened. Six report a pass in the title, one reports clearing the certification, one reports a fail, and two are planning questions. The top post shares the author's preparation and attracted 24 comments.
+
+\begin{manualtable}[caption={Highest-ranked 004 posts in the sample (titles shortened)},label=tab:posts]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+141 & \href{https://www.reddit.com/r/terraform/comments/1y8jpx0/}{Passed Terraform Associate (004): sharing how I prepared} & 24\\
+94 & \href{https://www.reddit.com/r/terraform/comments/1qfomqq/}{Passed HashiCorp Terraform Associate (004): experience \& takeaways} & 5\\
+48 & \href{https://www.reddit.com/r/terraform/comments/1r579o8/}{Passed Terraform Associate (004): some honest thoughts} & 20\\
+45 & \href{https://www.reddit.com/r/terraform/comments/1uz9shk/}{Passed HashiCorp Terraform Associate (004): resources and roadmap} & 11\\
+21 & \href{https://www.reddit.com/r/terraform/comments/1s8ksvt/}{Passed Terraform Associate 004} & 10\\
+20 & \href{https://www.reddit.com/r/terraform/comments/1rtxp0e/}{24 hours until my Terraform Associate 004 exam} & 9\\
+19 & \href{https://www.reddit.com/r/terraform/comments/1wimry3/}{Passed TA-004!} & 4\\
+16 & \href{https://www.reddit.com/r/terraform/comments/1rex8pu/}{Failed exam twice: Terraform Associate} & 29\\
+16 & \href{https://www.reddit.com/r/terraform/comments/1unbwpx/}{Cleared Terraform Certification} & 11\\
+14 & \href{https://www.reddit.com/r/terraform/comments/1qxe20p/}{Terraform Associate 004} & 9\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section{Method and limits}\label{sec:method}
+
+\subsection{Method}
+
+A script collected 1,435 posts from the Arctic Shift archive API for r/terraform, from 1 November 2025 to 17 December 2026. It screened 76 candidate threads from the crawl and excluded 43 for being removed, pre-004 or 003-only, vendor-promoted, or off-topic. The remaining 33 posts are the sample. Comments were fetched with pagination: 312 comments across 32 threads. Counts come from case-insensitive keyword matching over titles, bodies, and comments. A theme counts once per post, however often it appears.
+
+\subsection{Limits}
+
+\begin{itemize}
+\item \textbf{Small sample.} 33 posts, 32 threads with readable comments, and 312 comments. A single long post can move a count by 3 points.
+\item \textbf{Version mixing.} All 33 posts mention 004; 7 also mention 003. Some authors used 003 material, and only 004 exam detail was kept.
+\item \textbf{Survivorship.} Nine titles report a pass and one reports a fail. Failures are under-represented.
+\item \textbf{No score.} There is no numeric result, so pass reports cannot be ranked by performance.
+\item \textbf{Vendor content.} No dumps and no live questions were fetched. Named question-bank sites are unverified third-party material.
+\item \textbf{Change risk.} HashiCorp updates the exam without a new version number. Check the official exam guide before booking.
+\end{itemize}
+
+\begin{notebox}
+Use this report to choose order of work and material. Use the official HashiCorp learning path and the exam guide for the current objectives list and the section weights.
+\end{notebox}
+
+\clearpage
+\section*{Edition notes}
+\addcontentsline{toc}{section}{Edition notes}
+\markboth{Edition notes}{Edition notes}
+
+This edition rebuilds the Terraform Associate (004) field report from a fresh sample: 1,435 r/terraform posts crawled, 76 candidate threads screened, 43 excluded, 33 posts selected, 32 threads with readable comments, and 312 comments. Content counts and quotes come from that sample. Cover and component styling follow the companion Terraform Associate 004 Practice Exam Book.
+
+\begin{manualtable}[caption={This edition at a glance},label=tab:edition]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Value\\\midrule
+Posts crawled from r/terraform & 1{,}435\\
+Candidate threads screened & 76\\
+Excluded from the sample & 43\\
+Posts in the sample & 33\\
+Threads with comments & 32\\
+Comments collected & 312\\
+Posts that report a pass in the title & 9\\
+Posts that report a fail in the title & 1\\
+Threads that give a study duration & 7\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Cover and component styling follow the companion Terraform Associate 004 Practice Exam Book. The evidence remains the public r/terraform posts described in Section~\ref{sec:method}.
+\end{notebox}
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This edition replaces the 30 November 2026 reference edition with a fresh crawl through 17 December 2026 and rebuilds the counts, quotes, charts, and guidance from the new sample.
+
+\begin{manualtable}[caption={Edition comparison},label=tab:changelog]
+\begin{tabularx}{\linewidth}{@{}Xcc@{}}
+\toprule
+Item & 30 Nov 2026 & December 2026\\\midrule
+Posts in the sample & 48 & 33\\
+Comments read & 457 & 312\\
+Posts reporting a pass in the title & 12 & 9\\
+Posts reporting a fail in the title & 2 & 1\\
+Crawl window end & 29 November 2026 & 17 December 2026\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What changed}
+
+\begin{itemize}
+\item \textbf{Sample rebuilt.} The crawl covered 1,435 r/terraform posts from 1 November 2025 to 17 December 2026. It screened 76 candidate threads and excluded 43 for being removed, pre-004 or 003-only, vendor-promoted, or off-topic; 33 posts remain. All 33 mention 004 and 7 also mention 003.
+\item \textbf{Comments refreshed.} Comments were fetched with pagination: 312 comments across 32 threads with readable comments, replacing the earlier up-to-100-comments-per-thread cap.
+\item \textbf{Numbers updated.} Pass-title posts fall from 12 to 9, fail-title posts from 2 to 1, and the sample from 48 to 33. The new sample is smaller because the filters are stricter and the crawl window is longer; the figures are not a like-for-like trend.
+\item \textbf{Claim audit.} Every count was checked against the stored summary and every quoted sentence against the selected sample. Legacy claims that the new data could not support were removed rather than carried over.
+\item \textbf{Part 2 expanded.} The four-week plan now carries end-of-week checkpoints, a daily practice loop, pace adjustments, a booking checklist, and a fuller exam-day checklist.
+\item \textbf{Changelog added.} This page records the edition and closes the report.
+\end{itemize}
+
+\clearpage

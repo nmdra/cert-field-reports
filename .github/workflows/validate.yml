@@ -26,5 +26,22 @@ jobs:
           for project in kubernetes-cka-field-report kubernetes-ckad-field-report kubernetes-kcna-field-report; do
             (cd "$project" && python3 scripts/render_report.py)
           done
+      - name: Validate Terraform report data
+        run: |
+          cd terraform-associate-004-field-report
+          python3 - <<'PY'
+          import json, pathlib
+          for name in [
+              "summary.json", "selected_posts.json", "comments.json",
+              "exclusions.json", "selection_stats.json", "quotes.json", "tables.json",
+          ]:
+              json.loads(pathlib.Path("data", name).read_text())
+          summary = json.loads(pathlib.Path("data/summary.json").read_text())
+          assert summary["posts"] == 33
+          assert summary["comments"] == 312
+          assert summary["score_count"] == 0
+          assert pathlib.Path("terraform-associate-004-field-report.pdf").exists()
+          print("Terraform report data OK")
+          PY
       - name: Check no generated files drifted
         run: git diff --exit-code
