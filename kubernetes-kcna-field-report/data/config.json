@@ -1,0 +1,44 @@
+{
+ "exam": "Kubernetes and Cloud Native Associate (KCNA)",
+ "exam_code": "KCNA",
+ "score_mode": "kcna",
+ "pass_mark": 75,
+ "selection_rule": "all substantive KCNA mentions (body >= 300 chars) after manual exclusions; short outcome-only posts logged separately",
+ "score_overrides": {},
+ "outcome_overrides": {},
+ "score_bins": [["under 75", 0, 75], ["75-84", 75, 85], ["85-94", 85, 95], ["95-100", 95, 101]],
+ "exam_facts": {
+  "questions": 60,
+  "minutes": 90,
+  "pass_mark": 75,
+  "price_usd": 250,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "simulator": null,
+  "prerequisites": "None",
+  "format": "Online proctored multiple choice"
+ },
+ "official_facts": {
+  "format": "Online proctored multiple choice",
+  "questions": 60,
+  "minutes": 90,
+  "pass_mark": 75,
+  "price_usd": 250,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "prerequisites": "None",
+  "domains": {
+   "Kubernetes Fundamentals": 44,
+   "Kubernetes Orchestration": 28,
+   "Cloud Native Application Delivery": 16,
+   "Cloud Native Architecture": 12
+  },
+  "kubernetes_version": "v1.37",
+  "version_checked": "2026-12-20",
+  "v138_release": "2026-12-16",
+  "care": "Started 2026-01-01; CKA or CKAD earned or recertified on/after 2026-01-01 renews a previously held KCNA; CKS earned or recertified on/after 2026-06-18 renews CKA.",
+  "kubestronaut": "Requires KCNA, KCSA, CKA, CKAD and CKS; CKNE becomes a requirement on 2027-02-15."
+ }
+}

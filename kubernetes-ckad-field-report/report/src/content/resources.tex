@@ -1,0 +1,151 @@
+\clearpage
+\section{Study resources}
+
+\subsection{The core stack in a small sample}
+
+Figure~\ref{fig:res} counts how many of the 7 core reports name each resource. Community labs or repos (6), generic practice exams (5), Killer.sh (4), Killercoda (4) and KodeKloud or Mumshad (4) lead. The official Kubernetes docs appear in 3 core reports.
+
+\begin{manualfigure}[type={Chart}, title={Resources named per 7 core CKAD reports}, label=fig:res,
+ caption={Core posts naming each tracked resource (of 7 reports). Green marks the three most-named options, amber the next two, and violet the rest. One report can name several resources; word matching is approximate.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=7pt, bar shift=0pt, width=0.78\linewidth, height=7.2cm,
+  enlarge y limits=0.06, xmin=0, xmax=8,
+  xlabel={reports naming the resource}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,8},
+  yticklabels={{Community labs / repos}, {Practice exams / mocks (generic)}, {Killer.sh}, {Killercoda}, {KodeKloud / Mumshad}, {Kubernetes official docs}, {AI assistant}, {Linux Foundation / LFS}}]
+\addplot[fill=ChartGreen,draw=ChartGreen!80!black] coordinates {(6,1) (5,2) (4,3)};
+\addplot[fill=ChartAmber!70,draw=ChartAmber] coordinates {(4,4) (4,5)};
+\addplot[fill=ChartBlue!35,draw=ChartBlue] coordinates {(3,6) (1,7) (1,8)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Resource verdicts from the posts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}l r X@{}}
+\toprule
+Resource & Reports & What the reports say\\\midrule
+Community labs / repos & 6 & Shared labs, CK-X and GitHub practice sets. One pass repeated the free CK-X CKAD practices until most questions were fast.\\
+Practice exams / mocks (generic) & 5 & Used for pacing and repetition. The sample is too small to rank banks.\\
+Killer.sh & 4 & Included with the exam purchase. One December 2026 pass called the Killer mock exams very similar to the real exam and did both.\\
+Killercoda & 4 & Free browser scenarios; one August 2026 pass used the free CKAD practice sets alongside Killer.sh.\\
+KodeKloud / Mumshad & 4 & One August 2026 pass learned all the CKAD material through Mumshad's CKAD course. A June 2026 pass used the KodeKloud course and mock tests.\\
+Kubernetes official docs & 3 & The allowed reference during the exam. One pass stressed knowing where to find what you need.\\
+AI assistant & 1 & A single mention; not a substitute for verification.\\
+Linux Foundation / LFS & 1 & A single mention in the core sample.\\
+YouTube courses & 0 & None of the core reports rely on a YouTube course.\\
+Books / study guides & 0 & None of the core reports mention a book.\\
+Anki / flashcards & 0 & None of the core reports mention flashcards.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The practice habits that work}
+
+The passing reports share a small set of habits: repeat timed practice, do both Killer.sh attempts, learn the documentation paths, and verify every resource.
+
+\begin{clarifybox}
+``The killer mock exams are really important, very similar to the real exam.''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 13 Dec 2026
+\end{clarifybox}
+
+\begin{clarifybox}
+``Do the 2 free CK-X ckad practices on repeat until i can do most of the questions fast''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 13 Dec 2026
+\end{clarifybox}
+
+A May 2026 pass with 90\% reported doing Killer.sh twice and CK-X two to three times until the approach to every question was familiar. An August 2026 pass with 80\% used the two Killer.sh exams and the free Killercoda sets. A December 2026 pass with 85\% warned:
+
+\begin{clarifybox}
+``Then do the 2 provided killer mock exams questions until I am confident.''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 13 Dec 2026
+\end{clarifybox}
+
+\begin{tipbox}
+With only seven core reports, do not treat any single resource list as a formula. The consistent habits are repetition under a timer, practising in a browser terminal, using the official docs while you practise, and verifying that the resource works. The sample supports those habits more than any specific course brand.
+\end{tipbox}
+
+\subsection{How long people study}
+
+Reported timelines fall into four overlapping groups, but most core reports do not state a window. Figure~\ref{fig:windows} shows the counts and Table~\ref{tab:timeline} lists representative reports, including context rows labelled as such.
+
+\begin{manualfigure}[type={Diagram}, title={Reported study windows across 7 core CKAD reports}, label={fig:windows},
+ caption={How many core reports mention each study window, with representative passes from Table~\ref{tab:timeline}. One report can match more than one window.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}[
+  stage/.style={draw=Rule,rounded corners=2mm,minimum height=37mm,text width=0.19\linewidth,
+    align=center,font=\sffamily\scriptsize,inner sep=2.5mm},
+  every node/.style={font=\sffamily}]
+\node[stage,draw=ChartRose,fill=ChartRose!8] (a) at (0,0)
+  {\textbf{\small 2 weeks or less}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}2}\\[1pt] reports\\[4pt]short sprint};
+\node[stage,draw=ChartAmber,fill=ChartAmber!8,right=3mm of a] (b)
+  {\textbf{\small 3--6 weeks}\\[3pt]{\sffamily\bfseries\Large\color{ChartAmber}1}\\[1pt] reports\\[4pt]3-week prep};
+\node[stage,draw=ChartGreen,fill=ChartGreen!8,right=3mm of b] (c)
+  {\textbf{\small 2--3 months}\\[3pt]{\sffamily\bfseries\Large\color{ChartGreen}1}\\[1pt] reports\\[4pt]2-month prep};
+\node[stage,draw=ChartBlue,fill=ChartBlue!8,right=3mm of c] (d)
+  {\textbf{\small 4+ months}\\[3pt]{\sffamily\bfseries\Large\color{ChartBlue}0}\\[1pt] reports\\[4pt]not observed};
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]a.east) -- ([yshift=6mm]b.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]b.east) -- ([yshift=6mm]c.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]c.east) -- ([yshift=6mm]d.west);
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Representative reports behind the study windows},label={tab:timeline}]
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Window & Representative report & Score\\\midrule
+3-6 weeks & About 3 weeks of prep & 87 \\
+2-3 months & About 2 months of preparation & 80 \\
+<=2 weeks & Took CKAD one week after CKA, after about 2 months of CKA prep (context) & 76 \\
+3-6 weeks & All five Kubestronaut exams in 28 days (context) & 92 \\
+2-3 months & CKA, CKAD and CKS in 2 months with 3 years of EKS/GKE experience (context) & 73 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+The four study-window buckets sum to 4 mentions across 7 core reports, and three of the five rows in Table~\ref{tab:timeline} are context posts. Prior Kubernetes experience dominates the short timelines: one context pass took CKAD one week after CKA, while a core pass needed about two months. Do not use these rows to predict your own timeline.
+\end{warnbox}
+
+\subsection{Practice scores and real results}
+
+The link between practice scores and the real result is weak. Table~\ref{tab:cal} shows the reported pairs, including context rows labelled as such. Practice percentages are not exam percentages and cannot be converted directly.
+
+\begin{manualtable}[caption={Reported practice scores and real outcomes},label={tab:cal}]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Practice reported & Outcome & Score\\\midrule
+First attempt 57\%; second attempt 85\% & Pass, 85\% & 85 \\
+Killer.sh twice; CK-X 2-3 times & Pass, 90\% & 90 \\
+Killer Shell exam 1 in 1 hour; exam 2 in 1.5 hours & Pass, 80\% & 80 \\
+KodeKloud course and mock tests; about 3 weeks & Pass, 87\% & 87 \\
+Failed by 1\% on first attempt & Fail, 1\% short & not stated \\
+KodeKloud and GitHub repos; no Killer.sh (context) & Pass, 76\% & 76 \\
+Finished 14/17 questions (context) & Pass, 76\% & 76 \\
+KodeKloud mocks repeated 2-4 times (context) & Pass, 92\% & 92 \\
+KodeKloud mocks and online questions (context) & Pass, 73\%; overconfidence & 73 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+The table mixes core and context reports. A December 2026 pass moved from 57\% on a first attempt to 85\% on a second; an August 2026 pass with 80\% finished Killer.sh exam 1 in an hour and exam 2 in 1.5 hours; a context pass with 73\% attributed the lower score to overconfidence. These are individual stories, not calibration data.
+\end{warnbox}
+
+\section{Why people fail}
+
+Of the 7 core reports, 3 titles claim a pass, 1 claims a fail and 3 make neither claim; 6 posts state a numeric percentage score. 2 reports mention retaking or failing. The fail-titled thread and the lower-scoring reports name recurring causes.
+
+\begin{enumerate}
+\item \textbf{Starting from zero with a short runway.} The July 2026 candidate who failed by 1\% wrote: ``I don't have any k8s experience, so I started literally at square one when I registered for this.''. They also wrote: ``I am so nervous. How do I know when I am ready?''. The post is a useful reminder that a near-miss can happen even after serious preparation.
+\item \textbf{Not finishing every question.} An August 2026 pass with 80\% finished all questions except one Ingress question; another pass finished 14/17 questions in a context post. Unfinished tasks cost marks directly.
+\item \textbf{Verification gaps.} The June 2026 pass warned that a resource being created does not mean the task is done, and that small typos in names, labels, paths and namespaces can cost marks.
+\item \textbf{Platform friction.} A context report described the PSI testing platform as laggy and said it burned time and added stress. One core report mentions PSI or proctoring, so the sample cannot estimate how common this is.
+\item \textbf{Overconfidence.} A context pass with 73\% attributed the score to overconfidence after extensive Kubernetes work. Finishing early or knowing the topic is not the same as verifying every task.
+\end{enumerate}
+
+\begin{warnbox}
+The score sample is 6 self-reported percentages from 7 reports. One is below 66 and five are at or above it. Do not calculate a pass rate from these posts. Use the failure themes to direct practice: timed repetition, browser-terminal speed, documentation familiarity and verification.
+\end{warnbox}

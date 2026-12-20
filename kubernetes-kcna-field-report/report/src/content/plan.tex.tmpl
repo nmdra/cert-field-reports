@@ -1,0 +1,92 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A 30-day plan built from the official domains and a thin public record.},
+ contents={6\quad The four weeks\\ 7\quad Decision triggers\\ 8\quad Exam-day checklist}}
+
+\section{The four weeks}\label{sec:plan}
+
+This plan assumes roughly 10--15 hours a week and an exam booked at the end of week 4. It is a study scaffold, not a schedule validated by a large KCNA sample: only 2 core reports exist, and the context posts describe multi-certification paths. The official domain weights are the primary guide: Kubernetes Fundamentals 44\%, Kubernetes Orchestration 28\%, Cloud Native Application Delivery 16\% and Cloud Native Architecture 12\%.
+
+\begin{manualtable}[caption={30-day plan},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Week & Work\\\midrule
+1 & Map the four domains. Start with Kubernetes Fundamentals: API objects, pods, deployments, services, namespaces, configuration and the control plane. Use one course or the official documentation, and take short section quizzes. One cold practice set at the end of the week, then book the exam date.\\
+2 & Kubernetes Orchestration: workloads, scheduling, services and networking, storage, health checks and basic troubleshooting. Practise explaining why each option is right or wrong, not just recognising a definition. One timed practice set; review every wrong answer.\\
+3 & Cloud Native Application Delivery and Cloud Native Architecture: delivery models, GitOps and CI/CD concepts, containers and runtimes, observability, cost/FinOps and the CNCF landscape. Take a second timed practice set and revisit weak fundamentals.\\
+4 & Two timed practice sets early in the week. In the last three days, revise only: one-page domain summaries, Kubernetes object relationships and cloud-native concepts. Do not start a new course. The day before the exam, sleep, check your connection and data allowance, and prepare your ID.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily shape}
+
+\begin{itemize}
+\item 45--60 minutes of learning or note review.
+\item 30--45 minutes of practice questions, then 15--20 minutes of written review.
+\item Once a week, explain one Kubernetes concept out loud from first principles: how a pod is scheduled, how a service selects endpoints, how a rollout works, or what a CNCF project does.
+\item Keep one page per official domain with the concepts you keep missing.
+\end{itemize}
+
+\begin{notebox}
+The core sample names practice exams (1 core report) and YouTube courses (1). Context posts name practice exams (7), KodeKloud or Mumshad (5), community notes or repos (4), official Kubernetes docs (3), YouTube courses (3) and Linux Foundation LFS250 (2). The core pass report used James Spurin's KCNA practice exams on Udemy and called them the closest thing to the real exam. Use that as one data point, not a universal recommendation.
+\end{notebox}
+
+\subsection{Shorter and longer timelines}
+
+No core report states a study window. Context posts mention two weeks or less (4), three to six weeks (1), two to three months (4) and four months or more (2); these overlap and describe multi-certification paths.
+
+\begin{itemize}
+\item \textbf{Two to three months.} Run the four weeks, then use the extra time for a second pass over wrong answers and two more timed sets. 4 context posts mention this window.
+\item \textbf{Three to six weeks.} Keep the weekly shape, but replace the full course pass with the highest-yield fundamentals and orchestration sections. 1 context post mentions this window.
+\item \textbf{Two weeks or less.} Use one course and one practice bank. Do not start a long course. 4 context posts mention this window; most describe multi-certification sprints after CKA or CKAD, so be honest about your starting point.
+\item \textbf{Four months or more.} Use the time for depth, not more videos. 2 context posts mention this window.
+\end{itemize}
+
+\clearpage
+\section{Decision triggers}
+
+KCNA questions are multiple choice, so the first move is to classify the concept before comparing options. Table~\ref{tab:trig} maps common question cues to the area to review. It is a study aid based on the official domains and the small set of reports.
+
+\begin{manualtable}[caption={Question cue to concept area},label={tab:trig}]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+A pod is not being scheduled & Requests/limits, taints and tolerations, affinity, priority, node selectors\\
+A service has no endpoints & Labels/selectors, readiness, targetPort, namespace\\
+A workload must survive failures or roll out & Deployment, ReplicaSet, rollout strategy, probes, StatefulSet or DaemonSet\\
+Configuration or secrets must change & ConfigMap, Secret, environment variables, mounted volumes\\
+A pod must run once or on a schedule & Job, CronJob, completions, parallelism, schedule\\
+Traffic must be restricted or exposed & NetworkPolicy, Service types, Ingress, CNI basics\\
+Storage must persist & PV, PVC, StorageClass, access modes, emptyDir\\
+Permissions are denied & ServiceAccount, Role/RoleBinding, ClusterRole binding, RBAC verbs\\
+The question asks about cloud-native delivery & CI/CD, GitOps, progressive delivery, application lifecycle\\
+The question asks about architecture or operations & Observability, metrics/logs/traces, cost, reliability, CNCF projects\\
+Containers or runtimes are compared & Image, registry, container runtime, CRI, OCI concepts\\
+The question asks about the CNCF landscape & Project purpose and category, not memorised logos\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Book when you can explain the four domains and score consistently on timed practice sets, not when a course feels finished. The core sample is 2 reports and 1 score; the context posts are multi-certification anecdotes. Neither supports a precise readiness threshold.
+\end{notebox}
+
+\clearpage
+\section{Exam-day checklist}
+
+\begin{enumerate}
+\item Confirm the current exam version and guide before booking. The exam was on v1.37 when checked on 20 December 2026; v1.38 was released on 16 December 2026.
+\item Remember the format: <<fact_questions>> multiple-choice questions in <<fact_minutes>> minutes, pass mark <<fact_pass_mark>>\%, fee \$<<fact_price_usd>>, <<fact_attempts>> attempts, <<fact_scheduling_months>> months to schedule and <<fact_validity_years>>-year validity.
+\item Run the online proctoring compatibility check, test webcam, microphone and connection, and keep your ID ready. Context posts mention PSI or online proctoring twice.
+\item Check your internet data allowance. One core report estimates around 200 MB per 30 minutes and roughly 600--700 MB for the full KCNA exam; those are candidate estimates, not official figures.
+\item Read the whole question before comparing options. Look for words such as ``MOST'', ``LEAST'', ``primary'' or ``first''.
+\item Eliminate wrong options by category: scheduling, networking, storage, configuration, security, delivery or architecture.
+\item Do not overthink a definition. If two options are close, choose the one that matches the Kubernetes or cloud-native concept exactly.
+\item Flag uncertain questions and return if the platform allows it. No core report describes KCNA pacing; use timed practice to find your own.
+\item Avoid exam dumps and recalled question walkthroughs. They are unreliable and risk your certification.
+\item Check CARE and Kubestronaut status before you book if you already hold another Kubernetes certification. A CKA or CKAD earned or recertified on or after 1 January 2026 renews a previously held KCNA.
+\end{enumerate}
+
+\begin{impbox}
+If a question feels harder than expected, remember that the one core pass report also said KCNA was harder than expected. Keep moving, answer every question, and do not let one subtle item consume the clock.
+\end{impbox}

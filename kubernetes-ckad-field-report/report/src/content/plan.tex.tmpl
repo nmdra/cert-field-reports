@@ -1,0 +1,92 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A 30-day plan built from a thin but consistent set of CKAD reports.},
+ contents={6\quad The four weeks\\ 7\quad Decision triggers\\ 8\quad Exam-day checklist}}
+
+\section{The four weeks}\label{sec:plan}
+
+This plan assumes roughly 15--20 hours a week and an exam booked at the end of week 4. It is a starting shape, not a validated schedule: only 7 core reports inform it. If you already work with Kubernetes daily, compress the basics and spend the time on timed YAML editing, documentation lookup and verification. The domain weights put application environment, configuration and security at 25\%, application design and build at 20\%, application deployment at 20\%, services and networking at 20\%, and observability and maintenance at 15\%.
+
+\begin{manualtable}[caption={30-day plan},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Week & Work\\\midrule
+1 & Set up a practice cluster and a browser terminal. Cover workloads and jobs: pods, deployments, Jobs and CronJobs, multi-container patterns, images and rollout basics. Learn vim or your editor of choice. Run one cold practice set at the end of the week, then book the exam date.\\
+2 & Configuration and security: ConfigMaps, Secrets, ServiceAccounts, RBAC, security contexts and admission, resource requests/limits and quotas, labels/selectors/annotations. Do two timed sets. After each set, write one line per missed task: symptom, command or manifest, verification step.\\
+3 & Networking and delivery: services, NetworkPolicy, Ingress, Helm and Kustomize, blue/green, canary and rolling updates. Practise \texttt{kubectl explain} and docs lookup. Take both Killer.sh attempts if available; read every solution.\\
+4 & Two timed mocks early in the week, then a full pass over your notes and verification checklist. In the last three days, revise only: imperative commands, YAML snippets, docs paths, context/namespace switching and copy/paste shortcuts. The day before the exam, sleep and run the PSI compatibility check.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily shape}
+
+\begin{itemize}
+\item 45--60 minutes of learning or note review.
+\item 60--90 minutes of hands-on tasks in a browser terminal, with a timer.
+\item 20--30 minutes of verification practice: check pods, services, endpoints, logs and connectivity.
+\item Once a week, do a timed set that includes Jobs, CronJobs, Helm/Kustomize and a network policy.
+\end{itemize}
+
+\begin{notebox}
+The core stack in this sample is community labs or repos (6 reports), generic practice exams (5), Killer.sh (4), Killercoda (4) and KodeKloud or Mumshad (4). 4 reports mention YAML speed or imperative kubectl, and 4 mention \texttt{kubectl explain} or docs lookup. Build the habit of using the official docs while you practise, not just memorising manifests.
+\end{notebox}
+
+\subsection{Shorter and longer timelines}
+
+The study-window counts are thin: 2 core reports mention two weeks or less, 1 mentions three to six weeks, 1 mentions two to three months and none mentions four months or more (Table~\ref{tab:timeline}). One report can name more than one window, so the groups overlap.
+
+\begin{itemize}
+\item \textbf{Two to three months.} Run the four weeks, then use the extra time for a second pass over missed tasks and two more timed mocks. 1 core report mentions this window.
+\item \textbf{Three to six weeks.} Keep the weekly shape, but replace the full course pass with the highest-yield areas: Jobs/CronJobs, configuration and security, networking and Helm/Kustomize. 1 core report mentions this window.
+\item \textbf{Two weeks or less.} Use one lab set and both Killer.sh attempts. Do not start a long course. 2 core reports mention this window; be honest about your starting point.
+\item \textbf{Four months or more.} No core report mentions this window. If you need longer, use the time for depth and timed troubleshooting rather than more videos.
+\end{itemize}
+
+\clearpage
+\section{Decision triggers}
+
+CKAD tasks usually start with a required application behaviour or a broken resource. Table~\ref{tab:trig} is a short list drawn from the recall topics and the most discussed themes. Use it to rehearse the first command or manifest you would write.
+
+\begin{manualtable}[caption={Requirement to first move},label={tab:trig}]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+Run a task once or on a schedule & Job or CronJob; check completions, parallelism, schedule and backoff limits\\
+A pod needs a sidecar or helper container & Multi-container pod; share volumes or network, check startup order and probes\\
+A deployment must roll out or roll back safely & Check strategy, readiness probes, rollout status and history\\
+Configuration or secrets must change & ConfigMap or Secret, then restart or roll the workload and verify\\
+A workload needs permissions to call the API & ServiceAccount, Role/RoleBinding or ClusterRole binding; test with \texttt{kubectl auth can-i}\\
+A pod must fit inside quota or limits & Set requests/limits; check ResourceQuota and LimitRange before applying\\
+Traffic must reach a service & Check labels/selectors, readiness, targetPort, endpoints and NetworkPolicy\\
+Only certain pods may talk to each other & NetworkPolicy with the right podSelector and namespaceSelector; test connectivity\\
+Ingress traffic fails & Check Ingress class, backend service, port names and controller logs\\
+Package or template manifests & Helm values/templates or Kustomize overlays; render and inspect before applying\\
+A canary or blue/green release is required & Two deployments with labels/selectors and a service switch or traffic split\\
+A volume must persist or be shared & PVC/PV or emptyDir; check access modes and mount paths\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Book when you can complete a timed set in a browser terminal and verify every resource, not when a course feels finished. The practice-pair table (Table~\ref{tab:cal}) includes a 57\% to 85\% retake and an 80\% pass that finished all but one question. The score sample is 6 people.
+\end{notebox}
+
+\clearpage
+\section{Exam-day checklist}
+
+\begin{enumerate}
+\item Confirm the Kubernetes version and exam environment before booking. The exam was on v1.37 when checked on 20 December 2026; v1.38 was released on 16 December 2026.
+\item Run the PSI system check, test webcam, microphone and connection, and keep your ID ready. 1 core report mentions PSI or proctoring; the sample is too thin to estimate platform risk.
+\item Read the full question, including target namespace, names, labels, paths and documentation links. Small typos can cost marks.
+\item Switch context and namespace deliberately. 3 core reports mention context or namespace switching.
+\item Know the clipboard shortcuts: the terminal and documentation can use different copy/paste keys.
+\item Prefer imperative commands where they are faster, then generate or edit YAML and dry-run. 4 reports mention YAML speed or imperative kubectl.
+\item Keep the official documentation open. 4 reports mention \texttt{kubectl explain} or docs lookup; 3 mention that docs are allowed.
+\item Triage. If a task is not moving, flag it and come back. One pass skipped time-consuming early questions and picked easier ones first.
+\item Verify every change: pods, services, endpoints, rollout status, logs and connectivity. 2 reports mention verification or re-checking.
+\item Avoid exam dumps and recalled-task walkthroughs. Submit when the review pass ends.
+\end{enumerate}
+
+\begin{impbox}
+If the opening task feels hard, do not let it consume the clock. The small sample still consistently names time, YAML accuracy and verification as the difference between a pass and a near-miss.
+\end{impbox}

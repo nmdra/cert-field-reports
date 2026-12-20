@@ -1,0 +1,24 @@
+[
+ {
+  "author": "taiebbb",
+  "created_utc": 1783756572,
+  "id": "1utdvcb",
+  "link_flair_text": "General",
+  "num_comments": 3,
+  "score": 5,
+  "selftext": "I don\u2019t know if anyone has shared this before, but I wanted to post it because I was looking for this information before my exam and couldn\u2019t find it.\n\nFor the **KCNA**, a 30-minute session uses around **200 MB** of internet data. That means the full exam will consume roughly **600\u2013700 MB**.\n\nFor the hands-on exams (**CKA** and **CKAD**), data usage is higher\u2014about **250\u2013300 MB every 30 minutes**, which works out to approximately **1.2\u20131.5 GB** for the entire exam.\n\nI hope this helps anyone who\u2019s concerned about internet usage or has a limited or unstable connection while planning for the exam",
+  "title": "data usage per exam",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "JorCampBel",
+  "created_utc": 1775901098,
+  "id": "1sietks",
+  "link_flair_text": "KCNA",
+  "num_comments": 2,
+  "score": 5,
+  "selftext": "Hey all,\n\nJust passed the KCNA with a score of 850 and wanted to share some thoughts because honestly\u2026 it was harder than I expected.\n\nI\u2019ve already got:\n\nAWS SAA\n\nAZ-104\n\nAZ-204\n\nand I\u2019ve worked with cloud, containers and even some OpenShift, so I didn\u2019t go in as a complete beginner.\n\nStill, KCNA surprised me.\n\n\ud83e\udde0 Difficulty\n\nEven though it\u2019s considered an entry-level cert, I\u2019d say it\u2019s definitely harder than typical cloud practitioner exams.\n\nIt\u2019s not about memorizing services like in AWS/Azure fundamentals. You actually need to understand how Kubernetes and the cloud-native ecosystem work together.\n\n\u26a0\ufe0f What I underestimated\n\nIt\u2019s not just basic concepts\n\nYou need to understand how things connect (architecture, ecosystem, observability, etc.)\n\nSome questions are subtle and test real understanding\n\n\ud83d\udca1 My main advice\n\n\ud83d\udc49 Don\u2019t just study \u201cwhat is a Pod\u201d or \u201cwhat is a Service\u201d\n\nInstead:\n\nUnderstand kubectl commands and what they actually do\n\nUnderstand how components interact (control plane, scheduling, networking, etc.)\n\nLearn the CNCF ecosystem (Prometheus, Helm, service mesh, etc.)\n\nThink in terms of systems, not definitions\n\nKCNA is \u201ctheoretical\u201d, but it\u2019s not superficial.\n\n\ud83d\udcda Study resources\n\nHighly recommend:\n\nJames Spurin\u2019s KCNA practice exams on Udemy\n\nThey were probably the closest thing to the real exam and helped a lot with:\n\nidentifying weak areas\n\ngetting used to question style\n\n\ud83e\uddfe Final thoughts\n\nIf you\u2019re coming from cloud (AWS/Azure), don\u2019t underestimate this exam.\n\nIt\u2019s \u201centry-level\u201d in name, but in reality it requires: \ud83d\udc49 a solid understanding of cloud-native systems, not just basics\n\nHappy to answer any questions \ud83d\udc4d",
+  "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+  "subreddit": "KubernetesCerts"
+ }
+]

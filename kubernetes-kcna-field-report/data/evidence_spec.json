@@ -1,0 +1,201 @@
+{
+ "quotes": {
+  "d1": [
+   "1sietks",
+   "Just passed the KCNA with a score of 850 and wanted to share some thoughts because honestly\u2026 it was harder than I expected."
+  ],
+  "d2": [
+   "1sietks",
+   "Even though it\u2019s considered an entry-level cert, I\u2019d say it\u2019s definitely harder than typical cloud practitioner exams."
+  ],
+  "d3": [
+   "1sietks",
+   "It\u2019s not about memorizing services like in AWS/Azure fundamentals. You actually need to understand how Kubernetes and the cloud-native ecosystem work together."
+  ],
+  "d4": [
+   "1sietks",
+   "Some questions are subtle and test real understanding"
+  ],
+  "d5": [
+   "1sietks",
+   "KCNA is \u201ctheoretical\u201d, but it\u2019s not superficial."
+  ],
+  "d6": [
+   "1sietks",
+   "James Spurin\u2019s KCNA practice exams on Udemy"
+  ],
+  "d7": [
+   "1sietks",
+   "They were probably the closest thing to the real exam and helped a lot with:"
+  ],
+  "d8": [
+   "1sietks",
+   "If you\u2019re coming from cloud (AWS/Azure), don\u2019t underestimate this exam."
+  ],
+  "d9": [
+   "1sietks",
+   "It\u2019s \u201centry-level\u201d in name, but in reality it requires: \ud83d\udc49 a solid understanding of cloud-native systems, not just basics"
+  ],
+  "d10": [
+   "1utdvcb",
+   "For the KCNA, a 30-minute session uses around 200 MB of internet data. That means the full exam will consume roughly 600\u2013700 MB."
+  ],
+  "d11": [
+   "1utdvcb",
+   "For the hands-on exams (CKA and CKAD), data usage is higher\u2014about 250\u2013300 MB every 30 minutes, which works out to approximately 1.2\u20131.5 GB for the entire exam."
+  ],
+  "d12": [
+   "1utdvcb",
+   "I hope this helps anyone who\u2019s concerned about internet usage or has a limited or unstable connection while planning for the exam"
+  ],
+  "c1": [
+   "1sja83t",
+   "Scores: CKA: 80%, CKAD: 92%, CKS: 94%, KCNA: 93%, KCSA: 90%"
+  ],
+  "c2": [
+   "1sja83t",
+   "The only materials I used were KodeKloud and my simulations which I created based on scenarios I found in the wild just to practice a bit more."
+  ],
+  "c3": [
+   "1sja83t",
+   "Each exam I finished with around 1hour / 50 mins to spare, so I could review my answers and still finish early."
+  ],
+  "c4": [
+   "1sja83t",
+   "The biggest blocker is fear and lack of practice"
+  ],
+  "c5": [
+   "1w45n0z",
+   "For KCNA and KCSA, my preparation was fairly straightforward and mainly consisted of the KodeKloud courses, KodeKloud notes, and practice tests, while CKAD, CKA, and especially CKS required much more hands-on practice with labs, mock exams, and repeated work on weaker areas."
+  ],
+  "c6": [
+   "1w45n0z",
+   "I recently completed the full Kubestronaut certification path after roughly three months of focused preparation."
+  ],
+  "c7": [
+   "1qrei2k",
+   "I passed CKA, CKAD and KCNA about two years ago."
+  ],
+  "c8": [
+   "1qrei2k",
+   "Personally, I\u2019m planning to retake the KCNA, which expired recently, to finally become a Kubestronaut"
+  ],
+  "c9": [
+   "1y497c0",
+   "Achieving or recertifying CKA or CKAD renews KCNA."
+  ],
+  "c10": [
+   "1y5te0g",
+   "I passed the CKA in January this year and the KCNA just yesterday"
+  ],
+  "c11": [
+   "1wydbhz",
+   "I already cleared the KCNA with 90%."
+  ],
+  "c12": [
+   "1psqkp5",
+   "completed CKAD in November and KCNA earlier this month."
+  ],
+  "c13": [
+   "1vjrjhi",
+   "my company recently sponsored my KCNA, KCSA, and CKA, so I have those under my belt."
+  ],
+  "c14": [
+   "1y497c0",
+   "Achieving or recertifying CKS renews KCSA and CKA (CKA also if it already expired), and the CARE page says KCNA via the cascade."
+  ],
+  "c15": [
+   "1sja83t",
+   "I did not use [Killer.sh](http://Killer.sh) or killercoda"
+  ],
+  "c16": [
+   "1y497c0",
+   "My current expiry dates (2-year validity):"
+  ],
+  "c17": [
+   "1y497c0",
+   "The Kubestronaut FAQ says all five must be active at the same time"
+  ],
+  "c18": [
+   "1w45n0z",
+   "I recently completed the full Kubestronaut certification path after roughly three months of focused preparation."
+  ],
+  "c19": [
+   "1sja83t",
+   "The only materials I used were KodeKloud and my simulations"
+  ],
+  "c20": [
+   "1psqkp5",
+   "completed CKAD in November and KCNA earlier this month."
+  ],
+  "c21": [
+   "1sja83t",
+   "Took around 1.5 months for CKA (first one, no experience), then 6 days for CKAD, 2 weeks for CKS, KCNA / KCSA barely an hour of study (its based on CKA/CKS/CKAD knowledge anyway mostly)"
+  ],
+  "c22": [
+   "1sja83t",
+   "No k8s exposure before this."
+  ]
+ },
+ "practice_pairs": [
+  {
+   "id": "1sietks",
+   "practice": "James Spurin KCNA practice exams on Udemy",
+   "outcome": "Pass, 850 (reported scale)",
+   "score": "850",
+   "quotes": [
+    "d6",
+    "d7"
+   ]
+  },
+  {
+   "id": "1sja83t",
+   "practice": "KodeKloud courses, notes and mocks; simulations (context)",
+   "outcome": "Pass, KCNA 93%",
+   "score": "93%",
+   "quotes": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "1w45n0z",
+   "practice": "KodeKloud courses, notes and practice tests (context)",
+   "outcome": "Kubestronaut; KCNA passed",
+   "score": "not stated",
+   "quotes": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "id": "1wydbhz",
+   "practice": "No prep detail; KCSA advice thread (outcome only)",
+   "outcome": "KCNA already cleared, 90%",
+   "score": "90%",
+   "quotes": [
+    "c11"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "<=2 weeks",
+   "detail": "All five Kubestronaut exams in 28 days (context)",
+   "id": "1sja83t",
+   "score": "93",
+   "quotes": [
+    "c1"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "Full Kubestronaut path in about 3 months (context)",
+   "id": "1w45n0z",
+   "score": "not stated",
+   "quotes": [
+    "c6"
+   ]
+  }
+ ]
+}

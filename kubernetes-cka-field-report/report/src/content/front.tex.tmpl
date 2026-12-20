@@ -1,0 +1,110 @@
+\FieldReportCover{%
+ eyebrow={CERTIFIED KUBERNETES ADMINISTRATOR},%
+ meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ titleone={CKA},%
+ titletwo={Field Report},%
+ subtitle={What test-takers report about the CKA exam.},%
+ metricone={26{,}563},%
+ metriconelabel={POSTS CRAWLED},%
+ metrictwo={52},%
+ metrictwolabel={CORE REPORTS},%
+ metricthree={30},%
+ metricthreelabel={PUBLISHED SCORES},%
+ tagonelabel={EVIDENCE},%
+ tagtwolabel={RESOURCES},%
+ tagthreelabel={TIMING},%
+ tagfourlabel={STUDY PLAN},%
+ companion={Companion data: 26,563 posts \textperiodcentered\ 52 core reports \textperiodcentered\ 940 comments \textperiodcentered\ 30 scores.},%
+ footereyebrow={CKA \textperiodcentered\ FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ footertitle={CKA Field Report},%
+ footersub={Evidence from r/CKAExam, r/KubernetesCerts, r/devops},%
+ footermeta={52 REPORTS \textperiodcentered\ 30 SCORES},%
+ footerlineone={Independent study material.},%
+ footerlinetwo={Not an official Linux Foundation or CNCF publication.}%
+}
+\clearpage
+\markboth{Contents}{Contents}
+\tableofcontents
+\clearpage
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+\markboth{Executive summary}{Executive summary}
+
+\begin{recentupdates}
+\textbf{Recent window (1--17 December 2026).}
+The shared crawl added 995 raw posts for 1--17 December; 1 met the CKA selection filters (``Passed CKA with 99\%'', r/KubernetesCerts, 5 December). The selected CKA sample runs from 22 December 2025 to 5 December 2026. This is the first CKA edition; there is no earlier CKA edition in this project to compare.
+
+\textbf{Version and renewal notes.}
+The exam was on Kubernetes v1.37 when checked on 20 December 2026; Kubernetes v1.38 was released on 16 December 2026. The Linux Foundation CARE policy started on 1 January 2026: a CKA or CKAD earned or recertified on or after 1 January 2026 renews a previously held KCNA, and a CKS earned or recertified on or after 18 June 2026 renews CKA. None of the selected threads mentions v1.37 or v1.38 explicitly.
+\end{recentupdates}
+
+\begin{enumerate}
+\item \textbf{The core evidence base is 52 reports.} A shared crawl of 26,563 posts produced 657 CKA mentions. After 68 crosspost duplicates were removed, 589 unique posts remained; 209 were other-exam-first titles, 67 were manually excluded and 164 had short or removed bodies. Of 143 posts with a 300+ character body, 91 failed the engagement floor (score 10+ or 8+ comments), leaving 52 core reports. All 52 threads have comments: 940 after AutoModerator removal.
+\item \textbf{Nine further posts are context only.} They discuss CKA alongside another certification or a different primary exam. They add 169 comments and two CKA scores, but they are excluded from the core outcome and score denominators throughout.
+\item \textbf{The archive has a coverage hole.} 35 core reports come from r/CKAExam, 16 from r/KubernetesCerts and 1 from r/devops. The r/CKAExam archive stops on 24 May 2026 because of a subreddit restriction, so the later months lean more heavily on r/KubernetesCerts. Read the subreddit mix as an archive artefact, not a population estimate.
+\item \textbf{The score sample is 30 percent scores.} They run from 30 to 99 with a median of 86.0, a mean of 80.1 and a 10th--90th percentile range of 52--94. Five are below the 66 pass mark (30, 40, 52, 56 and 61) and 25 are at or above it. Two earlier-attempt scores were excluded. These are self-selected posts, not a pass rate.
+\item \textbf{Title outcomes lean pass.} 33 titles claim a pass, 8 claim a fail and 11 make neither claim. 27 reports mention retaking or failing. Neither count is a population pass rate.
+\item \textbf{The exam is performance-based and time-bound.} The official format is an online proctored, performance-based exam of 120 minutes with a 66\% pass mark, a \$445 fee, two attempts, two Killer.sh simulator attempts, 12 months to schedule and a two-year validity. No task count is fixed officially; community reports cite roughly 15--20 tasks. The five domains are weighted 25/15/20/10/30, with troubleshooting the largest at 30\%.
+\item \textbf{Study windows are spread across all four buckets.} 10 reports mention two weeks or less, 4 mention three to six weeks, 8 mention two to three months and 7 mention four months or more. One report can mention more than one window.
+\item \textbf{The core resource stack is KodeKloud, DumbITGuy, labs and Killer.sh.} KodeKloud or Mumshad appears in 41 of 52 reports, DumbITGuy or ITKiddie in 35, community labs or repos in 34, generic practice exams in 29, Killer.sh in 27, YouTube courses in 26, official Kubernetes docs in 24 and Killercoda in 19.
+\item \textbf{Troubleshooting, workloads and networking dominate the topic counts.} Troubleshooting or a broken cluster appears in 38 reports, workloads or scheduling in 33, services or networking in 31, Helm or Kustomize in 23, cluster architecture in 22, node or kubelet logs in 22, Ingress or Gateway API in 19 and etcd backup or restore in 19.
+\item \textbf{Exam-day friction is mostly time, the PSI browser and connectivity.} 23 reports mention time pressure or management and 22 mention running out of time; 32 mention YAML or dry-run, 22 mention docs being allowed, 16 mention imperative kubectl speed and 15 mention verification. 14 mention PSI or proctoring, 6 mention result delays and 4 mention cancellation or disconnect. No selected CKA thread reports score invalidation, an appeal or a stopped exam.
+\item \textbf{A 30-day plan fits the evidence.} Section~\ref{sec:plan} turns these reports into four weeks of work, decision triggers and an exam-day checklist.
+\end{enumerate}
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}
+\markboth{How to read this report}{How to read this report}
+
+This report answers two questions. What should you expect on the CKA exam? What should you do in the month before you take it?
+
+The evidence is public text from people who took the exam. It is not vendor marketing. Every count in this report comes from \texttt{data/summary.json}; the scripts that build it are in \texttt{scripts/}.
+
+\subsection*{Data}
+
+A script collected posts from ten Kubernetes, DevOps and infrastructure communities through the Arctic Shift archive API, covering 20 December 2025 to 20 December 2026; archive lag ends on 17 December 2026. It kept posts that name CKA, then applied the filters in Table~\ref{tab:data}. The counts come from word matching, so read the topic and resource counts as approximate.
+
+\begin{manualtable}[caption={Sample and filters},label=tab:data]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Count\\\midrule
+Posts crawled (20 December 2025 -- 17 December 2026) & 26{,}563\\
+CKA mentions in title or body & 657\\
+Crosspost duplicates removed (normalised title + author) & 68\\
+... after crosspost deduplication & 589\\
+... after excluding 209 other-exam-first titles & 380\\
+... after 67 manual exclusions (vendor, career, admin, questions, walkthroughs) & 307\\
+... with a body of 300+ characters (164 removed or short) & 143\\
+... after engagement floor: score $\ge$ 10 or comments $\ge$ 8 (91 removed) & 52\\
+Core reports kept for analysis & 52\\
+Comment threads read & 52\\
+Comments read after AutoModerator removal & 940\\
+Context posts kept separately (multi-cert or other primary) & 9\\
+Context comments read & 169\\
+Core posts with a numeric percentage score & 30\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Two limits matter throughout. First, the sample is self-selected: people who pass post more often than people who fail. Second, the score sample is 30 self-reported percentages from 52 reports, and the r/CKAExam archive ends on 24 May 2026. The reports are useful for themes, study habits and exam-day friction; the scores are not a pass-rate estimate.
+\end{notebox}
+
+\subsection*{Core and context}
+
+A core report is a post whose primary subject is CKA, with a substantial body and enough engagement to be worth reading. A context post is a multi-certification post or a post whose primary subject is another exam but which still contains usable CKA experience. Context posts are listed in Appendix Table~\ref{tab:context} and quoted with a ``context'' label, but they are never added to the core counts, score distribution or title outcomes.
+
+\begin{manualtable}[caption={Core and context posts by subreddit},label=tab:subreddits]
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Subreddit & Core posts & Context posts\\\midrule
+<<subreddit_rows>>
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is counted}
+
+A score is counted once per core post and only when the author states a CKA percentage. Practice scores, mock scores, hypothetical scores and earlier-attempt scores are excluded. Topic and resource counts are presence counts: a report that names a topic five times still counts once. One report can name several topics or resources.

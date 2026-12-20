@@ -1,0 +1,92 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A 30-day plan built from the reports of people who passed in a short time.},
+ contents={6\quad The four weeks\\ 7\quad Decision triggers\\ 8\quad Exam-day checklist}}
+
+\section{The four weeks}\label{sec:plan}
+
+This plan assumes roughly 15--20 hours a week and an exam booked at the end of week 4. If you already work with Kubernetes daily, compress the early weeks and spend the time on timed troubleshooting and verification. The domain weights put troubleshooting at 30\%, cluster architecture at 25\%, services and networking at 20\%, workloads and scheduling at 15\% and storage at 10\%.
+
+\begin{manualtable}[caption={30-day plan},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Week & Work\\\midrule
+1 & Set up a practice cluster and a browser-based terminal. Map the five domains. Cover cluster architecture, installation and configuration first: control-plane components, kubeadm, static pods, certificates, kubeconfig, CRI and etcd backup/restore. Run one cold Killer.sh or timed mock at the end of the week, then book the exam date.\\
+2 & Workloads and scheduling, then services and networking: deployments, jobs, taints, affinity, priority, requests/limits and HPA; services, Ingress, Gateway API, NetworkPolicy, CoreDNS and CNI. Do two timed sets in a browser terminal. After each set, write one line per missed task: symptom, command or manifest, verification step.\\
+3 & Troubleshooting and storage: break and fix clusters deliberately; read node, kubelet, static-pod and control-plane logs; practise etcd backup/restore, PV/PVC and ConfigMap/Secret; use \texttt{kubectl explain}, dry-run and docs lookup. Take both Killer.sh attempts if you have not already; read every solution.\\
+4 & Two timed mocks early in the week, then a full pass over your own notes and verification checklist. In the last three days, revise only: imperative commands, YAML snippets, documentation paths, context/namespace switching. Do not start a new course. The day before the exam, sleep, check PSI compatibility and prepare your ID and room.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily shape}
+
+\begin{itemize}
+\item 45--60 minutes of learning or note review.
+\item 60--90 minutes of hands-on tasks in a browser terminal, not only reading manifests.
+\item 20--30 minutes of verification practice: check pods, services, endpoints, logs, rollout status and connectivity.
+\item Once a week, deliberately break a cluster component and fix it under a timer.
+\end{itemize}
+
+\begin{notebox}
+The core stack in this sample is KodeKloud or Mumshad (41 reports), DumbITGuy or ITKiddie (35), community labs or repos (34), generic practice exams (29) and Killer.sh (27). 22 reports mention that documentation is allowed, and 32 mention YAML or dry-run. Build the habit of using the official docs and \texttt{kubectl explain} while you practise, not just memorising manifests.
+\end{notebox}
+
+\subsection{Shorter and longer timelines}
+
+All four study windows appear in the reports: 10 mention two weeks or less, 4 mention three to six weeks, 8 mention two to three months and 7 mention four months or more (Table~\ref{tab:timeline}). One report can name more than one window, so the groups overlap.
+
+\begin{itemize}
+\item \textbf{Two to three months.} Run the four weeks, then use the extra time for a second pass over missed tasks and two more timed mocks. 8 reports mention this window.
+\item \textbf{Three to six weeks.} Keep the weekly shape, but replace the full course pass with the highest-yield areas: troubleshooting, cluster lifecycle, networking and storage. 4 reports mention this window.
+\item \textbf{Two weeks or less.} Use one course or lab set and both Killer.sh attempts. Do not start a long course. 10 reports mention this window; several candidates already had Kubernetes experience, so be honest about your starting point.
+\item \textbf{Four months or more.} Use the time for depth, not more videos: build clusters, break them, and repeat timed troubleshooting until verification is automatic. 7 reports mention this window.
+\end{itemize}
+
+\clearpage
+\section{Decision triggers}
+
+CKA tasks usually start with a symptom, a target state or a constraint. Table~\ref{tab:trig} is a short list drawn from the recall topics and the most discussed themes. Use it to rehearse the first command you would run.
+
+\begin{manualtable}[caption={Symptom or requirement to first move},label={tab:trig}]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+A node or workload is broken & Check node status, kubelet and control-plane logs, static pods and events before editing manifests\\
+Etcd backup or restore is required & Use \texttt{etcdctl} with the right certs and endpoint; verify the snapshot before restoring\\
+Certificates or kubeconfig are failing & Check expiry, SANs, CA chain and context; inspect the API server and component certs\\
+A pod is pending or unschedulable & Check taints, affinity, priority, resource requests and namespace quotas\\
+A service has no endpoints & Check labels and selectors, readiness probes, targetPort and NetworkPolicy\\
+Ingress or Gateway traffic fails & Check Ingress/Gateway class, backend service, port names and controller logs\\
+DNS resolution fails & Check CoreDNS pods, service, ConfigMap and NetworkPolicy before changing workloads\\
+A workload needs to scale on load & Check resource requests, HPA metrics and the metrics pipeline\\
+Storage will not bind & Check PVC access mode, StorageClass, provisioner and PV capacity\\
+Configuration or secrets must change & Use ConfigMap or Secret, then restart or roll the workload and verify\\
+Helm or Kustomize output is wrong & Render locally, inspect the generated manifest, then apply and verify\\
+RBAC permission is denied & Check ServiceAccount, Role/RoleBinding or ClusterRole binding and the exact verb/resource\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Book when you can troubleshoot a broken cluster under a timer and verify every change, not when a course feels finished. The practice-pair table (Table~\ref{tab:cal}) includes passes that started at 50\% on Killer.sh and a two-time fail that reported 48\% and 56\%. The score sample is 30 people.
+\end{notebox}
+
+\clearpage
+\section{Exam-day checklist}
+
+\begin{enumerate}
+\item Confirm the Kubernetes version and exam environment before booking. The exam was on v1.37 when checked on 20 December 2026; v1.38 was released on 16 December 2026.
+\item Run the PSI system check, test webcam, microphone and connection, and keep your ID ready. 14 core reports mention PSI or proctoring; 4 mention cancellation or disconnect.
+\item Read the full question, including the last line: target node, namespace, version, file path, container name or documentation link may appear there.
+\item Switch context and namespace deliberately. 14 reports mention context or namespace switching.
+\item Prefer imperative commands where they are faster, then generate or edit YAML and dry-run. 16 reports mention imperative kubectl speed and 32 mention YAML or dry-run.
+\item Keep the official documentation open. 22 reports mention that docs are allowed; use version-specific pages and \texttt{kubectl explain}.
+\item Triage. If a task is not moving after a few minutes, flag it and come back. 23 reports mention time pressure and 22 mention running out of time.
+\item Verify every change: pods, services, endpoints, rollout status, logs and connectivity. 15 reports mention verification or re-checking.
+\item Do not panic if Killer.sh felt harder. The reports consistently call it harder and longer than the real exam.
+\item Avoid exam dumps and recalled-task walkthroughs. Submit when the review pass ends; 6 reports mention result delays.
+\end{enumerate}
+
+\begin{impbox}
+If the opening task feels hard, do not let it consume the clock. The failure reports in this sample name time management and a stalled troubleshooting task more often than missing knowledge. Flag, move on, and return with a clear head.
+\end{impbox}

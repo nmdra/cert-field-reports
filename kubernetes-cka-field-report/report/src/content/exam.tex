@@ -1,0 +1,231 @@
+\ManualPart{number={1}, title={What Test-Takers Report},
+ deck={What the exam felt like, what was on it, and what went wrong.},
+ contents={1\quad The exam experience\\ 2\quad Question mix\\ 3\quad Exam day, results and warnings}}
+
+\section{The exam experience}
+
+\subsection{Difficulty}
+
+The reports describe a hard, practical exam. Even people who pass comfortably describe speed and precision as the differentiator, not memorised YAML. A July 2026 pass with 88\% put it this way:
+
+\begin{clarifybox}
+``My biggest takeaway: CKA is not only about knowing Kubernetes commands. It is about understanding how cluster components work together, using documentation efficiently, troubleshooting quickly, and verifying every change you make.''\\
+\hfill --- r/devops \textperiodcentered\ 29 Jul 2026
+\end{clarifybox}
+
+A December 2025 pass framed the exam as a pressure test rather than a daily-work simulation:
+
+\begin{clarifybox}
+``I took the exam to test my limits---it's less about daily use and more about speed and precision under pressure.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 31 Dec 2025
+\end{clarifybox}
+
+Another December 2025 pass with 80\% stressed the same point:
+
+\begin{clarifybox}
+``The time pressure is real, so consistent hands-on practice is absolutely critical.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 28 Dec 2025
+\end{clarifybox}
+
+And an October 2026 pass with 93\% wrote simply: ``The exam is 100\% practical and entirely time-bound.''. The mix matters: some candidates arrive with years of Kubernetes operations, while others start from a course and a few weeks of labs. Both groups report that hands-on speed and verification are what the exam rewards.
+
+\subsection{Exam facts and domains}
+
+Table~\ref{tab:format} lists the official frame and the delivery details reported in the 52 core reports. The official facts were checked on 2026-12-20; they are not derived from Reddit.
+
+\begin{manualtable}[caption={Exam and delivery facts},label=tab:format]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Detail\\\midrule
+Format & Online proctored, performance-based\\
+Tasks & Not officially fixed; community reports cite ~15-20 tasks\\
+Time & 120 minutes\\
+Pass mark & 66\%\\
+Fee & \$445 (official list price)\\
+Validity & 2 years\\
+Scheduling window & 12 months from purchase\\
+Attempts & 2 exam attempts included\\
+Simulator & Two Killer.sh attempts\\
+Prerequisites & None\\
+Kubernetes version at check & v1.37 (checked 2026-12-20); v1.38 released 2026-12-16\\
+CARE renewal & Started 2026-01-01; CKA or CKAD earned or recertified on/after 2026-01-01 renews a previously held KCNA; CKS earned or recertified on/after 2026-06-18 renews CKA.\\
+Kubestronaut & Requires KCNA, KCSA, CKA, CKAD and CKS; CKNE becomes a requirement on 2027-02-15.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{manualtable}[caption={CKA domain weights},label=tab:domains]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Domain & Weight\\\midrule
+Cluster Architecture, Installation and Configuration & 25\% \\
+Workloads and Scheduling & 15\% \\
+Services and Networking & 20\% \\
+Storage & 10\% \\
+Troubleshooting & 30\% \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+The domain weights put troubleshooting first at 30\%, followed by cluster architecture, installation and configuration at 25\%, services and networking at 20\%, workloads and scheduling at 15\%, and storage at 10\%. The recall posts track that shape loosely: troubleshooting and broken-cluster work is the most named topic, and installation, networking, storage and scheduling all appear regularly.
+
+\subsection{A performance-based exam with documentation open}
+
+CKA is not multiple choice. Candidates work in a live terminal and cluster environment. The reports repeatedly describe three skills: finding the right YAML or command quickly, typing or editing it accurately, and verifying that the cluster actually changed. 32 core reports mention YAML or dry-run, 22 mention that documentation is allowed, and 15 mention verification or re-checking.
+
+\begin{clarifybox}
+``You don't memorize YAML. You memorize where to find it in the docs.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 31 Dec 2025
+\end{clarifybox}
+
+A July 2026 pass added a warning about version-specific documentation:
+
+\begin{clarifybox}
+``Use the documentation provided in the question. Some topics, especially Gateway API, Helm, Calico, Argo CD, and container runtime installation, are easier when you follow the version-specific documentation instead of relying on memory.''\\
+\hfill --- r/devops \textperiodcentered\ 29 Jul 2026
+\end{clarifybox}
+
+Another pass called the same skill ``docs muscle memory'':
+
+\begin{clarifybox}
+``That “docs muscle memory” is huge for speed.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 25 Feb 2026
+\end{clarifybox}
+
+A March 2026 pass with 96\% warned that a successful command is not the same as a completed task:
+
+\begin{clarifybox}
+``Always verify your work. A command completing successfully does not mean the task is done.''\\
+\hfill --- r/devops \textperiodcentered\ 29 Jul 2026
+\end{clarifybox}
+
+\begin{tipbox}
+Do not memorise long manifests. Practise opening the official documentation, using \texttt{kubectl explain} and dry-run, and then checking the result with \texttt{kubectl get}, \texttt{describe} or logs. The reports treat documentation lookup as an exam skill, not a fallback.
+\end{tipbox}
+
+\subsection{The clock}
+
+120 minutes for roughly 15--20 tasks leaves very little slack for a broken cluster or a YAML mistake. 23 core reports mention time pressure or time management and 22 mention running out of time; 12 mention flagging and review. A March 2026 pass with 96\% explained the triage rule:
+
+\begin{clarifybox}
+``Time management is VERY VERY important. And it's only possible if you skip questions that take more than 5 minutes to solve. Because there is a partial scoring system. So it's better to move on.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 10 Mar 2026
+\end{clarifybox}
+
+A December 2025 pass with 83\% gave a tighter threshold:
+
+\begin{clarifybox}
+``Skip and flag anything that takes more than 2-3 minutes on first attempt. Come back later.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 31 Dec 2025
+\end{clarifybox}
+
+Two passes show what finishing early can look like. One finished the first pass with about 40 minutes left and used the time to double-check everything; another completed 14 of 16 tasks with around 35 minutes remaining. Those are anecdotes from strong runs, not a target pace.
+
+\begin{impbox}
+The failure posts in this sample are dominated by time management. One candidate scored 61\% on a first attempt and wrote that most of the struggle was a broken-cluster troubleshooting task under time pressure. Another scored 40\% and named time management as the main difficulty. If a task is not moving, flag it and move on; partial credit is better than a stalled clock.
+\end{impbox}
+
+\subsection{What the questions test}
+
+The recall posts point to operational tasks rather than definitions. In rough order of how often they are named:
+
+\begin{enumerate}
+\item \textbf{Troubleshoot a broken cluster or workload.} Check nodes, kubelet, static pods, control-plane components and logs before changing manifests. 38 reports name troubleshooting or broken-cluster work.
+\item \textbf{Build and schedule workloads.} Deployments, pods, jobs, taints, affinity, priority and resource requests appear in 33 reports on workloads or scheduling and 16 on requests, limits or HPA.
+\item \textbf{Connect services.} Services, Ingress, Gateway API, NetworkPolicy, CoreDNS and CNI configuration appear across 31 reports on services or networking, 19 on Ingress or Gateway API, 17 on CNI and 11 on CoreDNS.
+\item \textbf{Install, upgrade and secure the cluster.} kubeadm, certificates, kubeconfig, CRI, static pods, audit logs and etcd backup or restore are recurring topics; etcd backup or restore alone appears in 19 reports.
+\item \textbf{Store and configure.} PV/PVC storage appears in 16 reports and ConfigMap/Secret in 7; Helm or Kustomize appears in 23.
+\item \textbf{Verify.} The reports emphasise checking endpoints, rollout status, logs and connectivity, not just a zero exit code.
+\end{enumerate}
+
+\section{Question mix}
+
+Figure~\ref{fig:topics} counts topic names across the 52 core reports. One report can name several topics. The long tail is real: a topic named in 5 or 6 reports is still worth practising, especially when it sits inside a high-weight domain.
+
+\begin{manualfigure}[type={Chart}, title={Topics named per 52 core CKA reports}, label=fig:topics,
+ caption={Core posts naming each tracked topic (of 52 reports). Navy marks the eight most-named themes, azure the next six, and teal the rest. One report can name several topics; word matching is approximate.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=4.8pt, bar shift=0pt, width=0.86\linewidth, height=13.3cm,
+  enlarge y limits=0.02, xmin=0, xmax=45,
+  xlabel={reports naming the topic}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\tiny,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=false, xmajorgrids=true,
+  grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\tiny,color=MutedInk},
+  ytick={1,...,23},
+  yticklabels={{Troubleshooting / broken cluster}, {Workloads / scheduling}, {Services / networking}, {Helm / Kustomize}, {Cluster architecture / control plane}, {Node / kubelet / logs}, {Ingress / Gateway API}, {etcd backup / restore}, {Static pods / manifests}, {CNI / Calico / Flannel}, {Audit logs / API server}, {Resource requests / limits / HPA}, {Storage / PV / PVC}, {CRI / container runtime}, {Certificates / TLS / kubeconfig}, {kubeadm / install / upgrade}, {CoreDNS / DNS}, {CRDs / operators}, {Metrics / logs / events}, {Taints / affinity / priority}, {ConfigMap / Secret}, {NetworkPolicy}, {RBAC / authn / authz}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {(38,1) (33,2) (31,3) (23,4) (22,5) (22,6) (19,7) (19,8)};
+\addplot[fill=ChartAqua!70,draw=ChartAqua] coordinates {(18,9) (17,10) (16,11) (16,12) (16,13) (15,14)};
+\addplot[fill=ChartPlum!45,draw=ChartPlum] coordinates {(13,15) (12,16) (11,17) (10,18) (10,19) (10,20) (7,21) (6,22) (5,23)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\clearpage
+\subsection{Topics named in first-hand reports}
+
+The table groups the topic families that appear in recall and study posts. Use it as a reading list, not a prediction of the exact task mix on your form.
+
+\begin{manualtable}[caption={Topics named in CKA reports},label=tab:recall]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Group & Named in reports\\\midrule
+Troubleshooting and control plane & Broken cluster, node/kubelet logs, static pods, API server audit logs, certificates, kubeconfig\\
+Workloads and scheduling & Deployments, pods, jobs, taints, affinity, priority, resource requests and limits, HPA\\
+Services and networking & Services, Ingress, Gateway API, NetworkPolicy, CoreDNS, CNI (Calico, Flannel)\\
+Cluster lifecycle & kubeadm install and upgrade, control-plane architecture, CRI/container runtime, certificates\\
+Storage and configuration & PV, PVC, StorageClass, ConfigMap, Secret, Helm, Kustomize, CRDs and operators\\
+Observability and verification & Metrics, logs, events, rollout status, endpoint checks, dry-run and re-check\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+The top counts are troubleshooting/broken cluster (38), workloads/scheduling (33), services/networking (31), Helm/Kustomize (23), cluster architecture/control plane (22), node/kubelet/logs (22), Ingress/Gateway API (19) and etcd backup/restore (19). Static pods/manifests (18), CNI/Calico/Flannel (17), audit logs/API server (16), resource requests/limits/HPA (16) and storage/PV/PVC (16) follow closely.
+
+\begin{notebox}
+The counts are presence counts from 52 self-selected posts. They do not measure how many questions a form contains. In particular, RBAC/authn/authz appears in only 5 core reports and NetworkPolicy in 6, yet both are legitimate Kubernetes administration skills that belong in preparation. Use the official domain list beside the sample.
+\end{notebox}
+
+\section{Exam day, results and warnings}\label{sec:inval}
+
+\subsection{PSI, connectivity and the exam environment}
+
+The exam is delivered online through a proctored browser environment. 14 core reports mention PSI or proctoring and 15 mention online proctoring more broadly; no selected report mentions a test centre. The reports describe a clunky or slow environment and occasional connectivity problems.
+
+\begin{clarifybox}
+``Copy--paste did not work from the questions panel to the terminal after 4th question onward, though it worked fine from the docs to the terminal.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 28 Dec 2025
+\end{clarifybox}
+
+\begin{clarifybox}
+``One of the biggest issues I faced was not being able to use Ctrl + F inside the PSI Secure Browser to search within the Kubernetes documentation.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 31 Jan 2026
+\end{clarifybox}
+
+Connectivity drops can be costly because the timer keeps running. One November 2026 report described a dropped connection about an hour in and roughly 20 minutes lost to reconnection and identity verification; a February 2026 candidate reported a PSI browser disconnect after about 14 questions and roughly 20 minutes lost to repeating the screening process.
+
+\begin{itemize}
+\item \textbf{Check the environment before you start.} Run the PSI compatibility check, test your webcam and microphone, and have your ID ready. One report described a proctor struggling to verify a blurry ID on webcam.
+\item \textbf{Know the clipboard shortcuts.} Copy/paste between the question panel, terminal and documentation can behave differently from your desktop; 6 reports mention copy/paste.
+\item \textbf{Expect a slow console.} One pass warned that the environment feels noticeably slow compared with a newer laptop. Practise in a browser-based terminal, not only a local shell.
+\item \textbf{Keep the connection stable.} Use a wired connection if possible and avoid starting the exam on a marginal link.
+\end{itemize}
+
+\subsection{Results and retakes}
+
+6 core reports mention result timing or delays. One December 2025 pass described the wait as nerve-wracking before the result arrived. The sample does not support a precise result-delay estimate; plan for a wait rather than a result within minutes.
+
+27 core reports mention retaking or failing, and 8 titles claim a fail. Two scores from earlier attempts were excluded from the score distribution so that a retake report contributes its latest or reported outcome once. The two excluded prior-attempt scores are 61\% and 65/66; both authors later passed.
+
+\subsection{Invalidation and integrity}
+
+No selected CKA thread reports score invalidation, data forensics, an appeal or a stopped exam. One report describes a proctor warning about ``talking'' and a one-time eligibility reset; that is a proctoring incident, not a score invalidation. The summary counts zero in every invalidation category. That is a finding about this 52-report sample, not proof that invalidation never happens.
+
+\begin{warnbox}
+Do not use exam dumps or recalled task walkthroughs. This report excludes recalled-task walkthroughs from the sample for the same reason: they are not reliable study evidence and using them risks your certification. The official Linux Foundation and CNCF policies apply.
+\end{warnbox}
+
+\subsection{Costs and scheduling}
+
+The official CKA fee is \$445, with 2 attempts included and 12 months to schedule. 8 core reports mention scheduling or vouchers. Several candidates describe buying the exam with a voucher or discount; others mention that the price makes a failed attempt painful. Check the voucher expiry and the rescheduling rules before you book.

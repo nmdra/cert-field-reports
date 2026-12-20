@@ -1,0 +1,142 @@
+\clearpage
+\section*{Score distribution}
+\addcontentsline{toc}{section}{Score distribution}
+\markboth{Score distribution}{Score distribution}
+
+The core sample contains one reported score: 850 on a reported scale, from the April 2026 pass report. It is not a percentage and is not converted. The other core report states no score. There are no core percentage scores, so no score histogram is shown.
+
+\begin{manualtable}[caption={Score record in the core and context samples},label={tab:scores}]
+\begin{tabularx}{\linewidth}{@{}Xl@{}}
+\toprule
+Record & Value\\\midrule
+Core scale scores & 1 (850, reported scale)\\
+Core percentage scores & 0\\
+Core median, mean, minimum, maximum & not computed (one scale value)\\
+Context percentage mentions & 93\% (context post); 90\% (outcome-only post)\\
+Context scores used in core statistics & none\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+One scale score and no percentage scores cannot be described as a distribution. The context post that mentions 93\% and the outcome-only post that mentions 90\% are shown only as context. Do not average, convert or compare the scale value with the percentages.
+\end{warnbox}
+
+\clearpage
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the 2 core reports. Each title links to the original post.
+
+\begin{manualtable}[caption={Core reports in the sample (titles shortened)},label={tab:posts}]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+5 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1utdvcb/}{data usage per exam} & 3 \\
+5 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1sietks/}{Passed KCNA (850 score) -- harder than expected, some tips} & 2 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\clearpage
+\section*{Context posts}
+\addcontentsline{toc}{section}{Context posts}
+\markboth{Context posts}{Context posts}
+
+Table~\ref{tab:context} lists the 8 context posts: multi-certification posts or posts whose primary subject is another exam. They are not part of the core sample or any core denominator.
+
+\begin{manualtable}[caption={Context posts (excluded from core counts)},label={tab:context}]
+\begin{tabularx}{\linewidth}{@{}r>{\raggedright\arraybackslash}Xllr@{}}
+\toprule
+Score & Title & Subreddit & Date & Comments\\\midrule
+35 & \href{https://www.reddit.com/r/devops/comments/1w45n0z/}{My 3-month journey to becoming a Kubestronaut} & r/devops & 2026-09-01 & 5 \\
+33 & \href{https://www.reddit.com/r/CKAExam/comments/1qrei2k/}{Passed CKS with 85\% - Tips \& Feedback} & r/CKAExam & 2026-01-30 & 14 \\
+18 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/}{How I passed CKA, CKAD, CKS, KCNA \& KCSA (Kubestronaut) in 28 days.} & r/KubernetesCerts & 2026-04-12 & 11 \\
+13 & \href{https://www.reddit.com/r/CKAExam/comments/1psqkp5/}{My CKA resources and tips} & r/CKAExam & 2025-12-22 & 25 \\
+10 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/}{CKA, CKAD, CKS trifecta} & r/KubernetesCerts & 2026-08-18 & 16 \\
+9 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/}{CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?} & r/KubernetesCerts & 2026-11-26 & 11 \\
+9 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1y497c0/}{CARE program + Kubestronaut: does recertifying CKS early (6 months before expiry) extend CKA/KCSA/KCNA and keep my status?} & r/KubernetesCerts & 2026-11-24 & 3 \\
+7 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1vjrjhi/}{CKAD \& CKS} & r/KubernetesCerts & 2026-08-09 & 4 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{Outcome-only post}
+
+Table~\ref{tab:outcomeonly} lists the one outcome-only post: a short KCSA advice thread that mentions an earlier KCNA pass with 90\%. It is not a substantial exam report and is excluded from the core sample.
+
+\begin{manualtable}[caption={Outcome-only post (excluded from core counts)},label={tab:outcomeonly}]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Post & Extracted mention\\\midrule
+\href{https://www.reddit.com/r/KubernetesCerts/comments/1wydbhz/}{Need advice for KCSA} & Hey all, I'm going to take the KCSA. I already cleared the KCNA with 90\%. I need advice or tips. Is KodeKloud enough to pass the exam, or do I need anything else? \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section*{Method and limits}
+\markboth{Method and limits}{Method and limits}
+
+\subsection*{Method}
+
+A script collected posts from ten communities through the Arctic Shift archive API for 20 December 2025 to 17 December 2026; archive lag ends on 17 December 2026. The 26,563 raw posts produced 53 KCNA mentions. After 5 crosspost duplicates (normalised title + author) were removed, 48 unique posts remained; all 48 had a KCNA-primary title. Removing 24 manually excluded IDs (vendor or self-promotion, career or job posts, admin questions, non-report question threads and off-topic posts) left 12. A body of at least 300 characters removed 10 short or deleted posts and left 2 core reports. The KCNA sample uses all substantial bodies after manual exclusions, so no post was removed by an engagement floor.
+
+Comments were collected for both core reports and 8 context posts: 2 core threads have 6 comments after AutoModerator boilerplate was removed, and the context threads have 149. One short outcome-only post is kept separately. Counts come from case-insensitive word matching; repeated advice inside one post counts once per post. Scores use at most one value per core post; the single core value is a reported scale score (850) and is kept separate from the context percentages. Quoted sentences were checked against the stored text in \texttt{data/summary.json} by \texttt{scripts/curate\_evidence.py}.
+
+The official facts in Tables~\ref{tab:format} and~\ref{tab:domains} (60 questions, 90 minutes, 75\% pass mark, \$250 fee, two attempts, 12 months to schedule, two-year validity, no prerequisites, four domain weights, Kubernetes version, v1.38 release, CARE and Kubestronaut notes) are recorded in \texttt{summary.json} and come from Linux Foundation and CNCF sources checked on 2026-12-20, not from Reddit reports.
+
+\subsection*{Limits}
+
+\begin{itemize}
+\item \textbf{Two core reports.} The core sample is 2 posts and 1 scale score. Every core count is 1 or 2 posts. Do not generalise a pass rate, study time or topic ranking from it.
+\item \textbf{Context is not core.} The 8 context posts and 1 outcome-only post add useful study ideas and comments, but they discuss multi-certification paths or another exam. They are labelled and never merged into core counts, scores or outcomes.
+\item \textbf{No usable r/ckad archive.} The project could not obtain usable archive metadata for r/ckad. Both core KCNA reports come from r/KubernetesCerts; context posts come from r/KubernetesCerts (5), r/CKAExam (2) and r/devops (1). The r/CKAExam archive stops on 24 May 2026.
+\item \textbf{Score formats are mixed.} The core report states 850 on a reported scale; context and outcome-only posts mention percentages (93\% and 90\%). The formats are not converted or averaged.
+\item \textbf{Self-selected sample.} One core title claims a pass and one is neutral; there are no fail-titled core reports. People who fail or do not post are under-represented.
+\item \textbf{Word-matching counts.} Topic and resource counts are approximate presence counts. A report can name several topics or resources.
+\item \textbf{Recall bias.} Authors describe what they noticed. The topic counts are not official domain weights and should not be read as a question blueprint.
+\item \textbf{Deleted and removed posts.} Removed or deleted bodies are excluded; comments were read for both core threads, but archive threads can be incomplete and AutoModerator boilerplate was dropped.
+\item \textbf{Self-report.} Scores, outcomes and study times are taken as posted and were not verified with the Linux Foundation or CNCF.
+\item \textbf{No invalidation evidence.} No selected KCNA thread reports score invalidation, data forensics, an appeal or a stopped exam. That is a gap in the sample, not evidence that no such cases exist.
+\item \textbf{No vendor material.} This report uses no exam dumps and no live exam questions. It summarises public posts only.
+\end{itemize}
+
+Use this report for orientation and study ideas; use the official Linux Foundation and CNCF exam pages for the current domain weights, question format and version. Confirm the current guide before booking.
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This is the first edition of the KCNA field report, dated 20 December 2026. There is no earlier KCNA edition in this project, so no prior-edition comparison is shown.
+
+\begin{manualtable}[caption={Edition record},label={tab:changelog}]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & First edition\\\midrule
+Report date & 20 December 2026\\
+Crawl window & 20 December 2025 -- 17 December 2026\\
+Selected post range & 11 April 2026 -- 11 July 2026\\
+Posts crawled & 26{,}563\\
+KCNA mentions in title or body & 53\\
+Core reports kept & 2\\
+Context posts kept separately & 8\\
+Outcome-only posts kept separately & 1\\
+Comment threads read (core) & 2\\
+Comments read after AutoModerator removal (core) & 6\\
+Context comments read & 149\\
+Core scale scores & 1\\
+Core percentage scores & 0\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is in this edition}
+
+\begin{itemize}
+\item \textbf{Shared crawl.} The report reuses the 26,563-post crawl of ten communities through 17 December 2026. The selected KCNA core sample runs from 11 April 2026 to 11 July 2026.
+\item \textbf{KCNA floor.} The sample keeps all substantial KCNA-primary bodies of 300+ characters after manual exclusions, leaving 2 core reports; 8 multi-cert or other-primary posts are kept separately as context and 1 short post as outcome-only.
+\item \textbf{New analysis.} Scores, resources, topics, study windows, practice pairs and exam-day logistics were computed for KCNA, with the core scale score and context percentages kept separate and an explicit no-invalidation observation.
+\item \textbf{First-edition cover and palette.} The report follows the shared field-report template with a sky and teal palette, the official KCNA badge on a transparent background, and the same page geometry.
+\end{itemize}

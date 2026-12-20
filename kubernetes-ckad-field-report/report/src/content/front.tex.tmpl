@@ -1,0 +1,114 @@
+\FieldReportCover{%
+ eyebrow={CERTIFIED KUBERNETES APPLICATION DEVELOPER},%
+ meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ titleone={CKAD},%
+ titletwo={Field Report},%
+ subtitle={What test-takers report about the CKAD exam.},%
+ metricone={26{,}563},%
+ metriconelabel={POSTS CRAWLED},%
+ metrictwo={7},%
+ metrictwolabel={CORE REPORTS},%
+ metricthree={6},%
+ metricthreelabel={PUBLISHED SCORES},%
+ tagonelabel={EVIDENCE},%
+ tagtwolabel={RESOURCES},%
+ tagthreelabel={TIMING},%
+ tagfourlabel={STUDY PLAN},%
+ companion={Companion data: 26,563 posts \textperiodcentered\ 7 core reports \textperiodcentered\ 91 comments \textperiodcentered\ 6 scores.},%
+ footereyebrow={CKAD \textperiodcentered\ FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ footertitle={CKAD Field Report},%
+ footersub={Evidence from r/KubernetesCerts, r/CKAExam, r/devops},%
+ footermeta={7 REPORTS \textperiodcentered\ 6 SCORES},%
+ footerlineone={Independent study material.},%
+ footerlinetwo={Not an official Linux Foundation or CNCF publication.}%
+}
+\clearpage
+\markboth{Contents}{Contents}
+\tableofcontents
+\clearpage
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+\markboth{Executive summary}{Executive summary}
+
+\begin{recentupdates}
+\textbf{Recent window (1--17 December 2026).}
+The shared crawl added 995 raw posts for 1--17 December; 1 met the CKAD selection filters (``Passed CKAD on second attempt!'', r/KubernetesCerts, 13 December). The selected CKAD core sample runs from 5 May 2026 to 13 December 2026. This is the first CKAD edition; there is no earlier CKAD edition in this project to compare.
+
+\textbf{Small-sample warning.}
+This report has only 7 core reports and 6 published scores. It is a thin qualitative sample, not a statistical picture of CKAD candidates. Context posts (8) are kept separate and never merged into the core counts.
+\end{recentupdates}
+
+\begin{warnbox}
+Read this edition as a small collection of first-hand experiences. Seven reports cannot support a pass rate, a topic ranking with confidence, or a study-time estimate. The themes are useful because they are concrete; the counts are not precise population estimates.
+\end{warnbox}
+
+\begin{enumerate}
+\item \textbf{The core evidence base is 7 reports.} A shared crawl of 26,563 posts produced 197 CKAD mentions. After 30 crosspost duplicates were removed, 167 unique posts remained; 104 were other-exam-first titles, 14 were manually excluded and 28 had short or removed bodies. Of 17 posts with a 300+ character body, 10 failed the engagement floor (score 5+ or 5+ comments), leaving 7 core reports. All 7 threads have comments: 91 after AutoModerator removal.
+\item \textbf{Eight further posts are context only.} They discuss CKAD alongside another certification or a different primary exam. They add 108 comments and two CKAD scores (both 76\%), but they are excluded from the core outcome and score denominators throughout.
+\item \textbf{No usable r/ckad archive exists.} The project could not obtain usable archive metadata for r/ckad, so the CKAD evidence comes from r/KubernetesCerts (6 core reports), r/devops (1) and context posts from r/KubernetesCerts and r/CKAExam. The r/CKAExam archive also stops on 24 May 2026 because of a subreddit restriction.
+\item \textbf{The score sample is 6 percentage scores.} They are 65, 80, 85, 87, 90 and 91: median 86.0, mean 83.0, minimum 65 and maximum 91. Five are at or above the 66 pass mark and one is below it (the 65 is a fail by 1\%). These are six self-selected posts, not a pass rate.
+\item \textbf{Title outcomes are mixed and mostly neutral.} 3 titles claim a pass, 1 claims a fail and 3 make neither claim. 2 reports mention retaking or failing. Neither count is a population pass rate.
+\item \textbf{The exam is performance-based and time-bound.} The official format is an online proctored, performance-based exam of 120 minutes with a 66\% pass mark, a \$445 fee, two attempts, two Killer.sh simulator attempts, 12 months to schedule and a two-year validity. No task count is fixed officially; community reports cite roughly 15--20 tasks. The five domains are weighted 20/20/15/25/20, with application environment, configuration and security the largest at 25\%.
+\item \textbf{Study windows are thin.} 2 core reports mention two weeks or less, 1 mentions three to six weeks, 1 mentions two to three months and none mentions four months or more. Three core reports do not state a clear window.
+\item \textbf{The core resource stack is labs, mocks and Killer.sh.} Community labs or repos appear in 6 of 7 core reports, generic practice exams in 5, Killer.sh in 4, Killercoda in 4, KodeKloud or Mumshad in 4 and the official Kubernetes docs in 3. Context posts add Killer.sh (7), practice exams (7), community labs (6) and KodeKloud (6).
+\item \textbf{Jobs, images, Helm/Kustomize, networking and configuration lead the topic counts.} Jobs or CronJobs appear in all 7 core reports; container images/workloads, Helm/Kustomize and services/NetworkPolicy/Ingress appear in 6 each; authn/authz/admission, ConfigMaps/Secrets and requests/limits/quotas appear in 5 each.
+\item \textbf{Exam-day friction is speed, YAML accuracy and verification.} 4 reports mention YAML speed or imperative kubectl, 4 mention Killer.sh, 4 mention \texttt{kubectl explain} or docs lookup, 3 mention context or namespace switching, 2 mention copy/paste, 2 mention verification and 2 mention vim. No selected CKAD thread reports score invalidation, an appeal or a stopped exam.
+\item \textbf{A 30-day plan is a starting shape, not a validated schedule.} Section~\ref{sec:plan} adapts the reports to four weeks, decision triggers and an exam-day checklist, with the small-sample caveat kept visible.
+\end{enumerate}
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}
+\markboth{How to read this report}{How to read this report}
+
+This report answers two questions. What should you expect on the CKAD exam? What should you do in the month before you take it?
+
+The evidence is public text from people who took the exam. It is not vendor marketing. Every count in this report comes from \texttt{data/summary.json}; the scripts that build it are in \texttt{scripts/}. With 7 core reports, the report is closer to a structured reading of a few detailed posts than to a survey.
+
+\subsection*{Data}
+
+A script collected posts from ten Kubernetes, DevOps and infrastructure communities through the Arctic Shift archive API, covering 20 December 2025 to 20 December 2026; archive lag ends on 17 December 2026. It kept posts that name CKAD, then applied the filters in Table~\ref{tab:data}. The counts come from word matching, so read the topic and resource counts as approximate.
+
+\begin{manualtable}[caption={Sample and filters},label=tab:data]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Count\\\midrule
+Posts crawled (20 December 2025 -- 17 December 2026) & 26{,}563\\
+CKAD mentions in title or body & 197\\
+Crosspost duplicates removed (normalised title + author) & 30\\
+... after crosspost deduplication & 167\\
+... after excluding 104 other-exam-first titles & 63\\
+... after 14 manual exclusions (vendor, admin, question threads) & 45\\
+... with a body of 300+ characters (28 removed or short) & 17\\
+... after engagement floor: score $\ge$ 5 or comments $\ge$ 5 (10 removed) & 7\\
+Core reports kept for analysis & 7\\
+Comment threads read & 7\\
+Comments read after AutoModerator removal & 91\\
+Context posts kept separately (multi-cert or other primary) & 8\\
+Context comments read & 108\\
+Core posts with a numeric percentage score & 6\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+The core sample is 7 reports and 6 scores. The main risk in reading this report is over-interpreting a count: one post can move a topic from ``some'' to ``most''. Where a count is 1 or 2, treat it as a single anecdote. Context posts are labelled and never merged into the core denominators.
+\end{warnbox}
+
+\subsection*{Core and context}
+
+A core report is a post whose primary subject is CKAD, with a substantial body and enough engagement to be worth reading. A context post is a multi-certification post or a post whose primary subject is another exam but which still contains usable CKAD experience. Context posts are listed in Appendix Table~\ref{tab:context} and quoted with a ``context'' label, but they are never added to the core counts, score distribution or title outcomes.
+
+\begin{manualtable}[caption={Core and context posts by subreddit},label=tab:subreddits]
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Subreddit & Core posts & Context posts\\\midrule
+<<subreddit_rows>>
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is counted}
+
+A score is counted once per core post and only when the author states a CKAD percentage. Practice scores, mock scores, hypothetical scores and other-exam scores are excluded. The 65\% score is inferred from a report that says the author failed by 1\% against the 66\% pass mark; it is included as 65 because the inference is explicit. Topic and resource counts are presence counts: a report that names a topic five times still counts once. One report can name several topics or resources.

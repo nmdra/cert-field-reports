@@ -1,0 +1,118 @@
+\FieldReportCover{%
+ eyebrow={KUBERNETES AND CLOUD NATIVE ASSOCIATE},%
+ meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ titleone={KCNA},%
+ titletwo={Field Report},%
+ subtitle={What test-takers report about the KCNA exam.},%
+ metricone={26{,}563},%
+ metriconelabel={POSTS CRAWLED},%
+ metrictwo={2},%
+ metrictwolabel={CORE REPORTS},%
+ metricthree={1},%
+ metricthreelabel={PUBLISHED SCORE},%
+ tagonelabel={EVIDENCE},%
+ tagtwolabel={RESOURCES},%
+ tagthreelabel={TIMING},%
+ tagfourlabel={STUDY PLAN},%
+ companion={Companion data: 26,563 posts \textperiodcentered\ 2 core reports \textperiodcentered\ 8 context posts \textperiodcentered\ 6 core comments \textperiodcentered\ 1 core score.},%
+ footereyebrow={KCNA \textperiodcentered\ FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ footertitle={KCNA Field Report},%
+ footersub={Evidence from r/KubernetesCerts and wider communities},%
+ footermeta={2 REPORTS \textperiodcentered\ 1 SCORE},%
+ footerlineone={Independent study material.},%
+ footerlinetwo={Not an official Linux Foundation or CNCF publication.}%
+}
+\clearpage
+\markboth{Contents}{Contents}
+\tableofcontents
+\clearpage
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+\markboth{Executive summary}{Executive summary}
+
+\begin{recentupdates}
+\textbf{Recent window (1--17 December 2026).}
+The shared crawl added 995 raw posts for 1--17 December; none met the KCNA selection filters. The selected KCNA core sample runs from 11 April 2026 to 11 July 2026. This is the first KCNA edition; there is no earlier KCNA edition in this project to compare.
+
+\textbf{Very small core sample.}
+Only 2 standalone KCNA reports met the selection rules. The report adds 8 multi-certification context posts and 1 short outcome-only post, all labelled separately. It cannot support a pass rate, a stable topic ranking or a study-time estimate. Read it as a small annotated record, not a survey.
+\end{recentupdates}
+
+\begin{warnbox}
+Two core reports are not an evidence base for statistics. Every percentage, topic count and resource count in the core sample is one or two posts. The context posts are more numerous (8 posts, 149 comments) but they discuss KCNA as part of a multi-certification path, so they are never merged into core counts, scores or outcomes.
+\end{warnbox}
+
+\begin{enumerate}
+\item \textbf{The core evidence base is 2 reports.} A shared crawl of 26,563 posts produced 53 KCNA mentions. After 5 crosspost duplicates were removed, 48 unique posts remained; all 48 had a KCNA-primary title. After 24 manual exclusions, 12 posts remained; 10 had short or removed bodies, leaving 2 substantial core reports. No selected post was removed by an engagement floor. Both threads have comments: 6 after AutoModerator removal.
+\item \textbf{Eight context posts and one outcome-only post sit outside the core sample.} The context posts add 149 comments; they cover multi-certification journeys, CARE renewal, Kubestronaut, scheduling and score formats. The outcome-only post is a short KCSA advice thread that mentions an earlier KCNA pass. None is merged into the core denominators.
+\item \textbf{The sample is almost entirely r/KubernetesCerts.} Both core reports come from r/KubernetesCerts. Context posts come from r/KubernetesCerts (5), r/CKAExam (2) and r/devops (1). The r/CKAExam archive stops on 24 May 2026 because of a subreddit restriction.
+\item \textbf{The core score record is one reported scale score.} One core report states 850 on a reported scale; it does not state a percentage. The other core post is about exam data usage and states no score. Two context posts mention KCNA percentages (93\% and 90\%) in passing, but they are not core scores and are not averaged or converted.
+\item \textbf{Core title outcomes are 1 pass and 1 neutral.} There are no fail-titled core reports. That does not mean KCNA has no failures; it means this 2-report core sample contains none.
+\item \textbf{KCNA is a multiple-choice exam.} The official format is an online proctored multiple-choice exam of 60 questions in 90 minutes with a 75\% pass mark, a \$250 fee, two attempts, 12 months to schedule and a two-year validity. There are no prerequisites. The four domains are weighted 44/28/16/12: Kubernetes Fundamentals 44\%, Kubernetes Orchestration 28\%, Cloud Native Application Delivery 16\% and Cloud Native Architecture 12\%.
+\item \textbf{One core report calls it harder than expected.} The April 2026 pass with 850 wrote that the exam was harder than expected and harder than typical cloud practitioner exams. The other core report is a practical note on internet data usage: it estimates around 200 MB per 30 minutes and roughly 600--700 MB for the full KCNA exam.
+\item \textbf{Study-window evidence is context-only.} No core report states a study window. Context posts mention two weeks or less (4), three to six weeks (1), two to three months (4) and four months or more (2); these overlap and describe multi-certification paths, not standalone KCNA prep.
+\item \textbf{Resources are thin in the core sample and broader in context.} One core report names practice exams and one names YouTube courses. Context posts name practice exams (7), KodeKloud or Mumshad (5), community notes or repos (4), official Kubernetes docs (3), YouTube courses (3) and Linux Foundation LFS250 (2).
+\item \textbf{Exam-day logistics are mostly context-level.} One core report covers data usage and one mentions scheduling or vouchers; both core reports discuss score format. Context posts add Kubestronaut (8), score format (6), retakes or attempts (5), scheduling or vouchers (5) and CARE renewal (3). No selected KCNA thread reports score invalidation, an appeal or a stopped exam.
+\item \textbf{A 30-day plan is offered with a caveat.} Section~\ref{sec:plan} maps the official domains and the context reports to four weeks, decision triggers and an exam-day checklist. It is a study scaffold, not a plan validated by a large KCNA sample.
+\end{enumerate}
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}
+\markboth{How to read this report}{How to read this report}
+
+This report answers two questions. What should you expect on the KCNA exam? What should you do in the month before you take it?
+
+The evidence is public text from people who took or discussed the exam. It is not vendor marketing. Every count in this report comes from \texttt{data/summary.json}; the scripts that build it are in \texttt{scripts/}. With 2 core reports, the honest summary is that the public record in this archive is very thin. The official exam facts and the context posts carry most of the practical guidance.
+
+\subsection*{Data}
+
+A script collected posts from ten Kubernetes, DevOps and infrastructure communities through the Arctic Shift archive API, covering 20 December 2025 to 20 December 2026; archive lag ends on 17 December 2026. It kept posts that mention KCNA, then applied the filters in Table~\ref{tab:data}. The counts come from word matching, so read the topic and resource counts as approximate.
+
+\begin{manualtable}[caption={Sample and filters},label=tab:data]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Count\\\midrule
+Posts crawled (20 December 2025 -- 17 December 2026) & 26{,}563\\
+KCNA mentions in title or body & 53\\
+Crosspost duplicates removed (normalised title + author) & 5\\
+... after crosspost deduplication & 48\\
+... after excluding 0 other-exam-first titles & 48\\
+... after 24 manual exclusions (vendor, career, admin, questions, off-topic) & 12\\
+... with a body of 300+ characters (10 removed or short) & 2\\
+... after engagement floor (no post removed) & 2\\
+Core reports kept for analysis & 2\\
+Comment threads read & 2\\
+Comments read after AutoModerator removal & 6\\
+Context posts kept separately (multi-cert or other primary) & 8\\
+Context comments read & 149\\
+Outcome-only posts kept separately & 1\\
+Core posts with a numeric percentage score & 0\\
+Core posts with a reported scale score & 1\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+The core sample is 2 reports and 1 score. Do not read any core count as a rate or a ranking. Where the text cites context posts, they are labelled ``context''; they describe multi-certification paths and are not standalone KCNA reports. The outcome-only post is a short advice thread and is labelled ``outcome only''.
+\end{warnbox}
+
+\subsection*{Core, context and outcome-only}
+
+A core report is a post whose primary subject is KCNA, with a substantial body. A context post is a multi-certification post or a post whose primary subject is another exam but which still contains usable KCNA experience. An outcome-only post is a short post that mentions a KCNA result without a substantial exam report. Context and outcome-only posts are listed in Appendix Tables~\ref{tab:context} and~\ref{tab:outcomeonly}; they are quoted with labels but never added to core counts, scores or outcomes.
+
+\begin{manualtable}[caption={Core and context posts by subreddit},label=tab:subreddits]
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Subreddit & Core posts & Context posts\\\midrule
+r/KubernetesCerts & 2 & 5 \\
+r/CKAExam & 0 & 2 \\
+r/devops & 0 & 1 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is counted and what is not}
+
+The core score record is one reported scale value (850). It is not a percentage and is not converted. The context post that states 93\% and the outcome-only post that states 90\% are quoted only as context; they are not in the core score record. Topic and resource counts are presence counts: a report that names a topic five times still counts once, and one report can name several topics or resources.

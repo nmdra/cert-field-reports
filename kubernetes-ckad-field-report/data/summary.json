@@ -1,0 +1,1334 @@
+{
+ "exam": "Certified Kubernetes Application Developer (CKAD)",
+ "exam_code": "CKAD",
+ "report_date": "2026-12-20",
+ "date_start": "2025-12-20",
+ "date_end": "2026-12-17",
+ "crawl_window": "2025-12-20 to 2026-12-20 (archive lag through 2026-12-17)",
+ "communities_crawled": [
+  "CKAExam",
+  "KubernetesCerts",
+  "cks",
+  "cloudnative",
+  "devops",
+  "devopsjobs",
+  "kubernetes",
+  "learnKubernetes",
+  "linuxadmin",
+  "sre"
+ ],
+ "raw_by_subreddit": {
+  "kubernetes": 4414,
+  "devops": 13226,
+  "linuxadmin": 2119,
+  "sre": 2067,
+  "KubernetesCerts": 355,
+  "devopsjobs": 3965,
+  "learnKubernetes": 2,
+  "cks": 33,
+  "cloudnative": 41,
+  "CKAExam": 341
+ },
+ "posts_crawled": 26563,
+ "posts_exam_mentions": 197,
+ "crosspost_duplicates_removed": 30,
+ "posts_after_crosspost_dedup": 167,
+ "posts_primary_title": 63,
+ "posts_other_exam_first_titles": 104,
+ "posts_manual_exclusions": 14,
+ "manual_exclusion_reasons": {
+  "vendor/self-promo: Defiant-Chard-2023 / dripforgeai": 6,
+  "vendor/self-promo: Prepium.sh disclosure": 1,
+  "vendor/self-promo: built practice game": 1,
+  "non-report question thread": 3,
+  "vendor/self-promo: Java Pro Academy labs": 1,
+  "vendor/self-promo: prepium.sh free task": 1,
+  "non-report question thread: pricing/admin": 1
+ },
+ "posts_after_manual": 45,
+ "posts_removed_or_short": 28,
+ "posts_body_300": 17,
+ "posts_below_floor_excluded": 10,
+ "posts_below_floor_included": 0,
+ "engagement_floor": "score >= 5 or comments >= 5",
+ "posts": 7,
+ "context_posts": 8,
+ "outcome_only_posts": 0,
+ "selection_rule": "CKAD-primary titles, body >= 300 chars, score >= 5 or comments >= 5 after manual exclusions",
+ "selected_by_subreddit": {
+  "devops": 1,
+  "KubernetesCerts": 6
+ },
+ "context_by_subreddit": {
+  "CKAExam": 3,
+  "KubernetesCerts": 5
+ },
+ "official_facts": {
+  "format": "Online proctored, performance-based",
+  "tasks": "Not officially fixed; community reports cite ~15-20 tasks",
+  "minutes": 120,
+  "pass_mark": 66,
+  "price_usd": 445,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "simulator": "Two Killer.sh attempts",
+  "prerequisites": "None",
+  "domains": {
+   "Application Design and Build": 20,
+   "Application Deployment": 20,
+   "Application Observability and Maintenance": 15,
+   "Application Environment, Configuration and Security": 25,
+   "Services and Networking": 20
+  },
+  "kubernetes_version": "v1.37",
+  "version_checked": "2026-12-20",
+  "v138_release": "2026-12-16",
+  "care": "Started 2026-01-01; CKA or CKAD earned or recertified on/after 2026-01-01 renews a previously held KCNA; CKS earned or recertified on/after 2026-06-18 renews CKA.",
+  "kubestronaut": "Requires KCNA, KCSA, CKA, CKAD and CKS; CKNE becomes a requirement on 2027-02-15."
+ },
+ "exam_facts": {
+  "tasks_official": null,
+  "tasks_community": "15-20",
+  "minutes": 120,
+  "pass_mark": 66,
+  "price_usd": 445,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "simulator": "Two Killer.sh attempts",
+  "prerequisites": "None",
+  "format": "Online proctored, performance-based"
+ },
+ "date_range_selected": [
+  "2026-05-05",
+  "2026-12-13"
+ ],
+ "selected_dates": [
+  "2026-05-05",
+  "2026-12-13"
+ ],
+ "threads_with_comments": 7,
+ "comments": 91,
+ "context_threads_with_comments": 8,
+ "context_comments": 108,
+ "median_post_score": 10,
+ "median_post_comments": 6,
+ "resources_docs": {
+  "Community labs / repos": 6,
+  "Practice exams / mocks (generic)": 5,
+  "Killer.sh": 4,
+  "Killercoda": 4,
+  "KodeKloud / Mumshad": 4,
+  "Kubernetes official docs": 3,
+  "AI assistant": 1,
+  "Linux Foundation / LFS": 1,
+  "Anki / flashcards": 0,
+  "Books / study guides": 0,
+  "YouTube courses": 0
+ },
+ "resources_mentions": {
+  "Community labs / repos": 22,
+  "Practice exams / mocks (generic)": 21,
+  "Killer.sh": 14,
+  "Killercoda": 10,
+  "KodeKloud / Mumshad": 7,
+  "Kubernetes official docs": 6,
+  "AI assistant": 5,
+  "Linux Foundation / LFS": 1,
+  "Anki / flashcards": 0,
+  "Books / study guides": 0,
+  "YouTube courses": 0
+ },
+ "topics_docs": {
+  "Jobs / CronJobs": 7,
+  "Container images / workloads": 6,
+  "Helm / Kustomize": 6,
+  "Services / NetworkPolicy / Ingress": 6,
+  "Authn / authz / admission": 5,
+  "ConfigMaps / Secrets": 5,
+  "Requests / limits / quotas": 5,
+  "Labels / selectors / annotations": 4,
+  "Persistent / ephemeral volumes": 4,
+  "Blue/green / canary": 3,
+  "Multi-container patterns": 3,
+  "Rolling updates / rollbacks": 3,
+  "API deprecations": 2,
+  "CRDs / operators": 1,
+  "Logs / kubectl debugging": 1,
+  "Observability / metrics / events": 1,
+  "Probes / health checks": 1,
+  "Pod security / seccomp / capabilities": 0
+ },
+ "topics_mentions": {
+  "Services / NetworkPolicy / Ingress": 29,
+  "Container images / workloads": 25,
+  "Jobs / CronJobs": 14,
+  "Persistent / ephemeral volumes": 14,
+  "Labels / selectors / annotations": 13,
+  "Authn / authz / admission": 12,
+  "ConfigMaps / Secrets": 12,
+  "Requests / limits / quotas": 11,
+  "Helm / Kustomize": 10,
+  "Multi-container patterns": 8,
+  "Blue/green / canary": 5,
+  "Rolling updates / rollbacks": 4,
+  "API deprecations": 2,
+  "CRDs / operators": 1,
+  "Logs / kubectl debugging": 1,
+  "Observability / metrics / events": 1,
+  "Probes / health checks": 1,
+  "Pod security / seccomp / capabilities": 0
+ },
+ "logistics_docs": {
+  "YAML speed / imperative kubectl": 4,
+  "killer.sh / simulator": 4,
+  "kubectl explain / docs lookup": 4,
+  "Context / namespace switching": 3,
+  "Copy / paste": 2,
+  "Flag and review": 2,
+  "Retake / fail": 2,
+  "Scheduling / voucher": 2,
+  "Verification / re-check": 2,
+  "Vim / editor": 2,
+  "PSI / proctoring": 1,
+  "Time pressure / management": 1,
+  "Cancellation / disconnect": 0,
+  "ID / room check": 0,
+  "Pass mark 66%": 0,
+  "Result timing / delay": 0
+ },
+ "logistics_mentions": {
+  "killer.sh / simulator": 15,
+  "YAML speed / imperative kubectl": 10,
+  "kubectl explain / docs lookup": 8,
+  "Context / namespace switching": 6,
+  "Retake / fail": 6,
+  "Verification / re-check": 4,
+  "Vim / editor": 4,
+  "PSI / proctoring": 3,
+  "Scheduling / voucher": 3,
+  "Copy / paste": 2,
+  "Flag and review": 2,
+  "Time pressure / management": 1,
+  "Cancellation / disconnect": 0,
+  "ID / room check": 0,
+  "Pass mark 66%": 0,
+  "Result timing / delay": 0
+ },
+ "context_resources_docs": {
+  "Killer.sh": 7,
+  "Practice exams / mocks (generic)": 7,
+  "Community labs / repos": 6,
+  "KodeKloud / Mumshad": 6,
+  "Killercoda": 3,
+  "Kubernetes official docs": 3,
+  "YouTube courses": 3,
+  "AI assistant": 1,
+  "Linux Foundation / LFS": 1,
+  "Anki / flashcards": 0,
+  "Books / study guides": 0
+ },
+ "context_topics_docs": {
+  "Container images / workloads": 2,
+  "Helm / Kustomize": 2,
+  "Jobs / CronJobs": 2,
+  "API deprecations": 1,
+  "Multi-container patterns": 1,
+  "Services / NetworkPolicy / Ingress": 1,
+  "Authn / authz / admission": 0,
+  "Blue/green / canary": 0,
+  "CRDs / operators": 0,
+  "ConfigMaps / Secrets": 0,
+  "Labels / selectors / annotations": 0,
+  "Logs / kubectl debugging": 0,
+  "Observability / metrics / events": 0,
+  "Persistent / ephemeral volumes": 0,
+  "Pod security / seccomp / capabilities": 0,
+  "Probes / health checks": 0,
+  "Requests / limits / quotas": 0,
+  "Rolling updates / rollbacks": 0
+ },
+ "context_logistics_docs": {
+  "killer.sh / simulator": 8,
+  "Retake / fail": 3,
+  "kubectl explain / docs lookup": 3,
+  "Time pressure / management": 2,
+  "YAML speed / imperative kubectl": 2,
+  "Context / namespace switching": 1,
+  "Copy / paste": 1,
+  "Flag and review": 1,
+  "PSI / proctoring": 1,
+  "Scheduling / voucher": 1,
+  "Vim / editor": 1,
+  "Cancellation / disconnect": 0,
+  "ID / room check": 0,
+  "Pass mark 66%": 0,
+  "Result timing / delay": 0,
+  "Verification / re-check": 0
+ },
+ "duration_buckets": {
+  "<=2 weeks": 2,
+  "3-6 weeks": 1,
+  "2-3 months": 1,
+  "4+ months": 0
+ },
+ "context_duration_buckets": {
+  "<=2 weeks": 4,
+  "3-6 weeks": 1,
+  "2-3 months": 3,
+  "4+ months": 2
+ },
+ "scores": {
+  "mode": "percent",
+  "count": 6,
+  "percent_count": 6,
+  "scale_count": 0,
+  "median": 86.0,
+  "mean": 83.0,
+  "min": 65.0,
+  "max": 91.0,
+  "below_pass": 1,
+  "below_pass_values": [
+   65.0
+  ],
+  "at_or_above_pass": 5,
+  "at_or_above_values": [
+   80.0,
+   85.0,
+   87.0,
+   90.0,
+   91.0
+  ],
+  "distribution": {
+   "under 66": 1,
+   "66-74": 0,
+   "75-84": 1,
+   "85-94": 4,
+   "95-100": 0
+  },
+  "excluded_prior_attempts": 0,
+  "excluded_prior_attempt_ids": [],
+  "percentiles": {
+   "p10": 65.0,
+   "p90": 91.0
+  }
+ },
+ "score_by_post": {
+  "1t4mkt2": 90.0,
+  "1ue3cmq": 87.0,
+  "1utwce4": 65.0,
+  "1vn4c8f": 80.0,
+  "1wy66pw": 91.0,
+  "1yju691": 85.0
+ },
+ "scale_by_post": {},
+ "score_evidence": {
+  "1ue3cmq": {
+   "text": "Passed CKAD with 87%, Here's my exam experience",
+   "source": "title"
+  },
+  "1yju691": {
+   "text": "1st attempt: 57%  \n2nd attempt: 85%",
+   "source": "body"
+  },
+  "1t4mkt2": {
+   "text": "Cleard CKAD with 90%, Here is my experience",
+   "source": "title"
+  },
+  "1vn4c8f": {
+   "text": "I got 80% on the CKAD exam recently and I would like to share my experience to help you pass the exam",
+   "source": "body"
+  },
+  "1wy66pw": {
+   "text": "I passed the exam with 91%.",
+   "source": "body"
+  },
+  "1utwce4": {
+   "text": "I took my first attempt at the CKAD and failed by 1%.",
+   "source": "override"
+  }
+ },
+ "outcomes_title": {
+  "pass": 3,
+  "other": 3,
+  "fail": 1
+ },
+ "context_outcomes_title": {
+  "pass": 4,
+  "other": 4
+ },
+ "context_scores_by_post": {
+  "1qurnkd": 76.0,
+  "1qkjs28": 76.0
+ },
+ "context_list": [
+  {
+   "id": "1qurnkd",
+   "title": "passed CKA (80%) and CKAD (76%)",
+   "score": 21,
+   "comments": 10,
+   "subreddit": "CKAExam",
+   "created": "2026-02-03",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qurnkd/"
+  },
+  {
+   "id": "1qkjs28",
+   "title": "Passed CKA (85) & CKAD (76) \u2013 thank you r/cka\ud83d\ude4f",
+   "score": 21,
+   "comments": 8,
+   "subreddit": "CKAExam",
+   "created": "2026-01-23",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qkjs28/"
+  },
+  {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-04-12",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/"
+  },
+  {
+   "id": "1vs3ng5",
+   "title": "CKA, CKAD, CKS trifecta",
+   "score": 10,
+   "comments": 16,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-08-18",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/"
+  },
+  {
+   "id": "1y5te0g",
+   "title": "CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?",
+   "score": 9,
+   "comments": 11,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-11-26",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/"
+  },
+  {
+   "id": "1sz3y3l",
+   "title": "How realistic is it to pass all of CKAD, CKA, and CKS in 4 months?",
+   "score": 8,
+   "comments": 7,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-04-29",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sz3y3l/"
+  },
+  {
+   "id": "1vjrjhi",
+   "title": "CKAD & CKS",
+   "score": 7,
+   "comments": 4,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-08-09",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vjrjhi/"
+  },
+  {
+   "id": "1q0lfvw",
+   "title": "Passed CKAD & CKA \u2014 should I go for CKS next?",
+   "score": 5,
+   "comments": 4,
+   "subreddit": "CKAExam",
+   "created": "2025-12-31",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1q0lfvw/"
+  }
+ ],
+ "outcome_only": [],
+ "top_posts": [
+  {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "subreddit": "devops",
+   "created": "2026-06-24",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/"
+  },
+  {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-08-27",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/"
+  },
+  {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-12-13",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/"
+  },
+  {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-05-05",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/"
+  },
+  {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-08-13",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/"
+  },
+  {
+   "id": "1wy66pw",
+   "title": "CKAD exam tips",
+   "score": 9,
+   "comments": 5,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-10-05",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wy66pw/"
+  },
+  {
+   "id": "1utwce4",
+   "title": "CKAD- Failed by 1% - nervous for retake",
+   "score": 8,
+   "comments": 3,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-07-11",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utwce4/"
+  }
+ ],
+ "recent": {
+  "raw_posts_dec1_17": 995,
+  "selected_posts_dec1_17": 1,
+  "selected_ids": [
+   "1yju691"
+  ],
+  "posts": [
+   {
+    "id": "1yju691",
+    "title": "Passed CKAD on second attempt!",
+    "score": 25,
+    "comments": 15,
+    "subreddit": "KubernetesCerts",
+    "created": "2026-12-13",
+    "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/"
+   }
+  ]
+ },
+ "logistics_extra": {
+  "ran_out_of_time": 1,
+  "stopped_or_terminated_exam": 0,
+  "online_proctoring_mentions": 1,
+  "test_centre_mentions": 0,
+  "retake_or_fail_mentions": 2,
+  "result_delay_mentions": 1,
+  "copy_paste_mentions": 2,
+  "docs_allowed_mentions": 3,
+  "vim_or_editor_mentions": 2,
+  "killer_sh_mentions": 4,
+  "kodekloud_mentions": 4,
+  "kubectl_imperative_mentions": 3,
+  "yaml_mentions": 2,
+  "context_switch_mentions": 3
+ },
+ "versions": {
+  "threads_mentioning_v137": 0,
+  "threads_mentioning_v138": 0,
+  "threads_mentioning_v135": 0,
+  "threads_mentioning_v136": 0,
+  "threads_mentioning_version_bump": 0
+ },
+ "invalidation": {
+  "threads": 0,
+  "online_or_remote": 0,
+  "test_centre_or_in_person": 0,
+  "appeal_mentioned": 0,
+  "titles": []
+ },
+ "quotes": {
+  "d1": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "My biggest takeaway: CKAD is not about memorising Kubernetes. It is about hands-on speed, YAML accuracy, and knowing how to verify that your work is actually correct."
+  },
+  "d2": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Don\u2019t solve the exam strictly in order. In my case, the first few questions felt time-consuming, so I skipped them and picked easier ones first."
+  },
+  "d3": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Please get comfortable with vim; you'll be editing a lot of YAML. Basic vim speed matters more than people think."
+  },
+  "d4": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Use kubectl explain when YAML nesting gets confusing."
+  },
+  "d5": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Always verify that a resource getting created does not mean the task is done."
+  },
+  "d6": {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "created": "2026-05-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/",
+   "text": "More than knowledge it's time. I had 17 questions to solve in 120 min."
+  },
+  "d7": {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "created": "2026-12-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/",
+   "text": "1st attempt: 57% 2nd attempt: 85%"
+  },
+  "d8": {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "created": "2026-12-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/",
+   "text": "The killer mock exams are really important, very similar to the real exam."
+  },
+  "d9": {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "created": "2026-12-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/",
+   "text": "Focus on practice, familiarise yourself with the k8 documentation so you know where exactly to find what you need"
+  },
+  "d10": {
+   "id": "1utwce4",
+   "title": "CKAD- Failed by 1% - nervous for retake",
+   "score": 8,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utwce4/",
+   "text": "I took my first attempt at the CKAD and failed by 1%."
+  },
+  "d11": {
+   "id": "1utwce4",
+   "title": "CKAD- Failed by 1% - nervous for retake",
+   "score": 8,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utwce4/",
+   "text": "I don't have any k8s experience, so I started literally at square one when I registered for this."
+  },
+  "d12": {
+   "id": "1utwce4",
+   "title": "CKAD- Failed by 1% - nervous for retake",
+   "score": 8,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utwce4/",
+   "text": "These tests are so expensive that if I fail again, I don't know when I can swing another attempt."
+  },
+  "d13": {
+   "id": "1utwce4",
+   "title": "CKAD- Failed by 1% - nervous for retake",
+   "score": 8,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utwce4/",
+   "text": "I am so nervous. How do I know when I am ready?"
+  },
+  "d14": {
+   "id": "1wy66pw",
+   "title": "CKAD exam tips",
+   "score": 9,
+   "comments": 5,
+   "created": "2026-10-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wy66pw/",
+   "text": "I passed the exam with 91%."
+  },
+  "d15": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "I spent about 2 months preparing for the exam."
+  },
+  "d16": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "I finished all the questions except for one Ingress question."
+  },
+  "d17": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "I had about 30mins left after the first pass of all questions."
+  },
+  "d18": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "Topics were NOT on the exam:"
+  },
+  "d19": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "deployments (create, rollout, resume/pause)"
+  },
+  "d20": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "cronjobs (tricky one, with many parameters)"
+  },
+  "d21": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "as always, very similar to the real one"
+  },
+  "d22": {
+   "id": "1wy66pw",
+   "title": "CKAD exam tips",
+   "score": 9,
+   "comments": 5,
+   "created": "2026-10-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wy66pw/",
+   "text": "The terminal uses: **Ctrl + Shift + C** \u2192 Copy **Ctrl + Shift + V** \u2192 Paste However, the Kubernetes documentation uses the usual **Ctrl + C / Ctrl + V** shortcuts."
+  },
+  "d23": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "Topics on the exam:"
+  },
+  "d24": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Topics I would strongly recommend practising:"
+  },
+  "d25": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "[https://github.com/sailor-sh/CK-X/](https://github.com/sailor-sh/CK-X/)"
+  },
+  "d26": {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "created": "2026-12-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/",
+   "text": "Do the 2 free CK-X ckad practices on repeat until i can do most of the questions fast"
+  },
+  "d27": {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "created": "2026-12-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/",
+   "text": "Then do the 2 provided killer mock exams questions until I am confident."
+  },
+  "d28": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "I went over the 2 Killer Shell exams that I got from purchasing the exam, and the free practice sets on [Killercoda](https://killercoda.com/ckad)."
+  },
+  "d29": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "I learned all the CKAD material through Mumshad's CKAD course."
+  },
+  "d30": {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "created": "2026-05-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/",
+   "text": "Cleard CKAD with 90%, Here is my experience"
+  },
+  "d31": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "The 1st Killer Shell exam was pretty easy and it only took me an hour to finish."
+  },
+  "d32": {
+   "id": "1vn4c8f",
+   "title": "Experience preparing for CKAD exam",
+   "score": 10,
+   "comments": 1,
+   "created": "2026-08-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vn4c8f/",
+   "text": "I spent 1.5 hours on it."
+  },
+  "d33": {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "created": "2026-05-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/",
+   "text": "I gave killer.sh practice paper twice. I also gave CK-X practice test 2-3 times till I was able to attempt all questions in term of approach."
+  },
+  "d34": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "My prep took around 3 weeks, but that depends on how comfortable you already are with Kubernetes"
+  },
+  "d35": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "iximiuz Labs for hands-on practice"
+  },
+  "d36": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "KodeKloud CKAD course and mock tests"
+  },
+  "d37": {
+   "id": "1qurnkd",
+   "title": "passed CKA (80%) and CKAD (76%)",
+   "score": 21,
+   "comments": 10,
+   "created": "2026-02-03",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qurnkd/",
+   "text": "I prepared for **CKA in about 2 months** using **KodeKloud**. One week after that, I took **CKAD**."
+  },
+  "d38": {
+   "id": "1qurnkd",
+   "title": "passed CKA (80%) and CKAD (76%)",
+   "score": 21,
+   "comments": 10,
+   "created": "2026-02-03",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qurnkd/",
+   "text": "I didn\u2019t do [**killer.sh**](http://killer.sh) at all."
+  },
+  "d39": {
+   "id": "1qurnkd",
+   "title": "passed CKA (80%) and CKAD (76%)",
+   "score": 21,
+   "comments": 10,
+   "created": "2026-02-03",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qurnkd/",
+   "text": "I passed **CKA (80%)** and **CKAD (76%)**"
+  },
+  "d40": {
+   "id": "1qkjs28",
+   "title": "Passed CKA (85) & CKAD (76) \u2013 thank you r/cka\ud83d\ude4f",
+   "score": 21,
+   "comments": 8,
+   "created": "2026-01-23",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qkjs28/",
+   "text": "CKA passed with 85"
+  },
+  "d41": {
+   "id": "1qkjs28",
+   "title": "Passed CKA (85) & CKAD (76) \u2013 thank you r/cka\ud83d\ude4f",
+   "score": 21,
+   "comments": 8,
+   "created": "2026-01-23",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qkjs28/",
+   "text": "finishing **14/17 questions**, and being unsure if it was enough"
+  },
+  "d42": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "Scores: CKA: 80%, CKAD: 92%, CKS: 94%, KCNA: 93%, KCSA: 90%"
+  },
+  "d43": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "The only materials I used were KodeKloud and my simulations which I created based on scenarios I found in the wild just to practice a bit more."
+  },
+  "d44": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "Each exam I finished with around 1hour / 50 mins to spare, so I could review my answers and still finish early."
+  },
+  "d45": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "The biggest blocker is fear and lack of practice"
+  },
+  "d46": {
+   "id": "1vs3ng5",
+   "title": "CKA, CKAD, CKS trifecta",
+   "score": 10,
+   "comments": 16,
+   "created": "2026-08-18",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/",
+   "text": "I passed all three CKA,CKAD and CKS in 2 months given i have been working extensively on EKS/GKE for the past 3 years."
+  },
+  "d47": {
+   "id": "1vs3ng5",
+   "title": "CKA, CKAD, CKS trifecta",
+   "score": 10,
+   "comments": 16,
+   "created": "2026-08-18",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/",
+   "text": "Got 88%in CKA, 73% in CKAD messed up here because of overconfidence and 85% in CKS."
+  },
+  "d48": {
+   "id": "1vs3ng5",
+   "title": "CKA, CKAD, CKS trifecta",
+   "score": 10,
+   "comments": 16,
+   "created": "2026-08-18",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/",
+   "text": "I did not rely on any course tbh. I only aggressively practiced kodekloud mocks and online questions."
+  },
+  "d49": {
+   "id": "1y5te0g",
+   "title": "CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?",
+   "score": 9,
+   "comments": 11,
+   "created": "2026-11-26",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/",
+   "text": "I passed the CKA in January this year and the KCNA just yesterday"
+  },
+  "d50": {
+   "id": "1y5te0g",
+   "title": "CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?",
+   "score": 9,
+   "comments": 11,
+   "created": "2026-11-26",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/",
+   "text": "Kubernetes v1.38 is scheduled for December 16"
+  },
+  "d51": {
+   "id": "1q0lfvw",
+   "title": "Passed CKAD & CKA \u2014 should I go for CKS next?",
+   "score": 5,
+   "comments": 4,
+   "created": "2025-12-31",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1q0lfvw/",
+   "text": "I recently passed both CKAD and CKA"
+  },
+  "d52": {
+   "id": "1vjrjhi",
+   "title": "CKAD & CKS",
+   "score": 7,
+   "comments": 4,
+   "created": "2026-08-09",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vjrjhi/",
+   "text": "The main issue wasn't necessarily the technical material\u2014the PSI testing platform was incredibly laggy and performed terribly, which burned a lot of my time and added unnecessary stress."
+  },
+  "d53": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Always verify that a resource getting created does not mean the task is done. Check Pods, Services, endpoints, rollout status, logs, and connectivity wherever required."
+  },
+  "d54": {
+   "id": "1ue3cmq",
+   "title": "Passed CKAD with 87%, Here's my exam experience",
+   "score": 146,
+   "comments": 24,
+   "created": "2026-06-24",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1ue3cmq/",
+   "text": "Copy names, labels, paths, and namespaces carefully. Small typos can cost marks."
+  },
+  "d55": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "resource quotas (check if previously edited deployment resources can fit into the NS resource quota)"
+  },
+  "d56": {
+   "id": "1vzp4uz",
+   "title": "Passed CKAD exam",
+   "score": 28,
+   "comments": 11,
+   "created": "2026-08-27",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vzp4uz/",
+   "text": "network policies (add pod labels, without editing existing network policies)"
+  },
+  "d57": {
+   "id": "1yju691",
+   "title": "Passed CKAD on second attempt!",
+   "score": 25,
+   "comments": 15,
+   "created": "2026-12-13",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1yju691/",
+   "text": "Some important topics that aren\u2019t covered by common practice questions are limitranges/resourcequotas, using docker"
+  },
+  "d58": {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "created": "2026-05-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/",
+   "text": "1 question on RBAC create role, rolebinding and associate to sa"
+  },
+  "d59": {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "created": "2026-05-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/",
+   "text": "1 network policy question allow traffic of a pod to frontend and db pods only"
+  },
+  "d60": {
+   "id": "1t4mkt2",
+   "title": "Cleard CKAD with 90%, Here is my experience",
+   "score": 10,
+   "comments": 6,
+   "created": "2026-05-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1t4mkt2/",
+   "text": "1 canary deployment question"
+  },
+  "d61": {
+   "id": "1wy66pw",
+   "title": "CKAD exam tips",
+   "score": 9,
+   "comments": 5,
+   "created": "2026-10-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wy66pw/",
+   "text": "Total questions: 17"
+  },
+  "d62": {
+   "id": "1wy66pw",
+   "title": "CKAD exam tips",
+   "score": 9,
+   "comments": 5,
+   "created": "2026-10-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wy66pw/",
+   "text": "Questions were based on the deployments, secret, service, networkpolicy, service account, RBAC, docker, cronjob, pods, fix ingress."
+  },
+  "d63": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "Took around 1.5 months for CKA (first one, no experience), then 6 days for CKAD, 2 weeks for CKS, KCNA / KCSA barely an hour of study (its based on CKA/CKS/CKAD knowledge anyway mostly)"
+  },
+  "d64": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "No k8s exposure before this."
+  }
+ },
+ "practice_pairs": [
+  {
+   "id": "1yju691",
+   "practice": "First attempt 57%; second attempt 85%",
+   "outcome": "Pass, 85%",
+   "score": "85",
+   "quotes": [
+    "d7"
+   ]
+  },
+  {
+   "id": "1t4mkt2",
+   "practice": "Killer.sh twice; CK-X 2-3 times",
+   "outcome": "Pass, 90%",
+   "score": "90",
+   "quotes": [
+    "d33",
+    "d30"
+   ]
+  },
+  {
+   "id": "1vn4c8f",
+   "practice": "Killer Shell exam 1 in 1 hour; exam 2 in 1.5 hours",
+   "outcome": "Pass, 80%",
+   "score": "80",
+   "quotes": [
+    "d31",
+    "d32"
+   ]
+  },
+  {
+   "id": "1ue3cmq",
+   "practice": "KodeKloud course and mock tests; about 3 weeks",
+   "outcome": "Pass, 87%",
+   "score": "87",
+   "quotes": [
+    "d34",
+    "d36"
+   ]
+  },
+  {
+   "id": "1utwce4",
+   "practice": "Failed by 1% on first attempt",
+   "outcome": "Fail, 1% short",
+   "score": "not stated",
+   "quotes": [
+    "d10"
+   ]
+  },
+  {
+   "id": "1qurnkd",
+   "practice": "KodeKloud and GitHub repos; no Killer.sh (context)",
+   "outcome": "Pass, 76%",
+   "score": "76",
+   "quotes": [
+    "d37",
+    "d38",
+    "d39"
+   ]
+  },
+  {
+   "id": "1qkjs28",
+   "practice": "Finished 14/17 questions (context)",
+   "outcome": "Pass, 76%",
+   "score": "76",
+   "quotes": [
+    "d41",
+    "d40"
+   ]
+  },
+  {
+   "id": "1sja83t",
+   "practice": "KodeKloud mocks repeated 2-4 times (context)",
+   "outcome": "Pass, 92%",
+   "score": "92",
+   "quotes": [
+    "d42",
+    "d43"
+   ]
+  },
+  {
+   "id": "1vs3ng5",
+   "practice": "KodeKloud mocks and online questions (context)",
+   "outcome": "Pass, 73%; overconfidence",
+   "score": "73",
+   "quotes": [
+    "d46",
+    "d47",
+    "d48"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "3-6 weeks",
+   "detail": "About 3 weeks of prep",
+   "id": "1ue3cmq",
+   "score": "87",
+   "quotes": [
+    "d34"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "About 2 months of preparation",
+   "id": "1vn4c8f",
+   "score": "80",
+   "quotes": [
+    "d15"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "Took CKAD one week after CKA, after about 2 months of CKA prep (context)",
+   "id": "1qurnkd",
+   "score": "76",
+   "quotes": [
+    "d37"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "All five Kubestronaut exams in 28 days (context)",
+   "id": "1sja83t",
+   "score": "92",
+   "quotes": [
+    "d42"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "CKA, CKAD and CKS in 2 months with 3 years of EKS/GKE experience (context)",
+   "id": "1vs3ng5",
+   "score": "73",
+   "quotes": [
+    "d46"
+   ]
+  }
+ ]
+}

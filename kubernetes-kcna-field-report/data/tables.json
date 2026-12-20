@@ -1,0 +1,41 @@
+{
+ "resources": {
+  "Kubernetes official docs": "kubernetes\\.io|official\\s+docs|k8s\\s+docs|documentation|cncf\\s+landscape|cloud\\s+native\\s+landscape",
+  "KodeKloud / Mumshad": "kodekloud|mumshad",
+  "Practice exams / mocks (generic)": "practice\\s*(?:exam|test)|mock\\s*(?:exam|test)|mocks?\\b|simulator|exam\\s+lab|dr\\s*devops",
+  "Linux Foundation / LFS250": "linux\\s+foundation|lfs\\d+|lfd\\d+|lf\\s+training|kcna\\s+course",
+  "YouTube courses": "youtube|techworld\\s+with\\s+nana|freecodecamp",
+  "Community notes / repos": "github\\.com|community\\s+note|study\\s+guide|repo\\b|blog",
+  "AI assistant": "chat\\s*gpt|chatgpt|claude|gemini|copilot|perplexity",
+  "Books / study guides": "\\bbook\\b|study\\s+guide|oreilly|o'reilly",
+  "Anki / flashcards": "\\banki\\b|flash\\s*cards?|flashcards?"
+ },
+ "topics": {
+  "Kubernetes fundamentals": "kubernetes\\s+fundamental|core\\s+concept|\\bpod\\b|\\bdeployment\\b|\\bservice\\b|namespace|kubectl",
+  "Orchestration / scheduling": "orchestrat|schedul|control\\s*plane|\\bnode\\b|cluster",
+  "Networking / services": "network|ingress|dns|clusterip|nodeport|loadbalancer|cni",
+  "Storage": "storage|persistentvolume|\\bpvc\\b|volume",
+  "Security / RBAC": "security|\\brbac\\b|secret|configmap|serviceaccount|policy",
+  "Troubleshooting / observability": "troubleshoot|observab|metric|log|monitor|prometheus",
+  "Cloud native application delivery": "delivery|ci/?cd|gitops|argo|helm|deployment\\s+strategy",
+  "Cloud native architecture": "cloud\\s+native\\s+architect|microservice|serverless|service\\s+mesh|distributed",
+  "CNCF ecosystem / landscape": "cncf|landscape|ecosystem|community|project",
+  "Containers / runtimes": "container|docker|containerd|\\bcri\\b|image",
+  "GitOps / CI-CD": "gitops|argo\\s*cd|flux|ci/?cd|pipeline",
+  "Cost / FinOps": "finops|cost|billing|kubernetes\\s+cost"
+ },
+ "logistics": {
+  "Multiple-choice format": "multiple[- ]choice|\\bmcq\\b|multiple\\s+choice|60\\s+question",
+  "90-minute clock": "90\\s*min|90\\s*minute|time\\s*(?:limit|management|pressure)|pacing",
+  "Pass mark 75%": "75\\s*%|75\\s*percent|pass(?:ing)?\\s+(?:mark|score)|cut[-\\s]?off",
+  "PSI / online proctoring": "\\bpsi\\b|proctor|online\\s*(?:exam|proctor)|webcam|at\\s+home",
+  "ID / room check": "id\\s+check|driver'?s?\\s+licen[cs]e|passport|room\\s+scan|environment\\s+check",
+  "Result timing": "results?\\s*(?:in|after|took|came|arrived|email)|hours?\\s+later|credly|waiting\\s+for\\s+(?:my\\s+)?result",
+  "Retake / attempts": "retake|second\\s+attempt|attempt|\\bfail(?:ed|ure)?\\b",
+  "Score format": "score|\\b\\d{3}\\b|\\d{2,3}\\s*%",
+  "Scheduling / voucher": "voucher|discount|schedul(?:e|ing)|expir",
+  "Exam data usage": "data\\s+usage|\\bmb\\b|\\bgb\\b|internet",
+  "CARE renewal": "care\\s+program|\\bcare\\b|renew|recertif",
+  "Kubestronaut": "kubestronaut|kcsa|ckne"
+ }
+}

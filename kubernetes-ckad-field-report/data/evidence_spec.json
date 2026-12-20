@@ -1,0 +1,399 @@
+{
+ "quotes": {
+  "d1": [
+   "1ue3cmq",
+   "My biggest takeaway: CKAD is not about memorising Kubernetes. It is about hands-on speed, YAML accuracy, and knowing how to verify that your work is actually correct."
+  ],
+  "d2": [
+   "1ue3cmq",
+   "Don\u2019t solve the exam strictly in order. In my case, the first few questions felt time-consuming, so I skipped them and picked easier ones first."
+  ],
+  "d3": [
+   "1ue3cmq",
+   "Please get comfortable with vim; you'll be editing a lot of YAML. Basic vim speed matters more than people think."
+  ],
+  "d4": [
+   "1ue3cmq",
+   "Use kubectl explain when YAML nesting gets confusing."
+  ],
+  "d5": [
+   "1ue3cmq",
+   "Always verify that a resource getting created does not mean the task is done."
+  ],
+  "d6": [
+   "1t4mkt2",
+   "More than knowledge it's time. I had 17 questions to solve in 120 min."
+  ],
+  "d7": [
+   "1yju691",
+   "1st attempt: 57% 2nd attempt: 85%"
+  ],
+  "d8": [
+   "1yju691",
+   "The killer mock exams are really important, very similar to the real exam."
+  ],
+  "d9": [
+   "1yju691",
+   "Focus on practice, familiarise yourself with the k8 documentation so you know where exactly to find what you need"
+  ],
+  "d10": [
+   "1utwce4",
+   "I took my first attempt at the CKAD and failed by 1%."
+  ],
+  "d11": [
+   "1utwce4",
+   "I don't have any k8s experience, so I started literally at square one when I registered for this."
+  ],
+  "d12": [
+   "1utwce4",
+   "These tests are so expensive that if I fail again, I don't know when I can swing another attempt."
+  ],
+  "d13": [
+   "1utwce4",
+   "I am so nervous. How do I know when I am ready?"
+  ],
+  "d14": [
+   "1wy66pw",
+   "I passed the exam with 91%."
+  ],
+  "d15": [
+   "1vn4c8f",
+   "I spent about 2 months preparing for the exam."
+  ],
+  "d16": [
+   "1vn4c8f",
+   "I finished all the questions except for one Ingress question."
+  ],
+  "d17": [
+   "1vn4c8f",
+   "I had about 30mins left after the first pass of all questions."
+  ],
+  "d18": [
+   "1vzp4uz",
+   "Topics were NOT on the exam:"
+  ],
+  "d19": [
+   "1vzp4uz",
+   "deployments (create, rollout, resume/pause)"
+  ],
+  "d20": [
+   "1vzp4uz",
+   "cronjobs (tricky one, with many parameters)"
+  ],
+  "d21": [
+   "1vzp4uz",
+   "as always, very similar to the real one"
+  ],
+  "d22": [
+   "1wy66pw",
+   "The terminal uses: **Ctrl + Shift + C** \u2192 Copy **Ctrl + Shift + V** \u2192 Paste However, the Kubernetes documentation uses the usual **Ctrl + C / Ctrl + V** shortcuts."
+  ],
+  "d23": [
+   "1vzp4uz",
+   "Topics on the exam:"
+  ],
+  "d24": [
+   "1ue3cmq",
+   "Topics I would strongly recommend practising:"
+  ],
+  "d25": [
+   "1vzp4uz",
+   "[https://github.com/sailor-sh/CK-X/](https://github.com/sailor-sh/CK-X/)"
+  ],
+  "d26": [
+   "1yju691",
+   "Do the 2 free CK-X ckad practices on repeat until i can do most of the questions fast"
+  ],
+  "d27": [
+   "1yju691",
+   "Then do the 2 provided killer mock exams questions until I am confident."
+  ],
+  "d28": [
+   "1vn4c8f",
+   "I went over the 2 Killer Shell exams that I got from purchasing the exam, and the free practice sets on [Killercoda](https://killercoda.com/ckad)."
+  ],
+  "d29": [
+   "1vn4c8f",
+   "I learned all the CKAD material through Mumshad's CKAD course."
+  ],
+  "d30": [
+   "1t4mkt2",
+   "Cleard CKAD with 90%, Here is my experience"
+  ],
+  "d31": [
+   "1vn4c8f",
+   "The 1st Killer Shell exam was pretty easy and it only took me an hour to finish."
+  ],
+  "d32": [
+   "1vn4c8f",
+   "I spent 1.5 hours on it."
+  ],
+  "d33": [
+   "1t4mkt2",
+   "I gave killer.sh practice paper twice. I also gave CK-X practice test 2-3 times till I was able to attempt all questions in term of approach."
+  ],
+  "d34": [
+   "1ue3cmq",
+   "My prep took around 3 weeks, but that depends on how comfortable you already are with Kubernetes"
+  ],
+  "d35": [
+   "1ue3cmq",
+   "iximiuz Labs for hands-on practice"
+  ],
+  "d36": [
+   "1ue3cmq",
+   "KodeKloud CKAD course and mock tests"
+  ],
+  "d37": [
+   "1qurnkd",
+   "I prepared for **CKA in about 2 months** using **KodeKloud**. One week after that, I took **CKAD**."
+  ],
+  "d38": [
+   "1qurnkd",
+   "I didn\u2019t do [**killer.sh**](http://killer.sh) at all."
+  ],
+  "d39": [
+   "1qurnkd",
+   "I passed **CKA (80%)** and **CKAD (76%)**"
+  ],
+  "d40": [
+   "1qkjs28",
+   "CKA passed with 85"
+  ],
+  "d41": [
+   "1qkjs28",
+   "finishing **14/17 questions**, and being unsure if it was enough"
+  ],
+  "d42": [
+   "1sja83t",
+   "Scores: CKA: 80%, CKAD: 92%, CKS: 94%, KCNA: 93%, KCSA: 90%"
+  ],
+  "d43": [
+   "1sja83t",
+   "The only materials I used were KodeKloud and my simulations which I created based on scenarios I found in the wild just to practice a bit more."
+  ],
+  "d44": [
+   "1sja83t",
+   "Each exam I finished with around 1hour / 50 mins to spare, so I could review my answers and still finish early."
+  ],
+  "d45": [
+   "1sja83t",
+   "The biggest blocker is fear and lack of practice"
+  ],
+  "d46": [
+   "1vs3ng5",
+   "I passed all three CKA,CKAD and CKS in 2 months given i have been working extensively on EKS/GKE for the past 3 years."
+  ],
+  "d47": [
+   "1vs3ng5",
+   "Got 88%in CKA, 73% in CKAD messed up here because of overconfidence and 85% in CKS."
+  ],
+  "d48": [
+   "1vs3ng5",
+   "I did not rely on any course tbh. I only aggressively practiced kodekloud mocks and online questions."
+  ],
+  "d49": [
+   "1y5te0g",
+   "I passed the CKA in January this year and the KCNA just yesterday"
+  ],
+  "d50": [
+   "1y5te0g",
+   "Kubernetes v1.38 is scheduled for December 16"
+  ],
+  "d51": [
+   "1q0lfvw",
+   "I recently passed both CKAD and CKA"
+  ],
+  "d52": [
+   "1vjrjhi",
+   "The main issue wasn't necessarily the technical material\u2014the PSI testing platform was incredibly laggy and performed terribly, which burned a lot of my time and added unnecessary stress."
+  ],
+  "d53": [
+   "1ue3cmq",
+   "Always verify that a resource getting created does not mean the task is done. Check Pods, Services, endpoints, rollout status, logs, and connectivity wherever required."
+  ],
+  "d54": [
+   "1ue3cmq",
+   "Copy names, labels, paths, and namespaces carefully. Small typos can cost marks."
+  ],
+  "d55": [
+   "1vzp4uz",
+   "resource quotas (check if previously edited deployment resources can fit into the NS resource quota)"
+  ],
+  "d56": [
+   "1vzp4uz",
+   "network policies (add pod labels, without editing existing network policies)"
+  ],
+  "d57": [
+   "1yju691",
+   "Some important topics that aren\u2019t covered by common practice questions are limitranges/resourcequotas, using docker"
+  ],
+  "d58": [
+   "1t4mkt2",
+   "1 question on RBAC create role, rolebinding and associate to sa"
+  ],
+  "d59": [
+   "1t4mkt2",
+   "1 network policy question allow traffic of a pod to frontend and db pods only"
+  ],
+  "d60": [
+   "1t4mkt2",
+   "1 canary deployment question"
+  ],
+  "d61": [
+   "1wy66pw",
+   "Total questions: 17"
+  ],
+  "d62": [
+   "1wy66pw",
+   "Questions were based on the deployments, secret, service, networkpolicy, service account, RBAC, docker, cronjob, pods, fix ingress."
+  ],
+  "d63": [
+   "1sja83t",
+   "Took around 1.5 months for CKA (first one, no experience), then 6 days for CKAD, 2 weeks for CKS, KCNA / KCSA barely an hour of study (its based on CKA/CKS/CKAD knowledge anyway mostly)"
+  ],
+  "d64": [
+   "1sja83t",
+   "No k8s exposure before this."
+  ]
+ },
+ "practice_pairs": [
+  {
+   "id": "1yju691",
+   "practice": "First attempt 57%; second attempt 85%",
+   "outcome": "Pass, 85%",
+   "score": "85",
+   "quotes": [
+    "d7"
+   ]
+  },
+  {
+   "id": "1t4mkt2",
+   "practice": "Killer.sh twice; CK-X 2-3 times",
+   "outcome": "Pass, 90%",
+   "score": "90",
+   "quotes": [
+    "d33",
+    "d30"
+   ]
+  },
+  {
+   "id": "1vn4c8f",
+   "practice": "Killer Shell exam 1 in 1 hour; exam 2 in 1.5 hours",
+   "outcome": "Pass, 80%",
+   "score": "80",
+   "quotes": [
+    "d31",
+    "d32"
+   ]
+  },
+  {
+   "id": "1ue3cmq",
+   "practice": "KodeKloud course and mock tests; about 3 weeks",
+   "outcome": "Pass, 87%",
+   "score": "87",
+   "quotes": [
+    "d34",
+    "d36"
+   ]
+  },
+  {
+   "id": "1utwce4",
+   "practice": "Failed by 1% on first attempt",
+   "outcome": "Fail, 1% short",
+   "score": "not stated",
+   "quotes": [
+    "d10"
+   ]
+  },
+  {
+   "id": "1qurnkd",
+   "practice": "KodeKloud and GitHub repos; no Killer.sh (context)",
+   "outcome": "Pass, 76%",
+   "score": "76",
+   "quotes": [
+    "d37",
+    "d38",
+    "d39"
+   ]
+  },
+  {
+   "id": "1qkjs28",
+   "practice": "Finished 14/17 questions (context)",
+   "outcome": "Pass, 76%",
+   "score": "76",
+   "quotes": [
+    "d41",
+    "d40"
+   ]
+  },
+  {
+   "id": "1sja83t",
+   "practice": "KodeKloud mocks repeated 2-4 times (context)",
+   "outcome": "Pass, 92%",
+   "score": "92",
+   "quotes": [
+    "d42",
+    "d43"
+   ]
+  },
+  {
+   "id": "1vs3ng5",
+   "practice": "KodeKloud mocks and online questions (context)",
+   "outcome": "Pass, 73%; overconfidence",
+   "score": "73",
+   "quotes": [
+    "d46",
+    "d47",
+    "d48"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "3-6 weeks",
+   "detail": "About 3 weeks of prep",
+   "id": "1ue3cmq",
+   "score": "87",
+   "quotes": [
+    "d34"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "About 2 months of preparation",
+   "id": "1vn4c8f",
+   "score": "80",
+   "quotes": [
+    "d15"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "Took CKAD one week after CKA, after about 2 months of CKA prep (context)",
+   "id": "1qurnkd",
+   "score": "76",
+   "quotes": [
+    "d37"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "All five Kubestronaut exams in 28 days (context)",
+   "id": "1sja83t",
+   "score": "92",
+   "quotes": [
+    "d42"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "CKA, CKAD and CKS in 2 months with 3 years of EKS/GKE experience (context)",
+   "id": "1vs3ng5",
+   "score": "73",
+   "quotes": [
+    "d46"
+   ]
+  }
+ ]
+}

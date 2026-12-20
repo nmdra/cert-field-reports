@@ -1,0 +1,88 @@
+{
+ "exam": "CKAD",
+ "window_start": "2025-12-20",
+ "window_end": "2026-12-20",
+ "latest_post": "2026-12-17",
+ "earliest_post": "2025-12-20",
+ "raw_posts_crawled": 26563,
+ "exam_mentions_title_body": 197,
+ "unique_ids": 26563,
+ "crosspost_duplicates_removed": 30,
+ "after_crosspost_dedup": 167,
+ "primary_title": 63,
+ "multi_cert_context_primary": 4,
+ "other_exam_first_titles": 104,
+ "manual_exclusions": 14,
+ "manual_exclusion_reasons": {
+  "vendor/self-promo: Defiant-Chard-2023 / dripforgeai": 6,
+  "vendor/self-promo: Prepium.sh disclosure": 1,
+  "vendor/self-promo: built practice game": 1,
+  "non-report question thread": 3,
+  "vendor/self-promo: Java Pro Academy labs": 1,
+  "vendor/self-promo: prepium.sh free task": 1,
+  "non-report question thread: pricing/admin": 1
+ },
+ "after_manual_exclusions": 45,
+ "removed_or_short": 28,
+ "body_300": 17,
+ "engagement_floor": "score >= 5 or comments >= 5",
+ "below_floor_excluded": 10,
+ "below_floor_included": 0,
+ "below_floor_included_ids": [],
+ "selected": 7,
+ "outcome_only": 0,
+ "context_posts": 8,
+ "selected_dates": [
+  "2026-05-05",
+  "2026-12-13"
+ ],
+ "mentions_by_subreddit": {
+  "KubernetesCerts": 94,
+  "devopsjobs": 21,
+  "kubernetes": 7,
+  "devops": 31,
+  "cks": 10,
+  "sre": 3,
+  "linuxadmin": 1,
+  "CKAExam": 29,
+  "cloudnative": 1
+ },
+ "selected_by_subreddit": {
+  "devops": 1,
+  "KubernetesCerts": 6
+ },
+ "context_by_subreddit": {
+  "CKAExam": 3,
+  "KubernetesCerts": 5
+ },
+ "raw_by_subreddit": {
+  "kubernetes": 4414,
+  "devops": 13226,
+  "linuxadmin": 2119,
+  "sre": 2067,
+  "KubernetesCerts": 355,
+  "devopsjobs": 3965,
+  "learnKubernetes": 2,
+  "cks": 33,
+  "cloudnative": 41,
+  "CKAExam": 341
+ },
+ "comment_sum_metadata": 65,
+ "comment_sum_metadata_context": 71,
+ "exclusion_ids": [
+  "1pz89eo",
+  "1rvlmn7",
+  "1s4jxf1",
+  "1t6nwz1",
+  "1tly0vb",
+  "1trktht",
+  "1u1x8eu",
+  "1undiro",
+  "1upv5pl",
+  "1vnn6to",
+  "1w5hen6",
+  "1wnmroc",
+  "1xbvrrb",
+  "1yhs6j7"
+ ]
+}

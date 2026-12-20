@@ -1,0 +1,47 @@
+{
+ "exam": "Certified Kubernetes Administrator (CKA)",
+ "exam_code": "CKA",
+ "score_mode": "percent",
+ "pass_mark": 66,
+ "selection_rule": "CKA-primary titles (including r/CKAExam self-posts), body >= 300 chars, score >= 10 or comments >= 8 after manual exclusions",
+ "score_overrides": {},
+ "outcome_overrides": {},
+ "score_bins": [["under 66", 0, 66], ["66-74", 66, 75], ["75-84", 75, 85], ["85-94", 85, 95], ["95-100", 95, 101]],
+ "exam_facts": {
+  "tasks_official": null,
+  "tasks_community": "15-20",
+  "minutes": 120,
+  "pass_mark": 66,
+  "price_usd": 445,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "simulator": "Two Killer.sh attempts",
+  "prerequisites": "None",
+  "format": "Online proctored, performance-based"
+ },
+ "official_facts": {
+  "format": "Online proctored, performance-based",
+  "tasks": "Not officially fixed; community reports cite ~15-20 tasks",
+  "minutes": 120,
+  "pass_mark": 66,
+  "price_usd": 445,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "simulator": "Two Killer.sh attempts",
+  "prerequisites": "None",
+  "domains": {
+   "Cluster Architecture, Installation and Configuration": 25,
+   "Workloads and Scheduling": 15,
+   "Services and Networking": 20,
+   "Storage": 10,
+   "Troubleshooting": 30
+  },
+  "kubernetes_version": "v1.37",
+  "version_checked": "2026-12-20",
+  "v138_release": "2026-12-16",
+  "care": "Started 2026-01-01; CKA or CKAD earned or recertified on/after 2026-01-01 renews a previously held KCNA; CKS earned or recertified on/after 2026-06-18 renews CKA.",
+  "kubestronaut": "Requires KCNA, KCSA, CKA, CKAD and CKS; CKNE becomes a requirement on 2027-02-15."
+ }
+}

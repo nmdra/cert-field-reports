@@ -1,0 +1,134 @@
+\clearpage
+\section{Study resources}
+
+\subsection{The core sample names two resources}
+
+Figure~\ref{fig:res} counts resources in the 2 core reports. One report names practice exams and one names YouTube courses; no other tracked resource appears in the core sample. The context posts are broader and are shown separately in Table~\ref{tab:res}.
+
+\begin{manualfigure}[type={Chart}, title={Resources named per 2 core KCNA reports}, label=fig:res,
+ caption={Core posts naming each tracked resource (of 2 reports). Both named resources appear in one core report each; word matching is approximate. Do not read bar heights as a ranking of exam usefulness.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=7pt, bar shift=0pt, width=0.78\linewidth, height=4.2cm,
+  enlarge y limits=0.06, xmin=0, xmax=2,
+  xlabel={reports naming the resource}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,2},
+  yticklabels={{Practice exams / mocks (generic)}, {YouTube courses}}]
+\addplot[fill=ChartGreen,draw=ChartGreen!80!black] coordinates {(1,1) (1,2)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Resources named in KCNA core and context posts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}l r r X@{}}
+\toprule
+Resource & Core & Context & What the reports say\\\midrule
+Practice exams / mocks (generic) & 1 & 7 & The one core pass used James Spurin's KCNA practice exams on Udemy and called them the closest thing to the real exam. Context posts also name practice tests.\\
+YouTube courses & 1 & 3 & One core mention. The pass report used a Udemy practice-exam course; context posts mention video courses more generally.\\
+KodeKloud / Mumshad & 0 & 5 & No core mentions. Context posts describe KodeKloud courses, notes and practice tests as the main KCNA/KCSA preparation.\\
+Community notes / repos & 0 & 4 & No core mentions. Context posts mention notes and community material.\\
+Kubernetes official docs & 0 & 3 & No core mentions. Context posts mention official docs as a reference.\\
+Linux Foundation / LFS250 & 0 & 2 & No core mentions. Two context posts mention official Linux Foundation material.\\
+AI assistant & 0 & 1 & No core mentions; one context mention.\\
+Books / study guides & 0 & 0 & No mentions in either group.\\
+Anki / flashcards & 0 & 0 & No mentions in either group.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The practice habit described}
+
+The core pass report names practice exams as the main resource:
+
+\begin{clarifybox}
+``James Spurin’s KCNA practice exams on Udemy''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 11 Apr 2026
+\end{clarifybox}
+
+\begin{clarifybox}
+``They were probably the closest thing to the real exam and helped a lot with:''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 11 Apr 2026
+\end{clarifybox}
+
+Context posts describe a similar but broader habit. One author who completed the full Kubestronaut path in roughly three months wrote that KCNA and KCSA preparation was mainly KodeKloud courses, notes and practice tests, while CKAD, CKA and especially CKS needed more hands-on labs and mock exams. Another context author said they used KodeKloud courses, notes and practice tests for KCNA and KCSA.
+
+\begin{tipbox}
+With 2 core reports, do not treat any resource list as a formula. The core pass report used practice exams and called out the value of understanding over memorisation. The context posts add KodeKloud and official material. If you use a course, pair it with practice questions and check your understanding of why the wrong options are wrong.
+\end{tipbox}
+
+\subsection{How long people study}
+
+No core report states a study window. The context posts mention all four windows, but they describe multi-certification paths rather than standalone KCNA preparation. Figure~\ref{fig:windows} shows the context counts and Table~\ref{tab:timeline} lists the two timeline examples.
+
+\begin{manualfigure}[type={Diagram}, title={Reported study windows across 8 context KCNA posts}, label={fig:windows},
+ caption={How many context posts mention each study window, with representative context paths from Table~\ref{tab:timeline}. One post can match more than one window. These are not standalone KCNA timelines.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}[
+  stage/.style={draw=Rule,rounded corners=2mm,minimum height=37mm,text width=0.19\linewidth,
+    align=center,font=\sffamily\scriptsize,inner sep=2.5mm},
+  every node/.style={font=\sffamily}]
+\node[stage,draw=ChartRose,fill=ChartRose!8] (a) at (0,0)
+  {\textbf{\small 2 weeks or less}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}4}\\[1pt] context\\[4pt]28-day path};
+\node[stage,draw=ChartAmber,fill=ChartAmber!8,right=3mm of a] (b)
+  {\textbf{\small 3--6 weeks}\\[3pt]{\sffamily\bfseries\Large\color{ChartAmber}1}\\[1pt] context\\[4pt]multi-cert path};
+\node[stage,draw=ChartGreen,fill=ChartGreen!8,right=3mm of b] (c)
+  {\textbf{\small 2--3 months}\\[3pt]{\sffamily\bfseries\Large\color{ChartGreen}4}\\[1pt] context\\[4pt]3-month path};
+\node[stage,draw=ChartBlue,fill=ChartBlue!8,right=3mm of c] (d)
+  {\textbf{\small 4+ months}\\[3pt]{\sffamily\bfseries\Large\color{ChartBlue}2}\\[1pt] context\\[4pt]longer path};
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]a.east) -- ([yshift=6mm]b.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]b.east) -- ([yshift=6mm]c.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]c.east) -- ([yshift=6mm]d.west);
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Representative context timelines},label={tab:timeline}]
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Window & Representative context report & Score\\\midrule
+<=2 weeks & All five Kubestronaut exams in 28 days (context) & 93 \\
+2-3 months & Full Kubestronaut path in about 3 months (context) & not stated \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+The core duration buckets are all 0. The context buckets (4, 1, 4 and 2 mentions) overlap and describe multi-certification journeys. Do not use them to estimate standalone KCNA study time. One context author took KCNA and KCSA after CKA, CKAD and CKS and said KCNA and KCSA took barely an hour of study because they were mostly based on the other exams' knowledge.
+\end{warnbox}
+
+\subsection{Practice scores and real results}
+
+The link between practice scores and the real result is weak in this sample. Table~\ref{tab:cal} shows the reported pairs, including context and outcome-only rows labelled as such.
+
+\begin{manualtable}[caption={Reported practice and real outcomes},label={tab:cal}]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Practice reported & Outcome & Score\\\midrule
+James Spurin KCNA practice exams on Udemy & Pass, 850 (reported scale) & 850 \\
+KodeKloud courses, notes and mocks; simulations (context) & Pass, KCNA 93\% & 93\% \\
+KodeKloud courses, notes and practice tests (context) & Kubestronaut; KCNA passed & not stated \\
+No prep detail; KCSA advice thread (outcome only) & KCNA already cleared, 90\% & 90\% \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{warnbox}
+Only one row is from a core report. The context rows mention KodeKloud and simulations but do not give standalone KCNA practice scores. Do not treat any row as calibration data.
+\end{warnbox}
+
+\section{Why people fail}
+
+Of the 2 core reports, 1 title claims a pass and 1 makes no outcome claim; there are no fail-titled core reports. 0 core reports mention retaking or failing. Five context posts mention retakes or attempts, usually across a multi-certification path. This sample cannot identify reliable causes of KCNA failure.
+
+\begin{enumerate}
+\item \textbf{Underestimating the exam.} The one core pass wrote: ``If you’re coming from cloud (AWS/Azure), don’t underestimate this exam.''. The same author said KCNA was harder than expected and harder than typical cloud practitioner exams.
+\item \textbf{Assuming prior cloud knowledge is enough.} The core pass wrote: ``It’s not about memorizing services like in AWS/Azure fundamentals. You actually need to understand how Kubernetes and the cloud-native ecosystem work together.''. The warning is that Kubernetes and cloud-native concepts have to fit together, not just be memorised as service definitions.
+\item \textbf{Fear and lack of practice.} A context author who completed the Kubestronaut path wrote: ``The biggest blocker is fear and lack of practice''. That is a general study observation, not a KCNA failure analysis.
+\item \textbf{Starting from zero.} A context author wrote: ``No k8s exposure before this.''. Their multi-certification timeline was: ``Took around 1.5 months for CKA (first one, no experience), then 6 days for CKAD, 2 weeks for CKS, KCNA / KCSA barely an hour of study (its based on CKA/CKS/CKAD knowledge anyway mostly)''. That is a context path, not a standalone KCNA timeline.
+\item \textbf{Skipping hands-on tools.} One context author wrote: ``I did not use Killer.sh or killercoda''. Their path relied on KodeKloud and self-made simulations. That is a valid anecdote, not a rule.
+\end{enumerate}
+
+\begin{warnbox}
+The core score record is one reported scale score (850). The sample has no fail-titled core report and no percentage core scores. Do not calculate a pass rate from two posts. Use the context posts for study ideas and the official domains for coverage.
+\end{warnbox}

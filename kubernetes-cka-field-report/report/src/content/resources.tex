@@ -1,0 +1,172 @@
+\clearpage
+\section{Study resources}
+
+\subsection{Most people use the same core stack}
+
+Figure~\ref{fig:res} counts how many of the 52 core reports name each resource. The top four are KodeKloud or Mumshad (41), DumbITGuy or ITKiddie (35), community labs or repos (34) and generic practice exams (29). Killer.sh (27), YouTube courses (26), the official Kubernetes docs (24) and Killercoda (19) form the next group.
+
+\begin{manualfigure}[type={Chart}, title={Resources named per 52 core CKA reports}, label=fig:res,
+ caption={Core posts naming each tracked resource (of 52 reports). Green marks the three most-named options, amber the next two, and navy the rest of the top ten. Smaller categories are given in the table. One report can name several resources; word matching is approximate.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=7pt, bar shift=0pt, width=0.78\linewidth, height=7.2cm,
+  enlarge y limits=0.06, xmin=0, xmax=49,
+  xlabel={reports naming the resource}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,10},
+  yticklabels={{KodeKloud / Mumshad}, {DumbITGuy / ITKiddie}, {Community labs / repos}, {Practice exams / mocks (generic)}, {Killer.sh}, {YouTube courses}, {Kubernetes official docs}, {Killercoda}, {AI assistant}, {Linux Foundation / LFS}}]
+\addplot[fill=ChartGreen,draw=ChartGreen!80!black] coordinates {(41,1) (35,2) (34,3)};
+\addplot[fill=ChartAmber!70,draw=ChartAmber] coordinates {(29,4) (27,5)};
+\addplot[fill=ChartBlue!35,draw=ChartBlue] coordinates {(26,6) (24,7) (19,8) (9,9) (6,10)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Resource verdicts from the posts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}l r X@{}}
+\toprule
+Resource & Reports & What the reports say\\\midrule
+KodeKloud / Mumshad & 41 & The default course foundation. Several passes pair it with labs and mocks; one says the course is solid but notes are not enough on their own.\\
+DumbITGuy / ITKiddie & 35 & A frequently cited free lab and GitHub set for hands-on practice. One pass credits focused practice on it.\\
+Community labs / repos & 34 & Shared labs, GitHub repos and challenge sets. Useful for repetition and for seeing other people's manifests.\\
+Practice exams / mocks (generic) & 29 & Named and unnamed mock banks. Used for pacing and finding weak topics.\\
+Killer.sh & 27 & Included with the exam purchase; reports consistently call it harder and longer than the real exam and worth reading even for solved tasks.\\
+YouTube courses & 26 & Supplementary walkthroughs. One failed candidate warns against treating a playlist as a complete plan.\\
+Kubernetes official docs & 24 & The reference allowed during the exam. Candidates use it for version-specific YAML and \texttt{kubectl explain}.\\
+Killercoda & 19 & Free browser scenarios, often used for a week of focused practice before the exam.\\
+AI assistant & 9 & Used by a minority for explanations or manifest drafting; not a substitute for verification.\\
+Linux Foundation / LFS & 6 & Official course or bundle material; mentioned by a small share.\\
+Books / study guides & 2 & A small share. Better for reference than for speed practice.\\
+Anki / flashcards & 0 & None of the core reports rely on flashcards.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The practice habits that work}
+
+The passing reports share a small set of habits: practise in a browser terminal, do both Killer.sh attempts, break and fix things, and verify every change.
+
+\begin{clarifybox}
+``ABSOLUTELY CRITICAL. The terminal-in-browser environment is identical to the exam. I lived here.''\\
+\hfill --- r/CKAExam \textperiodcentered\ 31 Dec 2025
+\end{clarifybox}
+
+\begin{clarifybox}
+``I strongly recommend doing both Killer.sh attempts because they contain different tasks.''\\
+\hfill --- r/devops \textperiodcentered\ 29 Jul 2026
+\end{clarifybox}
+
+A November 2026 pass with 87\% described a mixed routine: prepium.sh tests for environment comfort, then two Killer.sh attempts scoring around 55\%, then the real exam. A December 2026 pass with 99\% said that hands-on practice and deliberately breaking and fixing clusters helped most. Another pass with 81\% warned:
+
+\begin{clarifybox}
+``Troubleshooting is 30\% of the exam, so don’t skip it.''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 25 Oct 2026
+\end{clarifybox}
+
+\begin{tipbox}
+Killer.sh is harder than the real exam, so a low first score is not a verdict. The reports use it for three things: getting used to a clunky browser environment, finding gaps under time pressure, and reading the solution even for tasks you got right. Do both attempts if you can.
+\end{tipbox}
+
+\begin{manualtable}[caption={Killer.sh and mock advice},label=tab:killer]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Source & Advice\\\midrule
+A December 2025 pass & Killer.sh gets you familiar with the clunky setup; the questions are much harder, so do not get spooked. You will not have to set up the cluster in the real exam, just the PSI environment.\\
+An October 2026 pass & The Killer.sh sessions were harder than the real exam; read the solutions even for tasks you got right.\\
+A November 2026 pass & Prepium.sh tests helped with environment comfort; two Killer.sh tests scored around 55\%.\\
+A July 2026 pass & Do both Killer.sh attempts because they contain different tasks.\\
+A December 2025 pass & Mumshad's course gives a solid foundation; Killercoda and DumbITGuy's repo supplied focused practice.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{How long people study}
+
+Reported timelines fall into four overlapping groups. Figure~\ref{fig:windows} shows the counts and Table~\ref{tab:timeline} lists representative reports. One post can mention more than one window.
+
+\begin{manualfigure}[type={Diagram}, title={Reported study windows across 52 core CKA reports}, label={fig:windows},
+ caption={How many core reports mention each study window, with representative passes from Table~\ref{tab:timeline}. One report can match more than one window.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}[
+  stage/.style={draw=Rule,rounded corners=2mm,minimum height=37mm,text width=0.19\linewidth,
+    align=center,font=\sffamily\scriptsize,inner sep=2.5mm},
+  every node/.style={font=\sffamily}]
+\node[stage,draw=ChartRose,fill=ChartRose!8] (a) at (0,0)
+  {\textbf{\small 2 weeks or less}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}10}\\[1pt] reports\\[4pt]2-week pass\\ one-week sprint};
+\node[stage,draw=ChartAmber,fill=ChartAmber!8,right=3mm of a] (b)
+  {\textbf{\small 3--6 weeks}\\[3pt]{\sffamily\bfseries\Large\color{ChartAmber}4}\\[1pt] reports\\[4pt]1-month pass\\ 1.5-month pass};
+\node[stage,draw=ChartGreen,fill=ChartGreen!8,right=3mm of b] (c)
+  {\textbf{\small 2--3 months}\\[3pt]{\sffamily\bfseries\Large\color{ChartGreen}8}\\[1pt] reports\\[4pt]3 months at 2 h/day\\ 2 months of prep};
+\node[stage,draw=ChartBlue,fill=ChartBlue!8,right=3mm of c] (d)
+  {\textbf{\small 4+ months}\\[3pt]{\sffamily\bfseries\Large\color{ChartBlue}7}\\[1pt] reports\\[4pt]3.5--4 months\\ working full-time};
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]a.east) -- ([yshift=6mm]b.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]b.east) -- ([yshift=6mm]c.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]c.east) -- ([yshift=6mm]d.west);
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Representative reports behind the study windows},label={tab:timeline}]
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Window & Representative report & Score\\\midrule
+<=2 weeks & 2 weeks of focused prep & not stated \\
+<=2 weeks & About a week of focused Killercoda practice; 7 years of Kubernetes experience & 80 \\
+3-6 weeks & Around a month of preparation & 99 \\
+3-6 weeks & About 2 months of learning Kubernetes & 81 \\
+3-6 weeks & 1.5 months while working & not stated \\
+3-6 weeks & 1.5 months with about 2 years of Kubernetes experience & 77 \\
+2-3 months & 3 months at 2 hours a day & 83 \\
+4+ months & Roughly 3.5 to 4 months while working full-time & 85 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+The windows overlap and the score column is sparse. Prior Kubernetes experience changes the timeline dramatically: one pass used about a week of focused practice after years of Kubernetes work, while another needed 3.5--4 months while working full-time. Use the timeline to choose a study rhythm, not to predict your result.
+\end{notebox}
+
+\subsection{Practice scores and real results}
+
+The link between practice scores and the real result is weak. Table~\ref{tab:cal} shows the reported pairs. Practice percentages are not exam percentages and cannot be converted directly.
+
+\begin{manualtable}[caption={Reported practice scores and real outcomes},label={tab:cal}]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Practice reported & Outcome & Score\\\midrule
+Killer.sh 50\% and 49\% & Pass, 81\% & 81 \\
+Prepium 80\%+; Killer.sh 51\% and 59\% & Pass, 77\% & 77 \\
+Killer.sh around 55\% & Pass & not stated \\
+Killer.sh 25/74 and 41/91 subtasks & Pass, 76\% & 76 \\
+Mocks from \textasciitilde{}90\% down to \textasciitilde{}20-30\% & Pass, 85\% & 85 \\
+First attempt 59\% (fail); second attempt 96\% & Pass, 96\% & 96 \\
+First attempt 57\%; second attempt 87\% & Pass, 87\% & 87 \\
+First attempt 61\%; passed on second & Pass & not stated \\
+First attempt 65/66; passed on second & Pass & not stated \\
+Attempts 48\% then 56\% & Fail twice & 56 \\
+KodeKloud course; failed with 40\% after PSI issue & Fail & 40 \\
+Failed with 61\% on first attempt & Fail & 61 \\
+Failed with 30\% & Fail & 30 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+The table includes both passes and fails. A 96\% pass started at 59\% on a first attempt; an 81\% pass scored 50\% and 49\% on Killer.sh; a 77\% pass scored 51\% and 59\% on Killer.sh; a two-time fail reported 48\% and 56\%. Killer.sh scores are consistently lower than the real exam in these reports, so do not read a 50\% mock as a predicted 50\% result.
+\end{notebox}
+
+\section{Why people fail}
+
+Of the 52 core reports, 33 titles claim a pass, 8 claim a fail and 11 make neither claim; 30 posts state a numeric percentage score. 27 reports mention retaking or failing. The fail-titled threads and the lower-scoring reports name recurring causes.
+
+\begin{enumerate}
+\item \textbf{Time pressure and a stalled troubleshooting task.} A January 2026 report scoring 61\% wrote: ``Most of my struggle was with the “cluster broken” troubleshooting task, mainly due to time pressure.''. Another January 2026 fail scoring 40\% wrote: ``I studied using the KodeKloud CKA course, which I found helpful, but I struggled mainly with time management during the exam.''.
+\item \textbf{Nerves and avoidable mistakes.} A January 2026 report wrote: ``First time it was difficult because of time. I got nervous and did lots of mistakes.''. The same theme appears in retake stories where a candidate had the knowledge but lost time to second-guessing or slow YAML.
+\item \textbf{Skipping the simulator.} One February 2026 candidate who scored 56\% on a retake wrote: ``I did not use KillerShell, as I already had Kubernetes experience and my primary goal was to pass the exam.''. The passing reports in this sample almost all used Killer.sh or a timed mock environment.
+\item \textbf{Underestimating the practical floor.} A January 2026 post opened with a 30\% score: ``I recently took the CKA exam and scored 30\%.''. Another March 2026 post recorded a 52\% attempt and the reminder that at least 66\% was required. Low scores in this sample are not rare: 5 of 30 published scores are below 66.
+\item \textbf{Overconfidence after seeing familiar questions.} One candidate who failed with 61\% on a first attempt later wrote that they got overconfident, finished with 30+ minutes left and could not solve a troubleshooting question. Finishing early is not proof of a pass if verification was skipped.
+\end{enumerate}
+
+\begin{warnbox}
+The score sample is 30 self-reported percentages from 52 reports. Five are below 66 and 25 are at or above it. Do not calculate a pass rate from these posts. Use the failure themes to direct practice: timed troubleshooting, verification, and a realistic browser environment.
+\end{warnbox}

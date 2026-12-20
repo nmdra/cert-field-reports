@@ -1,0 +1,483 @@
+{
+ "quotes": {
+  "d1": [
+   "1v9n87e",
+   "My biggest takeaway: CKA is not only about knowing Kubernetes commands. It is about understanding how cluster components work together, using documentation efficiently, troubleshooting quickly, and verifying every change you make."
+  ],
+  "d2": [
+   "1q0k9yt",
+   "I took the exam to test my limits\u2014it's less about daily use and more about **speed and precision under pressure**."
+  ],
+  "d3": [
+   "1pxqtj2",
+   "The time pressure is real, so consistent hands-on practice is absolutely critical."
+  ],
+  "d4": [
+   "1xfp4y7",
+   "The exam is 100% practical and entirely time-bound."
+  ],
+  "t1": [
+   "1rpvne2",
+   "Time management is VERY VERY important. And it's only possible if you skip questions that take more than 5 minutes to solve. Because there is a partial scoring system. So it's better to move on."
+  ],
+  "t2": [
+   "1q0k9yt",
+   "Skip and flag anything that takes more than 2-3 minutes on first attempt. Come back later."
+  ],
+  "t3": [
+   "1reowge",
+   "In the actual exam, I finished my first pass with ~**40 minutes to spare**, then used that time to slowly double-check everything."
+  ],
+  "t4": [
+   "1v9n87e",
+   "I completed 14 out of 16 questions with around 35 minutes remaining."
+  ],
+  "t5": [
+   "1pxqtj2",
+   "The 24-hour waiting period for the result was nerve-wracking, but it worked out in the end."
+  ],
+  "v1": [
+   "1v9n87e",
+   "Always verify your work. A command completing successfully does not mean the task is done."
+  ],
+  "doc1": [
+   "1q0k9yt",
+   "You don't memorize YAML. You memorize *where to find it* in the docs."
+  ],
+  "doc2": [
+   "1v9n87e",
+   "Use the documentation provided in the question. Some topics, especially Gateway API, Helm, Calico, Argo CD, and container runtime installation, are easier when you follow the version-specific documentation instead of relying on memory."
+  ],
+  "doc3": [
+   "1reowge",
+   "That \u201cdocs muscle memory\u201d is huge for speed."
+  ],
+  "r1": [
+   "1q0k9yt",
+   "ABSOLUTELY CRITICAL. The terminal-in-browser environment is identical to the exam. I lived here."
+  ],
+  "r2": [
+   "1v9n87e",
+   "I strongly recommend doing both [Killer.sh](http://Killer.sh) attempts because they contain different tasks."
+  ],
+  "r3": [
+   "1xqfkdn",
+   "I did prepium.sh tests which helped me get comfortable with the environment. Then 2 killer.sh tests where I scored around 55."
+  ],
+  "r4": [
+   "1q0k9yt",
+   "Mumshad's Course (Udemy): Solid foundation."
+  ],
+  "r5": [
+   "1yd44m2",
+   "Hands-on practice and deliberately breaking and fixing clusters helped me the most."
+  ],
+  "r6": [
+   "1xf54k8",
+   "Troubleshooting is 30% of the exam, so don\u2019t skip it."
+  ],
+  "r7": [
+   "1w3c10w",
+   "Don't use the notes on the KodeKloud website. For the mocks, focus on actually doing the labs and using the official Kubernetes docs alongside them."
+  ],
+  "k1": [
+   "1pv07wg",
+   "Killer.sh will help get familiar with the setup as it\u2019s very clunky. But the questions are way harder so don\u2019t get spooked."
+  ],
+  "k2": [
+   "1pv07wg",
+   "Yes killer.sh is harder than real exam. But you won\u2019t have to setup the cluster, just PSI that is clunky"
+  ],
+  "k3": [
+   "1x6x4cj",
+   "Actually the [killer.sh](http://killer.sh) sessions was harder than the real exam."
+  ],
+  "k4": [
+   "1xf54k8",
+   "Don\u2019t panic, it\u2019s harder and longer than the real exam. Its solutions are worth reading even for the tasks you got right."
+  ],
+  "p1": [
+   "1xf54k8",
+   "I got 50% and 49%."
+  ],
+  "p2": [
+   "1xf54k8",
+   "After 2 months of learning Kubernetes, I passed the CKA with 81%."
+  ],
+  "p3": [
+   "1vm6w43",
+   "In Killer sh exam. I only managed to 25/74 subtasks in Exam A, 41/91 Exam B."
+  ],
+  "p4": [
+   "1rpvne2",
+   "Yesterday I passed CKA on my 2nd attempt."
+  ],
+  "p5": [
+   "1rpvne2",
+   "CKA passed !! 59% to 96%"
+  ],
+  "p6": [
+   "1x6x4cj",
+   "I passed with 77%, i had one exercise which i don't had time to start."
+  ],
+  "p7": [
+   "1sb5shd",
+   "Started strong (~90%)"
+  ],
+  "p8": [
+   "1sb5shd",
+   "Then completely bombed a couple mocks (~20\u201330%)"
+  ],
+  "p9": [
+   "1sb5shd",
+   "roughly **3.5 to 4 months** in total"
+  ],
+  "f1": [
+   "1qaqnbq",
+   "First time it was difficult because of time. I got nervous and did lots of mistakes."
+  ],
+  "f2": [
+   "1q3lgf3",
+   "Most of my struggle was with the \u201ccluster broken\u201d troubleshooting task, mainly due to time pressure."
+  ],
+  "f3": [
+   "1qsfkvu",
+   "I studied using the KodeKloud CKA course, which I found helpful, but I struggled mainly with time management during the exam."
+  ],
+  "f4": [
+   "1qyf7b4",
+   "I did **not** use KillerShell, as I already had Kubernetes experience and my primary goal was to pass the exam."
+  ],
+  "f5": [
+   "1q22ho2",
+   "I recently took the CKA exam and scored **30%**."
+  ],
+  "f6": [
+   "1s6rh8k",
+   "You scored 52% for this Exam."
+  ],
+  "f7": [
+   "1s6rh8k",
+   "A score of at least 66% was required to pass."
+  ],
+  "f8": [
+   "1rpvne2",
+   "So why did I fail in the 1st attempt? The answer is **\"DumbITGuy\"** playlist."
+  ],
+  "e1": [
+   "1pxqtj2",
+   "Copy\u2013paste did not work from the questions panel to the terminal after 4th question onward, though it worked fine from the docs to the terminal."
+  ],
+  "e2": [
+   "1qsfkvu",
+   "One of the biggest issues I faced was not being able to use Ctrl + F inside the PSI Secure Browser to search within the Kubernetes documentation."
+  ],
+  "e3": [
+   "1r586tg",
+   "During the exam, I did receive a few warnings about \u201ctalking,\u201d but I genuinely was not speaking."
+  ],
+  "e4": [
+   "1r586tg",
+   "As a 1-time exception, they've reset my eligibility, allowing me to schedule a new reservation."
+  ],
+  "e5": [
+   "1xkz2o8",
+   "About one hour into the exam, my connection unexpectedly dropped. Reconnecting and completing the identity verification process took approximately 20 minutes, during which the exam timer continued to run."
+  ],
+  "e6": [
+   "1qyf7b4",
+   "However, during the exam, my **PSI browser disconnected** after completing ~14 questions. I had to redo the entire screening process, which cost me around **20 minutes**."
+  ],
+  "e7": [
+   "1w7y0aj",
+   "So my online proctor could not verify my ID properly so they asked me to show my ID on webcam live which is even WORSE like its very blurry"
+  ],
+  "e8": [
+   "1pxqtj2",
+   "The exam environment feels noticeably slow, especially if you\u2019re used to a newer Mac."
+  ],
+  "tip1": [
+   "1v9n87e",
+   "Read the full question carefully. Important details such as the target node, namespace, version, file path, container name, or documentation link may appear near the end."
+  ],
+  "tip2": [
+   "1q0k9yt",
+   "Use it to note down cluster names/contexts for each question."
+  ],
+  "tip3": [
+   "1q0k9yt",
+   "kubectl run, kubectl expose, and kubectl edit are your best friends. They save massive amounts of time."
+  ],
+  "tip4": [
+   "1s74u1p",
+   "kodekloud, official docs/k explain, killacoda is the way to go."
+  ],
+  "ctx1": [
+   "1uec6v8",
+   "From \"okay let's do this\" to CKS pass was just under two months, in the order CKA, CKAD, CKS."
+  ],
+  "p10": [
+   "1x6x4cj",
+   "I used 2 session [prepium.sh](http://prepium.sh) (both was 80+%)"
+  ],
+  "p11": [
+   "1x6x4cj",
+   "i used 2 session of [killer.sh](http://killer.sh) (51% and 59%)"
+  ],
+  "p12": [
+   "1srgthm",
+   "cleared cka with 87 percent in my second attempt , first attempt was 57 percent"
+  ],
+  "p13": [
+   "1qyf7b4",
+   "1st Attempt: Feb 1, 2026 \u2014 48%"
+  ],
+  "p14": [
+   "1qyf7b4",
+   "2nd Attempt (Retake): Feb 6, 2026 \u2014 56%"
+  ],
+  "p15": [
+   "1rnbmh7",
+   "Took the exam 11 days ago and failed with 61% because I got overconfident when I saw the questions, finishing with 30+ mins left as well as being unable to solve a troubleshooting question."
+  ],
+  "p16": [
+   "1rjpt14",
+   "First attempt i got 65/66"
+  ],
+  "p17": [
+   "1qsfkvu",
+   "Failed CKA with 40% \u2013 PSI Browser issue and need advice"
+  ],
+  "p18": [
+   "1q3lgf3",
+   "I attempted the CKA exam recently and scored **61%** (first attempt)."
+  ],
+  "p19": [
+   "1q22ho2",
+   "CKA exam \u2013 scored 30%, planning my retake. Looking for focused advice"
+  ],
+  "p20": [
+   "1reowge",
+   "I just passed the CKA after about 2 weeks of focused prep."
+  ],
+  "p21": [
+   "1pxqtj2",
+   "My prep included revision via KodeKloud and about a week of focused practice on Killercoda using DumbITguy\u2019s GitHub repo."
+  ],
+  "p22": [
+   "1yd44m2",
+   "After around a month of preparation and a lot of unnecessary exam anxiety, I finally passed the CKA with 99%."
+  ],
+  "p23": [
+   "1q0k9yt",
+   "Just passed the CKA with an 83% score after about 3 months of study (2 hours/day)."
+  ],
+  "p24": [
+   "1pzz483",
+   "It took 1.5 month to clear my CKA cert."
+  ],
+  "p25": [
+   "1x6x4cj",
+   "After 1.5 half month learning and approx. 2 years work experience with k8s, i passed the exam."
+  ]
+ },
+ "practice_pairs": [
+  {
+   "id": "1xf54k8",
+   "practice": "Killer.sh 50% and 49%",
+   "outcome": "Pass, 81%",
+   "score": "81",
+   "quotes": [
+    "p1",
+    "p2"
+   ]
+  },
+  {
+   "id": "1x6x4cj",
+   "practice": "Prepium 80%+; Killer.sh 51% and 59%",
+   "outcome": "Pass, 77%",
+   "score": "77",
+   "quotes": [
+    "p10",
+    "p11",
+    "p6"
+   ]
+  },
+  {
+   "id": "1xqfkdn",
+   "practice": "Killer.sh around 55%",
+   "outcome": "Pass",
+   "score": "not stated",
+   "quotes": [
+    "r3"
+   ]
+  },
+  {
+   "id": "1vm6w43",
+   "practice": "Killer.sh 25/74 and 41/91 subtasks",
+   "outcome": "Pass, 76%",
+   "score": "76",
+   "quotes": [
+    "p3"
+   ]
+  },
+  {
+   "id": "1sb5shd",
+   "practice": "Mocks from ~90% down to ~20-30%",
+   "outcome": "Pass, 85%",
+   "score": "85",
+   "quotes": [
+    "p7",
+    "p8"
+   ]
+  },
+  {
+   "id": "1rpvne2",
+   "practice": "First attempt 59% (fail); second attempt 96%",
+   "outcome": "Pass, 96%",
+   "score": "96",
+   "quotes": [
+    "p4",
+    "p5"
+   ]
+  },
+  {
+   "id": "1srgthm",
+   "practice": "First attempt 57%; second attempt 87%",
+   "outcome": "Pass, 87%",
+   "score": "87",
+   "quotes": [
+    "p12"
+   ]
+  },
+  {
+   "id": "1rnbmh7",
+   "practice": "First attempt 61%; passed on second",
+   "outcome": "Pass",
+   "score": "not stated",
+   "quotes": [
+    "p15"
+   ]
+  },
+  {
+   "id": "1rjpt14",
+   "practice": "First attempt 65/66; passed on second",
+   "outcome": "Pass",
+   "score": "not stated",
+   "quotes": [
+    "p16"
+   ]
+  },
+  {
+   "id": "1qyf7b4",
+   "practice": "Attempts 48% then 56%",
+   "outcome": "Fail twice",
+   "score": "56",
+   "quotes": [
+    "p13",
+    "p14"
+   ]
+  },
+  {
+   "id": "1qsfkvu",
+   "practice": "KodeKloud course; failed with 40% after PSI issue",
+   "outcome": "Fail",
+   "score": "40",
+   "quotes": [
+    "p17"
+   ]
+  },
+  {
+   "id": "1q3lgf3",
+   "practice": "Failed with 61% on first attempt",
+   "outcome": "Fail",
+   "score": "61",
+   "quotes": [
+    "p18"
+   ]
+  },
+  {
+   "id": "1q22ho2",
+   "practice": "Failed with 30%",
+   "outcome": "Fail",
+   "score": "30",
+   "quotes": [
+    "p19"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "<=2 weeks",
+   "detail": "2 weeks of focused prep",
+   "id": "1reowge",
+   "score": "not stated",
+   "quotes": [
+    "p20"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "About a week of focused Killercoda practice; 7 years of Kubernetes experience",
+   "id": "1pxqtj2",
+   "score": "80",
+   "quotes": [
+    "p21"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "Around a month of preparation",
+   "id": "1yd44m2",
+   "score": "99",
+   "quotes": [
+    "p22"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "About 2 months of learning Kubernetes",
+   "id": "1xf54k8",
+   "score": "81",
+   "quotes": [
+    "p2"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "1.5 months while working",
+   "id": "1pzz483",
+   "score": "not stated",
+   "quotes": [
+    "p24"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "1.5 months with about 2 years of Kubernetes experience",
+   "id": "1x6x4cj",
+   "score": "77",
+   "quotes": [
+    "p25"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "3 months at 2 hours a day",
+   "id": "1q0k9yt",
+   "score": "83",
+   "quotes": [
+    "p23"
+   ]
+  },
+  {
+   "window": "4+ months",
+   "detail": "Roughly 3.5 to 4 months while working full-time",
+   "id": "1sb5shd",
+   "score": "85",
+   "quotes": [
+    "p9"
+   ]
+  }
+ ]
+}

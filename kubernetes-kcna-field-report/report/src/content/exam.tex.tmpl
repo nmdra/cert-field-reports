@@ -1,0 +1,215 @@
+\ManualPart{number={1}, title={What Test-Takers Report},
+ deck={What the exam felt like, what was on it, and what went wrong.},
+ contents={1\quad The exam experience\\ 2\quad Question mix\\ 3\quad Exam day, results and warnings}}
+
+\section{The exam experience}
+
+\subsection{Difficulty}
+
+Only two standalone KCNA reports met the selection rules. One is a pass report with a score of 850; the other is a practical note about internet data usage. The pass report is candid about difficulty:
+
+\begin{clarifybox}
+``<<q:d1>>''\\
+\hfill --- <<qa:d1>>
+\end{clarifybox}
+
+The same author compared KCNA with entry-level cloud exams:
+
+\begin{clarifybox}
+``<<q:d2>>''\\
+\hfill --- <<qa:d2>>
+\end{clarifybox}
+
+And explained what made it feel harder than the label:
+
+\begin{clarifybox}
+``<<q:d3>>''\\
+\hfill --- <<qa:d3>>
+\end{clarifybox}
+
+\begin{clarifybox}
+``<<q:d4>>''\\
+\hfill --- <<qa:d4>>
+\end{clarifybox}
+
+The author also wrote: ``<<q:d5>>''. The warning to candidates from cloud backgrounds was explicit:
+
+\begin{clarifybox}
+``<<q:d8>>''\\
+\hfill --- <<qa:d8>>
+\end{clarifybox}
+
+\begin{warnbox}
+This is one person's view. The sample has no fail-titled core report and only one substantial pass report, so it cannot say how hard KCNA is for a typical candidate. The value of the report is the specific warning: do not assume ``entry-level'' means surface-level definitions.
+\end{warnbox}
+
+\subsection{Exam facts and domains}
+
+Table~\ref{tab:format} lists the official frame. The official facts were checked on <<fact_version_checked>>; they are not derived from Reddit. The 2 core reports add little to the official facts except one candidate's experience and a data-usage estimate.
+
+\begin{manualtable}[caption={Exam and delivery facts},label=tab:format]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Detail\\\midrule
+Format & <<fact_format>>\\
+Questions & <<fact_questions>> multiple-choice questions\\
+Time & <<fact_minutes>> minutes\\
+Pass mark & <<fact_pass_mark>>\%\\
+Fee & \$<<fact_price_usd>> (official list price)\\
+Validity & <<fact_validity_years>> years\\
+Scheduling window & <<fact_scheduling_months>> months from purchase\\
+Attempts & <<fact_attempts>> exam attempts included\\
+Prerequisites & <<fact_prerequisites>>\\
+Kubernetes version at check & <<fact_kubernetes_version>> (checked <<fact_version_checked>>); v1.38 released <<fact_v138_release>>\\
+CARE renewal & <<fact_care>>\\
+Kubestronaut & <<fact_kubestronaut>>\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{manualtable}[caption={KCNA domain weights},label=tab:domains]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Domain & Weight\\\midrule
+<<domain_rows>>
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+Kubernetes Fundamentals is 44\% of the exam, Kubernetes Orchestration 28\%, Cloud Native Application Delivery 16\% and Cloud Native Architecture 12\%. That makes fundamentals and orchestration roughly three quarters of the paper. The pass report's advice to understand how Kubernetes and the cloud-native ecosystem fit together lines up with the broad domain split.
+
+\subsection{A multiple-choice exam}
+
+KCNA is multiple choice, not hands-on. There are <<fact_questions>> questions in <<fact_minutes>> minutes, with a <<fact_pass_mark>>\% pass mark and no prerequisites. The reports in this sample do not describe lab tasks or a terminal environment. The single pass report describes subtle questions that test real understanding rather than memorised service names:
+
+\begin{clarifybox}
+``<<q:d4>>''\\
+\hfill --- <<qa:d4>>
+\end{clarifybox}
+
+The context posts add that candidates who took KCNA as part of a multi-certification path often treated it as a shorter, theory-focused step after CKA or CKAD. One context author wrote that KCNA and KCSA were based mostly on CKA, CKS and CKAD knowledge, while another used KodeKloud courses, notes and practice tests for KCNA and KCSA. Those are context observations, not core evidence.
+
+\subsection{The clock}
+
+The core sample says almost nothing about pacing. One context author who took all five Kubestronaut exams in 28 days reported finishing each exam with around 1 hour or 50 minutes to spare, including time to review. That is a multi-certification anecdote, not a KCNA-specific norm. With <<fact_questions>> questions in <<fact_minutes>> minutes, the nominal pace is 1.5 minutes per question; the core sample cannot confirm whether candidates find that tight.
+
+\begin{notebox}
+The core logistics counts show 0 reports mentioning the 90-minute clock and 0 mentioning multiple-choice format explicitly, because the two core posts simply do not discuss pacing. This is a gap in the sample, not evidence that pacing is irrelevant. Use timed practice sets to find your own pace.
+\end{notebox}
+
+\subsection{What the questions test}
+
+The core topic counts are one report per topic across eight tracked topics, so they show what the two authors mentioned, not what the exam weights. The official domain weights are the better guide:
+
+\begin{enumerate}
+\item \textbf{Kubernetes Fundamentals (44\%).} Core concepts, API objects, scheduling basics, configuration and the control plane.
+\item \textbf{Kubernetes Orchestration (28\%).} How workloads are run, exposed, scaled and kept healthy; services, networking, storage and troubleshooting.
+\item \textbf{Cloud Native Application Delivery (16\%).} Delivery models, GitOps, CI/CD and application lifecycle concepts.
+\item \textbf{Cloud Native Architecture (12\%).} Cloud-native principles, containers, observability, cost and the CNCF ecosystem.
+\end{enumerate}
+
+The pass report names the CNCF ecosystem, Kubernetes and cloud-native architecture as areas where understanding matters. The two core reports together mention all eight tracked topics once: CNCF ecosystem/landscape, cloud-native application delivery, cloud-native architecture, containers/runtimes, Kubernetes fundamentals, networking/services, orchestration/scheduling and troubleshooting/observability. They do not mention cost/FinOps, GitOps/CI-CD, security/RBAC or storage in the core sample, but the context posts mention security/RBAC five times and cost/FinOps twice. Treat zero counts as sample gaps, not as exam exclusions.
+
+\section{Question mix}
+
+Figure~\ref{fig:topics} counts topic names across the 2 core reports. Each bar is 1, so the chart is a list of what the two authors wrote about, not a frequency ranking.
+
+\begin{manualfigure}[type={Chart}, title={Topics named per 2 core KCNA reports}, label=fig:topics,
+ caption={Core posts naming each tracked topic (of 2 reports). Sky blue marks all eight themes named in the core reports. One report can name several topics; word matching is approximate. Do not read bar heights as exam weights.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+<<topics_chart>>
+\end{manualfigure}
+
+\clearpage
+\subsection{Topics named in first-hand reports and context}
+
+Table~\ref{tab:recall} shows the core and context presence counts side by side. Context counts are labelled and are not part of the core sample.
+
+\begin{manualtable}[caption={Topics named in KCNA core and context posts},label=tab:recall]
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Topic & Core reports (of 2) & Context posts (of 8)\\\midrule
+CNCF ecosystem / landscape & <<topics_cncf_ecosystem_landscape>> & <<ctx_topics_cncf_ecosystem_landscape>>\\
+Cloud native application delivery & <<topics_cloud_native_application_delivery>> & <<ctx_topics_cloud_native_application_delivery>>\\
+Cloud native architecture & <<topics_cloud_native_architecture>> & <<ctx_topics_cloud_native_architecture>>\\
+Containers / runtimes & <<topics_containers_runtimes>> & <<ctx_topics_containers_runtimes>>\\
+Kubernetes fundamentals & <<topics_kubernetes_fundamentals>> & <<ctx_topics_kubernetes_fundamentals>>\\
+Networking / services & <<topics_networking_services>> & <<ctx_topics_networking_services>>\\
+Orchestration / scheduling & <<topics_orchestration_scheduling>> & <<ctx_topics_orchestration_scheduling>>\\
+Troubleshooting / observability & <<topics_troubleshooting_observability>> & <<ctx_topics_troubleshooting_observability>>\\
+Cost / FinOps & <<topics_cost_finops>> & <<ctx_topics_cost_finops>>\\
+GitOps / CI-CD & <<topics_gitops_ci_cd>> & <<ctx_topics_gitops_ci_cd>>\\
+Security / RBAC & <<topics_security_rbac>> & <<ctx_topics_security_rbac>>\\
+Storage & <<topics_storage>> & <<ctx_topics_storage>>\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+The context posts concentrate on orchestration/scheduling (5) and security/RBAC (5), followed by CNCF ecosystem (3), networking/services (3), cloud-native application delivery (2), containers/runtimes (2), cost/FinOps (2) and troubleshooting/observability (2). Those counts describe multi-certification posts, not a KCNA exam blueprint.
+
+\begin{notebox}
+The official domain weights (44/28/16/12) are the only reliable guide to question mix in this edition. The 2 core reports are too thin to rank topics, and the 8 context posts are not standalone KCNA reports.
+\end{notebox}
+
+\section{Exam day, results and warnings}\label{sec:inval}
+
+\subsection{Internet data usage}
+
+One of the two core reports is entirely about exam data usage. The author estimated that a 30-minute KCNA session uses around 200 MB, so the full exam consumes roughly 600--700 MB. The same post estimated higher usage for the hands-on CKA and CKAD exams:
+
+\begin{clarifybox}
+``<<q:d10>>''\\
+\hfill --- <<qa:d10>>
+\end{clarifybox}
+
+\begin{clarifybox}
+``<<q:d11>>''\\
+\hfill --- <<qa:d11>>
+\end{clarifybox}
+
+\begin{clarifybox}
+``<<q:d12>>''\\
+\hfill --- <<qa:d12>>
+\end{clarifybox}
+
+These are one candidate's estimates, not official figures. They are useful as a planning reminder: check your connection and data allowance before exam day, especially on a mobile hotspot or metered link.
+
+\subsection{Proctoring, results and retakes}
+
+The core sample has 0 reports mentioning PSI or online proctoring explicitly, 0 mentioning result timing and 0 mentioning retakes or attempts. The context posts add PSI/online proctoring (2), result timing (1), retake/attempts (5) and scheduling or vouchers (5). One context author described retaking KCNA after it expired to complete Kubestronaut; another passed KCNA about two years earlier. These are context observations, not core exam-day evidence.
+
+\begin{itemize}
+\item \textbf{Result timing.} The sample cannot estimate result delays for KCNA. One context post mentions result timing; do not build expectations from it.
+\item \textbf{Retakes.} The official exam includes <<fact_attempts>> attempts. Five context posts mention retakes or attempts, usually across a multi-certification path rather than a KCNA-specific retake.
+\item \textbf{Scheduling and vouchers.} One core report mentions scheduling or vouchers, and five context posts do. Check the <<fact_scheduling_months>>-month scheduling window and voucher expiry before booking.
+\item \textbf{Proctoring.} Two context posts mention PSI or online proctoring. Run the platform compatibility check before exam day even though the core sample is silent.
+\end{itemize}
+
+\subsection{Score format, CARE and Kubestronaut}
+
+Both core reports mention score format, but in different ways: the pass report states 850 without a percentage, and the data-usage post does not state a score at all. The summary counts 2 core mentions of score format. Two context posts mention KCNA percentages in passing (93\% and 90\%), but those are context and outcome-only records and are not merged into the core score record.
+
+The Linux Foundation CARE policy started on 1 January 2026. A CKA or CKAD earned or recertified on or after 1 January 2026 renews a previously held KCNA; a CKS earned or recertified on or after 18 June 2026 renews CKA, and the CARE page describes a cascade to KCNA. Context posts discuss this directly:
+
+\begin{clarifybox}
+``<<q:c9>>''\\
+\hfill --- <<qa:c9>>
+\end{clarifybox}
+
+\begin{clarifybox}
+``<<q:c14>>''\\
+\hfill --- <<qa:c14>>
+\end{clarifybox}
+
+Kubestronaut requires KCNA, KCSA, CKA, CKAD and CKS, with CKNE becoming a requirement on 15 February 2027. One context post noted that all five must be active at the same time. Another context author passed KCNA after CKA and described KCNA and KCSA as mostly based on CKA, CKS and CKAD knowledge.
+
+\subsection{Invalidation and integrity}
+
+No selected KCNA thread reports score invalidation, data forensics, an appeal or a stopped exam. The summary counts zero in every invalidation category. That is a finding about this 2-report core sample and 8 context posts, not proof that invalidation never happens.
+
+\begin{warnbox}
+Do not use exam dumps or recalled question walkthroughs. This report excludes recalled-task walkthroughs and non-report question threads from the sample. Using dumps risks your certification; the official Linux Foundation and CNCF policies apply.
+\end{warnbox}
+
+\subsection{Costs and attempts}
+
+The official KCNA fee is \$<<fact_price_usd>>, with <<fact_attempts>> attempts included and <<fact_scheduling_months>> months to schedule. The sample is too thin to estimate how often candidates retake KCNA. One context post described a KCNA that had expired and a plan to retake it for Kubestronaut; another passed KCNA and then asked whether to continue to CKS. Treat the fee and attempt rules as official facts, not as evidence about typical candidate behaviour.

@@ -1,0 +1,90 @@
+[
+ {
+  "author": "steenbok83",
+  "created_utc": 1770124596,
+  "id": "1qurnkd",
+  "link_flair_text": null,
+  "num_comments": 10,
+  "score": 21,
+  "selftext": "I passed **CKA (80%)** and **CKAD (76%)**, and I want to share what actually mattered for me.\n\nI prepared for **CKA in about 2 months** using **KodeKloud**. One week after that, I took **CKAD**. For both, I mainly practiced using the **GitHub repositories that are already shared many times here on Reddit**. I didn\u2019t do [**killer.sh**](http://killer.sh) at all.\n\nWhat really makes the difference in these exams is **not only Kubernetes knowledge**, but mainly **two practical skills**:\n\n**1. Vim \u2014 master it**\n\nYou don\u2019t need to be a Vim wizard, but you must be fast and comfortable.\n\nKey things you should practice until they\u2019re automatic:\n\n* Selecting multiple lines (Shift + V)\n* Indenting and unindenting (> / <)\n* Copying, pasting, deleting, moving blocks This doesn\u2019t take long to learn, but you must practice it **a lot**.\n\nYou can practice Vim specifically for the exam using:\n\n\ud83d\udc49 [https://vim-trainer.com/](https://vim-trainer.com/)\n\nIt\u2019s free and focused on what you actually need during the exam.\n\n\n\n**2. Get familiar with the exam environment**\n\nThis is huge and often underestimated.\n\nUse **Killercoda** with the **exam desktop setup** to practice:\n\n* Copy/paste from the browser\n* Copy/paste in the terminal\n* Understanding how copy/paste behaves differently between them\n\nThis is not something you learn by \u201cknowing\u201d it. You need to **repeat it dozens of times** until it feels natural.\n\nPassing these exams is largely about **handling Vim efficiently** and **being fully comfortable with the exam environment** under time pressure. Kubernetes knowledge is required, of course, but without these two skills, you\u2019ll lose time fast.\n\nMy advice:\n\n* Use the GitHub repos already mentioned in other Reddit posts\n* Practice them **inside the exam desktop setup**\n* Learn how to edit YAML in Vim quickly and confidently\n\nThat combination made the difference for me.",
+  "title": "passed CKA (80%) and CKAD (76%)",
+  "subreddit": "CKAExam"
+ },
+ {
+  "author": "ConsistentFlower6707",
+  "created_utc": 1769150887,
+  "id": "1qkjs28",
+  "link_flair_text": null,
+  "num_comments": 8,
+  "score": 21,
+  "selftext": "Hi everyone \ud83d\udc4b\n\nA while ago I posted here about:\n\n* Failing **CKA with 30%** and planning a retake\n* Taking **CKAD**, finishing **14/17 questions**, and being unsure if it was enough\n\nHappy update:  \n\ud83d\udc49 **CKA passed with 85**  \n\ud83d\udc49 **CKAD passed with 76**\n\nHuge thanks to this community. The advice around **time management, troubleshooting under pressure, and exam strategy** genuinely helped.\n\nBig takeaway for me: failing once isn\u2019t failure, it\u2019s feedback.\n\nIf you\u2019re preparing or coming back from a bad attempt, keep going.  \nThis subreddit really makes a difference \ud83d\ude4f",
+  "title": "Passed CKA (85) & CKAD (76) \u2013 thank you r/cka\ud83d\ude4f",
+  "subreddit": "CKAExam"
+ },
+ {
+  "author": "LocalNo1880",
+  "created_utc": 1775987308,
+  "id": "1sja83t",
+  "link_flair_text": null,
+  "num_comments": 11,
+  "score": 18,
+  "selftext": "Scores: CKA: 80%, CKAD: 92%, CKS: 94%, KCNA: 93%, KCSA: 90%\n\nThe only materials I used were KodeKloud and my simulations which I created based on scenarios I found in the wild just to practice a bit more.\n\nI did not use [Killer.sh](http://Killer.sh) or killercoda (was not included in my exam fee - I paid $900 for the full stack of all the exams + 110 euros for KodeKloud yearly.\n\nEach exam I finished with around 1hour / 50 mins to spare, so I could review my answers and still finish early.\n\n  \nHow did I do it? I am not super human, I just practiced each mock exam 2-4 times until I could finish it very quickly, and the patterns were just hard-coded into my brain.\n\nI could search the docs very quickly for the exact YAML template I needed, and got comfortable with the copy-paste mechanism of the remote-desktop.\n\n  \nThat's it. The biggest blocker is fear and lack of practice",
+  "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "Chionophile_2911",
+  "created_utc": 1787090962,
+  "id": "1vs3ng5",
+  "link_flair_text": "CKS",
+  "num_comments": 16,
+  "score": 10,
+  "selftext": "I passed all three CKA,CKAD and CKS in 2 months given i have been working extensively on EKS/GKE for the past 3 years. Got 88%in CKA, 73% in CKAD messed up here because of overconfidence and 85% in CKS. Passed all in 1st attempt and now am planning to give KCNA and KCSA to secure the kubestronaut badge. Ask me anything. Thnks",
+  "title": "CKA, CKAD, CKS trifecta",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "Euphoric_Ad_5970",
+  "created_utc": 1795672248,
+  "id": "1y5te0g",
+  "link_flair_text": "CKAD",
+  "num_comments": 11,
+  "score": 9,
+  "selftext": "Hi everyone,\n\nSome background: I passed the CKA in January this year and the KCNA just yesterday, so CKAD is my next step. I'm planning to take it around February 2027. Kubernetes v1.38 is scheduled for December 16, so I'm trying to figure out what that means for my timing.\n\nI'm preparing for the CKAD and planning to take it around February 2027. Kubernetes v1.38 is scheduled for December 16, so I'm trying to figure out what that means for my timing.\n\nA few questions:\n\n1. As far as I know, the LF moves the exam environment to a new minor version about 4\u20138 weeks after the release. Does that mean CKAD will most likely be on v1.38 by February? Has anyone noticed how quickly it actually switched after previous releases (e.g. 1.36 \u2192 1.37)?\n\n2. Is there any news about a CKAD curriculum update in early 2027? I mean real changes to the domains or topics, not just a version bump like CKA got with Helm/Kustomize/Gateway API. Any official announcements I might have missed?\n\n3. Is there anything in v1.38 (deprecations, removals, features going GA) that could actually matter for CKAD tasks, or is a version bump usually irrelevant for the exam in practice?\n\n4. Practical question: if I'm studying on v1.37 now, should I switch my practice clusters to 1.38 once it's out, or doesn't it really matter?\n\nWould really appreciate hearing from anyone who took the exam right after a version switch. Thanks!\n\n  \n",
+  "title": "CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "Any_Distribution1043",
+  "created_utc": 1777480354,
+  "id": "1sz3y3l",
+  "link_flair_text": "General",
+  "num_comments": 7,
+  "score": 8,
+  "selftext": "I bought credits for the CKA and CKS exams that expire a year after purchasing in late September of last year. I bought the CKAD just a few months ago, so it doesn\u2019t expire until next year.\n\nI have been putting off taking any of them because I\u2019ve been busy with other things, but that busy period clears up at the end of May. That would give me about 4 months to work with.\n\nI was planning to start with CKAD because it seems like the easiest one and has a lot of overlap with CKA. But I\u2019m starting to wonder if this is enough of a time crunch that I should do the ones that expire sooner first.\n\nFor context on my Kubernetes experience - I\u2019ve spent 5 years as a Kubernetes administrator and app developer on the job, so I\u2019m not starting from scratch. But I\u2019m also not naive enough to think I\u2019d be anything close to a lock to pass CKA or CKAD with zero study (and I have KodeKloud and O\u2019Reilly online learning subscriptions so I have no shortage of study material). And my understanding is that CKS in particular is quite niche and difficult.\n\nWhat do people think? Is studying for and passing them in the order CKAD, CKA, and CKS in 4 months realistic? Should I start my studying now and/or try to start taking the exams before my schedule clears up? (I have time, I just want to use more of it preparing for another non-tech activity I have in late May). And is the time crunch serious enough that I should delay CKAD until after the other two? I haven\u2019t attempted any yet, so I still have a free retake on each.\n\nThanks!",
+  "title": "How realistic is it to pass all of CKAD, CKA, and CKS in 4 months?",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "ElectronicHall4183",
+  "created_utc": 1786286324,
+  "id": "1vjrjhi",
+  "link_flair_text": "General",
+  "num_comments": 4,
+  "score": 7,
+  "selftext": "Hey everyone,\n\nI\u2019m trying to figure out if it\u2019s worth pushing forward and pursuing the CKAD and CKS certifications.\n\nFor some background, my company recently sponsored my KCNA, KCSA, and CKA, so I have those under my belt.\n\nTo be completely honest, the CKA was rough. I passed it on my second attempt with exactly the minimum required score. The main issue wasn't necessarily the technical material\u2014the PSI testing platform was incredibly laggy and performed terribly, which burned a lot of my time and added unnecessary stress.\n\nA few questions for those who have taken them:\n\n **Difficulty Level:** How do the CKAD and CKS compare to the CKA? I've heard CKS is an absolute beast, but how does CKAD stack up for someone already familiar with CKA concepts?\n\n **Study Tips:** Are there any specific resources, mock exams, or labs you highly recommend for either of these?\n\n **Surviving PSI:** Any practical tips for dealing with the PSI platform lag during these specific exams? Does the strict time crunch in CKAD/CKS make the bad exam environment even more of a nightmare?\n\nThanks in advance for any advice!",
+  "title": "CKAD & CKS",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "PhysicalNeck2010",
+  "created_utc": 1767209673,
+  "id": "1q0lfvw",
+  "link_flair_text": null,
+  "num_comments": 4,
+  "score": 5,
+  "selftext": "I recently passed both CKAD and CKA \ud83c\udf89. I have a little over a month available to prepare, but I\u2019m undecided between going for CKS or choosing an easier cert like Terraform.\n\nDo you think it makes sense to prepare for CKS while the Kubernetes momentum is still there and everything is fresh? Or is ~1 month too little time to realistically prepare for CKS?\n\nFor those who\u2019ve taken it:\n\t\u2022\tWhat study materials worked best for CKS?\n\t\u2022\tIs there a dedicated subreddit or community for CKS (similar to this one)?\n\nWould appreciate any advice from people who\u2019ve been down this path. Thanks! \ud83d\ude4f",
+  "title": "Passed CKAD & CKA \u2014 should I go for CKS next?",
+  "subreddit": "CKAExam"
+ }
+]

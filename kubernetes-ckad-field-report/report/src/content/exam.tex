@@ -1,0 +1,203 @@
+\ManualPart{number={1}, title={What Test-Takers Report},
+ deck={What the exam felt like, what was on it, and what went wrong.},
+ contents={1\quad The exam experience\\ 2\quad Question mix\\ 3\quad Exam day, results and warnings}}
+
+\section{The exam experience}
+
+\subsection{Difficulty}
+
+The seven core reports describe a practical, speed-sensitive exam. The June 2026 r/devops pass with 87\% framed the exam as hands-on accuracy rather than memorisation:
+
+\begin{clarifybox}
+``My biggest takeaway: CKAD is not about memorising Kubernetes. It is about hands-on speed, YAML accuracy, and knowing how to verify that your work is actually correct.''\\
+\hfill --- r/devops \textperiodcentered\ 24 Jun 2026
+\end{clarifybox}
+
+A May 2026 pass with 90\% stressed the clock:
+
+\begin{clarifybox}
+``More than knowledge it's time. I had 17 questions to solve in 120 min.''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 5 May 2026
+\end{clarifybox}
+
+A December 2026 second-attempt pass with 85\% put practice and documentation familiarity first:
+
+\begin{clarifybox}
+``Focus on practice, familiarise yourself with the k8 documentation so you know where exactly to find what you need''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 13 Dec 2026
+\end{clarifybox}
+
+The reports are too few to rank difficulty across backgrounds. One candidate started from square one and failed by 1\%; another had years of Kubernetes experience and still found the clock tight. What they share is that knowing a concept is not enough: you have to produce a working manifest or command and verify it under time pressure.
+
+\subsection{Exam facts and domains}
+
+Table~\ref{tab:format} lists the official frame and the delivery details reported in the 7 core reports. The official facts were checked on 2026-12-20; they are not derived from Reddit.
+
+\begin{manualtable}[caption={Exam and delivery facts},label=tab:format]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Detail\\\midrule
+Format & Online proctored, performance-based\\
+Tasks & Not officially fixed; community reports cite ~15-20 tasks\\
+Time & 120 minutes\\
+Pass mark & 66\%\\
+Fee & \$445 (official list price)\\
+Validity & 2 years\\
+Scheduling window & 12 months from purchase\\
+Attempts & 2 exam attempts included\\
+Simulator & Two Killer.sh attempts\\
+Prerequisites & None\\
+Kubernetes version at check & v1.37 (checked 2026-12-20); v1.38 released 2026-12-16\\
+CARE renewal & Started 2026-01-01; CKA or CKAD earned or recertified on/after 2026-01-01 renews a previously held KCNA; CKS earned or recertified on/after 2026-06-18 renews CKA.\\
+Kubestronaut & Requires KCNA, KCSA, CKA, CKAD and CKS; CKNE becomes a requirement on 2027-02-15.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{manualtable}[caption={CKAD domain weights},label=tab:domains]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Domain & Weight\\\midrule
+Application Design and Build & 20\% \\
+Application Deployment & 20\% \\
+Application Observability and Maintenance & 15\% \\
+Application Environment, Configuration and Security & 25\% \\
+Services and Networking & 20\% \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+The domain weights put application environment, configuration and security first at 25\%, followed by application design and build at 20\%, application deployment at 20\%, services and networking at 20\%, and application observability and maintenance at 15\%. The recall posts are consistent with a broad application-focused exam: Jobs and CronJobs, images and workloads, Helm/Kustomize, services/NetworkPolicy/Ingress, authn/authz/admission, ConfigMaps/Secrets and requests/limits/quotas all appear repeatedly.
+
+\subsection{A performance-based exam with documentation open}
+
+CKAD is not multiple choice. Candidates work in a live terminal and cluster environment. The reports emphasise YAML accuracy, editing speed, documentation lookup and verification. 4 core reports mention YAML speed or imperative kubectl, 4 mention \texttt{kubectl explain} or docs lookup, 2 mention vim and 2 mention copy/paste.
+
+\begin{clarifybox}
+``Please get comfortable with vim; you'll be editing a lot of YAML. Basic vim speed matters more than people think.''\\
+\hfill --- r/devops \textperiodcentered\ 24 Jun 2026
+\end{clarifybox}
+
+\begin{clarifybox}
+``Use kubectl explain when YAML nesting gets confusing.''\\
+\hfill --- r/devops \textperiodcentered\ 24 Jun 2026
+\end{clarifybox}
+
+\begin{clarifybox}
+``Always verify that a resource getting created does not mean the task is done.''\\
+\hfill --- r/devops \textperiodcentered\ 24 Jun 2026
+\end{clarifybox}
+
+One October 2026 pass with 91\% warned that the terminal and documentation use different clipboard shortcuts:
+
+\begin{clarifybox}
+``The terminal uses: Ctrl + Shift + C -> Copy Ctrl + Shift + V -> Paste However, the Kubernetes documentation uses the usual Ctrl + C / Ctrl + V shortcuts.''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 5 Oct 2026
+\end{clarifybox}
+
+\begin{tipbox}
+Practise editing YAML in a terminal editor and checking the result with \texttt{kubectl get}, \texttt{describe}, logs and connectivity checks. The June 2026 pass also warned about typos in names, labels, paths and namespaces: small errors can cost marks even when the manifest is conceptually right.
+\end{tipbox}
+
+\subsection{The clock}
+
+120 minutes for roughly 15--20 tasks leaves little slack. The reports give different task counts: one October 2026 pass counted 17 questions, and a May 2026 pass with 90\% also reported 17 questions in 120 minutes. Another August 2026 pass finished all but one Ingress question and had about 30 minutes left after the first pass.
+
+\begin{impbox}
+Do not solve the exam strictly in order. The June 2026 pass skipped time-consuming early questions and picked easier ones first. The same report recommended verifying that a resource exists and behaves correctly, not just that \texttt{kubectl apply} returned without error.
+\end{impbox}
+
+\subsection{What the questions test}
+
+The recall posts point to application tasks rather than cluster administration. In rough order of how often they are named:
+
+\begin{enumerate}
+\item \textbf{Jobs and CronJobs.} All 7 core reports name Jobs or CronJobs, including one report that specifically calls CronJobs tricky because of the number of parameters.
+\item \textbf{Container images and workloads.} 6 reports name container images or workloads, including deployments, pods and multi-container patterns.
+\item \textbf{Helm and Kustomize.} 6 reports mention Helm or Kustomize.
+\item \textbf{Services, NetworkPolicy and Ingress.} 6 reports mention these; one October 2026 pass lists a network policy task and a fix-Ingress task among the question themes.
+\item \textbf{Configuration and security.} Authn/authz/admission and ConfigMaps/Secrets appear in 5 reports each; requests/limits/quotas in 5; labels/selectors/annotations and persistent/ephemeral volumes in 4 each.
+\item \textbf{Delivery patterns and maintenance.} Blue/green or canary and rolling updates or rollbacks appear in 3 reports each; probes and logs/observability in 1 each.
+\end{enumerate}
+
+\section{Question mix}
+
+Figure~\ref{fig:topics} counts topic names across the 7 core reports. One report can name several topics. With such a small denominator, the chart is a list of what these seven authors wrote about, not a ranking of exam frequency.
+
+\begin{manualfigure}[type={Chart}, title={Topics named per 7 core CKAD reports}, label=fig:topics,
+ caption={Core posts naming each tracked topic (of 7 reports). Deep violet marks the eight most-named themes, plum the next six, and light violet the rest. One report can name several topics; word matching is approximate.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=4.8pt, bar shift=0pt, width=0.86\linewidth, height=9.9cm,
+  enlarge y limits=0.02, xmin=0, xmax=9,
+  xlabel={reports naming the topic}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\tiny,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=false, xmajorgrids=true,
+  grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\tiny,color=MutedInk},
+  ytick={1,...,17},
+  yticklabels={{Jobs / CronJobs}, {Container images / workloads}, {Helm / Kustomize}, {Services / NetworkPolicy / Ingress}, {Authn / authz / admission}, {ConfigMaps / Secrets}, {Requests / limits / quotas}, {Labels / selectors / annotations}, {Persistent / ephemeral volumes}, {Blue/green / canary}, {Multi-container patterns}, {Rolling updates / rollbacks}, {API deprecations}, {CRDs / operators}, {Logs / kubectl debugging}, {Observability / metrics / events}, {Probes / health checks}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {(7,1) (6,2) (6,3) (6,4) (5,5) (5,6) (5,7) (4,8)};
+\addplot[fill=ChartAqua!70,draw=ChartAqua] coordinates {(4,9) (3,10) (3,11) (3,12) (2,13) (1,14)};
+\addplot[fill=ChartPlum!45,draw=ChartPlum] coordinates {(1,15) (1,16) (1,17)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\clearpage
+\subsection{Topics named in first-hand reports}
+
+The table groups the topic families that appear in recall and study posts. Use it as a reading list, not a prediction of the exact task mix on your form.
+
+\begin{manualtable}[caption={Topics named in CKAD reports},label=tab:recall]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Group & Named in reports\\\midrule
+Workloads and jobs & Jobs, CronJobs, container images, pods, multi-container patterns, rolling updates, blue/green and canary\\
+Configuration and security & ConfigMaps, Secrets, authn/authz/admission, service accounts, RBAC, resource requests/limits/quotas, labels/selectors/annotations\\
+Networking & Services, NetworkPolicy, Ingress\\
+Delivery and packaging & Helm, Kustomize, API deprecations, CRDs and operators\\
+Storage and observability & Persistent and ephemeral volumes, probes and health checks, logs, metrics and events\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+The top counts are Jobs/CronJobs (7), container images/workloads (6), Helm/Kustomize (6), services/NetworkPolicy/Ingress (6), authn/authz/admission (5), ConfigMaps/Secrets (5) and requests/limits/quotas (5). Blue/green or canary, multi-container patterns and rolling updates/rollbacks each appear in 3 reports; API deprecations in 2.
+
+\begin{warnbox}
+Seven core reports cannot tell you which topics are ``most tested''. A single detailed post can put several topics on the chart. In particular, pod security/seccomp/capabilities appears in 0 core reports, but that is a gap in this thin sample, not evidence that it is absent from the exam. Read the official domain list beside the sample.
+\end{warnbox}
+
+\section{Exam day, results and warnings}\label{sec:inval}
+
+\subsection{PSI, connectivity and the exam environment}
+
+CKAD is delivered online through a proctored browser environment. Only 1 core report mentions PSI or proctoring and 1 mentions online proctoring more broadly; no selected core report mentions a test centre. One context report described the PSI platform as laggy and stressful. The sample is too thin to estimate how common platform problems are.
+
+\begin{itemize}
+\item \textbf{Check the environment before you start.} Run the PSI compatibility check, test your webcam and microphone, and have your ID ready.
+\item \textbf{Know the clipboard shortcuts.} 2 core reports mention copy/paste. One pass noted that the terminal uses Ctrl+Shift+C/V while the documentation uses Ctrl+C/V.
+\item \textbf{Practise in a browser terminal.} Local shell speed does not guarantee the same feel in the exam console.
+\item \textbf{Keep the connection stable.} A dropped connection can cost time because the exam clock keeps running.
+\end{itemize}
+
+\subsection{Results and retakes}
+
+1 core report mentions result timing or delay. 2 core reports mention retaking or failing, and 1 title claims a fail. One December 2026 pass went from 57\% on the first attempt to 85\% on the second; a July 2026 candidate failed by 1\% and wrote about the cost and anxiety of a retake.
+
+\begin{clarifybox}
+``These tests are so expensive that if I fail again, I don't know when I can swing another attempt.''\\
+\hfill --- r/KubernetesCerts \textperiodcentered\ 11 Jul 2026
+\end{clarifybox}
+
+\subsection{Invalidation and integrity}
+
+No selected CKAD thread reports score invalidation, data forensics, an appeal or a stopped exam. The summary counts zero in every invalidation category. That is a finding about this 7-report sample, not proof that invalidation never happens.
+
+\begin{warnbox}
+Do not use exam dumps or recalled task walkthroughs. This report excludes recalled-task walkthroughs from the sample for the same reason: they are not reliable study evidence and using them risks your certification. The official Linux Foundation and CNCF policies apply.
+\end{warnbox}
+
+\subsection{Costs and scheduling}
+
+The official CKAD fee is \$445, with 2 attempts included and 12 months to schedule. 2 core reports mention scheduling or vouchers. One candidate who failed by 1\% wrote that the tests are expensive and worried about paying for another attempt. Check the voucher expiry and rescheduling rules before you book.

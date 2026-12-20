@@ -1,0 +1,79 @@
+[
+ {
+  "author": "root0ps",
+  "created_utc": 1782274892,
+  "id": "1ue3cmq",
+  "link_flair_text": "Career / learning",
+  "num_comments": 24,
+  "score": 146,
+  "selftext": "Today, I passed CKAD with 87% and wrote a detailed blog about my exam experience, preparation approach, and the Kubernetes topics that helped me the most.\n\nSharing some useful notes here as well.\n\nMy biggest takeaway: CKAD is not about memorising Kubernetes. It is about hands-on speed, YAML accuracy, and knowing how to verify that your work is actually correct.\n\nA few things that helped me:\n\n1. Don\u2019t solve the exam strictly in order. In my case, the first few questions felt time-consuming, so I skipped them and picked easier ones first. This helped me build momentum and avoid wasting time early.\n2. Please get comfortable with vim; you'll be editing a lot of YAML. Basic vim speed matters more than people think.\n3. Use kubectl explain when YAML nesting gets confusing. This helped me especially around CronJobs, securityContext, resources, PV/PVC, and nested pod template fields.\n4. Always verify that a resource getting created does not mean the task is done. Check Pods, Services, endpoints, rollout status, logs, and connectivity wherever required.\n5. Practice testing from temporary Pods This helped a lot for Service, Ingress, and NetworkPolicy questions. Being able to test a Service from inside the cluster quickly is very useful.\n6. Copy names, labels, paths, and namespaces carefully. Small typos can cost marks. I tried to copy exact names from the question wherever possible.\n\nTopics I would strongly recommend practising:\n\n* Secrets and environment variables\n* CronJobs\n* ServiceAccount, Role, and RoleBinding\n* Podman image build and save/export\n* Ingress creation and troubleshooting\n* Services, selectors, and endpoints\n* NodePort Services\n* NetworkPolicies\n* Canary deployments with manual traffic split\n* Deployment update and rollback\n* Pod/container securityContext\n* Resource requests and limits\n* ResourceQuota-based sizing\n* PV, PVC, StorageClass, and volumeMounts\n* InitContainers\n\nResources I used:\n\n* KodeKloud CKAD course and mock tests\n* dgkanatsios CKAD exercises on GitHub\n* iximiuz Labs for hands-on practice\n\nMy prep took around 3 weeks, but that depends on how comfortable you already are with Kubernetes.\n\nI also wrote a full blog with more details on my prep, exam strategy, topics to focus on, and mistakes to avoid.\n\nBlog:\u00a0[https://blog.prateekjain.dev/ckad-exam-experience-2026-how-i-passed-with-87-f1616a0865b1?sk=1fbb525079e81f40a45728ba69785db0](https://blog.prateekjain.dev/ckad-exam-experience-2026-how-i-passed-with-87-f1616a0865b1?sk=1fbb525079e81f40a45728ba69785db0)",
+  "title": "Passed CKAD with 87%, Here's my exam experience",
+  "subreddit": "devops"
+ },
+ {
+  "author": "MediumPomelo6360",
+  "created_utc": 1787822995,
+  "id": "1vzp4uz",
+  "link_flair_text": "CKAD",
+  "num_comments": 11,
+  "score": 28,
+  "selftext": "https://preview.redd.it/bbicarrmzvlh1.png?width=1280&format=png&auto=webp&s=2fbb428a2e57616371f7d4b2dae58de8694e5683\n\nTopics on the exam:  \n\\- deployments (create, rollout, resume/pause)  \n\\- services (create, fix, edit)  \n\\- cronjobs (tricky one, with many parameters)  \n\\- jobs (run job from existing cronjob)  \n\\- configmaps  \n\\- secrets  \n\\- ingress  \n\\- resources (limits/requests, double from existing)  \n\\- resource quotas (check if previously edited deployment resources can fit into the NS resource quota)  \n\\- troubleshooting (fix service, deployment, api deprecation)  \n\\- network policies (add pod labels, without editing existing network policies)  \n\\- docker (build, tag. Can be used docker or podman or others; they provide a list of supported)  \n  \nTopics were NOT on the exam:  \n\\- helm  \n\\- kustomize  \n\\- persistent volumes  \n\\- persistent volume claims  \n  \nFor the preparation used:  \n[https://github.com/sailor-sh/CK-X/](https://github.com/sailor-sh/CK-X/)  \n[https://github.com/aravind4799/CKAD-Practice-Questions](https://github.com/aravind4799/CKAD-Practice-Questions)  \n[https://killercoda.com/ckad](https://killercoda.com/ckad)  \n[https://killer.sh/](https://killer.sh/) as always, very similar to the real one",
+  "title": "Passed CKAD exam",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "Sensitive_Ad3506",
+  "created_utc": 1797166001,
+  "id": "1yju691",
+  "link_flair_text": "CKAD",
+  "num_comments": 15,
+  "score": 25,
+  "selftext": "1st attempt: 57%  \n2nd attempt: 85%\n\nTook the CKAD As an intern trying to get into devops/infra roles for my first job, heres my experience\n\n* The killer mock exams are really important, very similar to the real exam. Heard that the mock exams are way easier which made overconfident to take the first attempt early\n* Focused on areas that are highly likely to be tested (skipped helm, kustomize). This saved me so much time \n* Some important topics that aren\u2019t covered by common practice questions are limitranges/resourcequotas, using docker\n\nMy tip:   \nFocus on practice, familiarise yourself with the k8 documentation so you know where exactly to find what you need\n\nIf I were to study for this again all I would do is\n\n* Do the 2 free CK-X ckad practices on repeat until i can do most of the questions fast\n* Then do the 2 provided killer mock exams questions until I am confident. Even after the test expires, the answers will still be viewable so you can use those to practice. I got chatgpt to generate scripts to prepare the mock exam questions scenarios, and used them in the killer playgrounds",
+  "title": "Passed CKAD on second attempt!",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "thedebugginglife",
+  "created_utc": 1778002737,
+  "id": "1t4mkt2",
+  "link_flair_text": "CKAD",
+  "num_comments": 6,
+  "score": 10,
+  "selftext": "If your CKAD exam is coming near. 2026 Here's my experience  \nMore than knowledge it's time.  \nI had 17 questions to solve in 120 min.\n\n* 6-7 questions on deployments\n   * secret mount\n   * configmap mount\n   * change image and labels\n   * service account\n   * requests and limits\n   * add security context runasuser\n* 1 cronjob question\n* 1 docker question - build and save image\u00a0**(1 min question)**\n* 1 canary deployment question\n* 2 questions on ingress\n   * create ingress\n   * troubleshoot ingress - labels and selectors and change path\n* 1 network policy question allow traffic of a pod to frontend and db pods only\n* 1 question on RBAC create role, rolebinding and associate to sa\n\n  \n**No question**\u00a0on below topics: - but you should be prepared.\n\n* PVC\n* Helms & CRDs\n* Kustomize\u00a0\n\n  \n  \nyou can ask questions if you an aspirant.",
+  "title": "Cleard CKAD with 90%, Here is my experience",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "stats_meets_fries",
+  "created_utc": 1786607822,
+  "id": "1vn4c8f",
+  "link_flair_text": "CKAD",
+  "num_comments": 1,
+  "score": 10,
+  "selftext": "I got 80% on the CKAD exam recently and I would like to share my experience to help you pass the exam\n\n\\# My background\n\nI'm a mid-level software engineer. The team uses Kubernetes, but we have an SRE team handling the workload there. I might need to work with Kubernetes occasionally, but I only know the basics. My fluency in basic vim editing also helps a bit in the exam.\n\n\\# Preparation\n\nI spent about 2 months preparing for the exam. I learned all the CKAD material through Mumshad's CKAD course. One week before the exam, I focused on practice. I went over the 2 Killer Shell exams that I got from purchasing the exam, and the free practice sets on\u00a0[Killercoda](https://killercoda.com/ckad). The 1st Killer Shell exam was pretty easy and it only took me an hour to finish. Most questions in the 2nd one shared the same difficulty as the 1st one. The last \\~5 questions were harder. I spent 1.5 hours on it.\n\n\\# Exam\n\nI don't remember the exact number of questions on the exam. 17? I finished all the questions except for one Ingress question. I could not figure out why my Ingress config didn't work. I had about 30mins left after the first pass of all questions. I used the rest of the time to go through the unsure questions that I flagged.\n\nTopics not on the exam: helm, kustomize, CRD, admission controller\n\nTopics on the exam: ingress, secrets, configmap, deployment, API version, cronjob & job, network policy, resource quota, limit range, service, building and pushing docker images, rbac, volume, multi-container pods, probes, labels, annotations\n\n(This is likely not the full list, but I tried my best to recall.)\n\n\\# Advice for Preparation\n\nA lot of online resources suggested the Killer Shell mock exams were much harder than the actual exam. This wasn't true for me. My actual exam was much harder. All of the actual exam's questions were as difficult as the harder questions on my 2nd Killer Shell mock exam.\n\nAfter you covered the materials for the exam, you should grind the practice questions on Killercoda. You don't necessarily need to finish all practice sets, but definitely practice a topic until you feel comfortable with it. Doing well at most Killercoda practice sets is a good indicator that you are ready for the exam.\n\nIt is also nice to have access to the Killer Shell mock exams because they simulate the exam environment. I learned how to copy and paste using a MacBook.",
+  "title": "Experience preparing for CKAD exam",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "Competitive_Age_2154",
+  "created_utc": 1791199952,
+  "id": "1wy66pw",
+  "link_flair_text": "CKAD",
+  "num_comments": 5,
+  "score": 9,
+  "selftext": "Hello Reddit fam! \ud83d\udc4b  \nI completed my **CKAD certification on 4th October 2026**, and I thought I\u2019d share my experience. I passed the exam with 91%.\n\nOne of the most **time-consuming and confusing things** for me during the exam was the **copy-paste shortcuts in the terminal**.  \nThe terminal uses:  \n**Ctrl + Shift + C** \u2192 Copy  \n**Ctrl + Shift + V** \u2192 Paste\n\nHowever, the Kubernetes documentation uses the usual **Ctrl + C / Ctrl + V** shortcuts. Switching between these shortcuts while referring to the documentation was quite annoying and cost me some time.  \n**How I fixed it:**  \n**Terminal \u2192 Edit \u2192 Preferences \u2192 Shortcuts**  \nYou\u2019ll see the **Copy** and **Paste** shortcuts there. There will be a red button/icon next to the existing shortcut. Click it to remove the current shortcut.  \nThen assign:  \n**Ctrl + C** \u2192 Copy  \n**Ctrl + V** \u2192 Paste\n\nThis is a small thing, but I found it surprisingly helpful during the exam, so sharing it in case it helps someone else preparing for CKAD.\n\nTotal questions: 17  \nQuestions were based on the deployments, secret, service, networkpolicy, service account, RBAC, docker, cronjob, pods, fix ingress.   \nNo helm, CRDs\n\nGood luck to everyone preparing! \ud83d\ude80",
+  "title": "CKAD exam tips",
+  "subreddit": "KubernetesCerts"
+ },
+ {
+  "author": "Acceptable-Ad8917",
+  "created_utc": 1783805561,
+  "id": "1utwce4",
+  "link_flair_text": "CKAD",
+  "num_comments": 3,
+  "score": 8,
+  "selftext": "Hey all! I took my first attempt at the CKAD and failed by 1%.  Due to travel and work, it has been almost a month since that attempt. This past week, I have been practicing and trying to get back into the CKAD flow.  I am so nervous that I will fail a second time. I was so close last attempt, but the month since that attempt has me nervous.   I need to take the exam within the next two weeks, and I don't know ~~when~~  if I will feel ready.  These tests are so expensive that if I fail again, I don't know when I can swing another attempt.  I don't have any k8s experience, so I started literally at square one when I registered for this.  I have come along way in my understanding and need this cert for work and to move to a new project.  I am so nervous.  How do I know when I am ready?",
+  "title": "CKAD- Failed by 1% - nervous for retake",
+  "subreddit": "KubernetesCerts"
+ }
+]

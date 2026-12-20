@@ -1,0 +1,108 @@
+\clearpage
+\section*{Score distribution}
+\addcontentsline{toc}{section}{Score distribution}
+\markboth{Score distribution}{Score distribution}
+
+Figure~\ref{fig:scores} shows the <<score_count>> published percentage scores. They run from <<score_min>> to <<score_max>>: median <<score_median>>, mean <<score_mean>>, 10th percentile <<p10>> and 90th percentile <<p90>>. The pass mark is <<fact_pass_mark>>; <<score_above>> scores are at or above it and <<score_below>> are below it (<<below_values>>).
+
+\begin{manualfigure}[type={Chart}, title={Reported scores, <<score_count>> test-takers}, label={fig:scores},
+ caption={Scores from the analysed core posts, one per post. Only <<score_count>> percentage scores are in the sample: do not read this chart as a pass-rate estimate. Rose is below the <<fact_pass_mark>> pass mark; amber is 66--74; green is 75--84; azure is 85--94; navy is 95--100. Practice scores and earlier-attempt scores were not converted or included; two earlier-attempt scores were excluded from the score count.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+<<scores_chart>>
+\end{manualfigure}
+
+\begin{warnbox}
+<<score_count>> scores are not a distribution of the population. They are self-reported posts out of 52 core reports. <<score_above>> are at or above the pass mark and <<score_below>> are below it. The chart is included for completeness; do not quote its bars as a pass probability.
+\end{warnbox}
+
+\clearpage
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the ten highest-ranked core reports. Each title links to the original post. Read them before you plan, not in the last week.
+
+\begin{manualtable}[caption={Highest-ranked core reports in the sample (titles shortened)},label={tab:posts}]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+<<top_posts_rows>>
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\clearpage
+\section*{Context posts}
+\addcontentsline{toc}{section}{Context posts}
+\markboth{Context posts}{Context posts}
+
+Table~\ref{tab:context} lists the <<context_posts>> context posts: multi-certification posts or posts whose primary subject is another exam. They are not part of the core sample or any core denominator. Two context posts state a CKA percentage (<<context_score_values>>), but those scores are shown only as context and are not in Figure~\ref{fig:scores}.
+
+\begin{manualtable}[caption={Context posts (excluded from core counts)},label={tab:context}]
+\begin{tabularx}{\linewidth}{@{}r>{\raggedright\arraybackslash}Xllr@{}}
+\toprule
+Score & Title & Subreddit & Date & Comments\\\midrule
+<<context_rows>>
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section*{Method and limits}
+\markboth{Method and limits}{Method and limits}
+
+\subsection*{Method}
+
+A script collected posts from ten communities through the Arctic Shift archive API for 20 December 2025 to 17 December 2026; archive lag ends on 17 December 2026. The 26,563 raw posts produced 657 CKA mentions. After 68 crosspost duplicates (normalised title + author) were removed, 589 unique posts remained. Excluding 209 titles whose primary subject was another exam left 380. Removing 67 manually excluded IDs (vendor or self-promotion, career or job posts, admin questions, non-report question threads, recalled-task walkthroughs and duplicates) left 307. A body of at least 300 characters removed 164 short or deleted posts and left 143. The engagement floor (score $\ge$ 10 or comments $\ge$ 8) removed 91 and left 52 core reports; no selected post was below the floor by exception.
+
+Comments were collected for all 52 core reports and 9 context posts: 52 core threads have 940 comments after AutoModerator boilerplate was removed, and the context threads have 169. Counts come from case-insensitive word matching; repeated advice inside one post counts once per post. Scores use at most one percentage per core post. The extractor skips practice, mock, hypothetical, other-certification and third-party contexts, and keeps the highest eligible score. Two earlier-attempt scores were excluded from the score count. Quoted sentences were checked against the stored text in \texttt{data/summary.json} by \texttt{scripts/curate\_evidence.py}.
+
+The official facts in Tables~\ref{tab:format} and~\ref{tab:domains} (format, time, pass mark, fee, validity, scheduling window, attempts, simulator, prerequisites, domain weights, Kubernetes version, v1.38 release, CARE and Kubestronaut notes) are recorded in \texttt{summary.json} and come from Linux Foundation and CNCF sources checked on <<fact_version_checked>>, not from Reddit reports.
+
+\subsection*{Limits}
+
+\begin{itemize}
+\item \textbf{Self-selected sample.} People who pass post more often than people who fail. 33 titles claim a pass, 8 claim a fail and 11 make neither claim. The 30 published scores are not a pass rate.
+\item \textbf{Archive coverage.} r/CKAExam covers only up to 24 May 2026 because of a subreddit restriction. 35 core reports come from r/CKAExam, 16 from r/KubernetesCerts and 1 from r/devops, so later-month coverage leans on r/KubernetesCerts.
+\item \textbf{Word-matching counts.} Topic and resource counts are approximate presence counts. A report can name several topics or resources.
+\item \textbf{Recall bias.} Authors describe what they noticed on their form. The topic counts are not official domain weights and should not be read as a question blueprint.
+\item \textbf{Deleted and removed posts.} Removed or deleted bodies are excluded; comments were read for all 52 core threads, but archive threads can be incomplete and AutoModerator boilerplate was dropped.
+\item \textbf{Self-report.} Scores, outcomes and study times are taken as posted and were not verified with the Linux Foundation or CNCF.
+\item \textbf{No invalidation evidence.} No selected CKA thread reports score invalidation, data forensics, an appeal or a stopped exam. That is a gap in the sample, not evidence that no such cases exist.
+\item \textbf{No vendor material.} This report uses no exam dumps and no live exam questions. It summarises public posts only.
+\end{itemize}
+
+Use this report for strategy and order of work; use the official Linux Foundation and CNCF exam pages for the current domain weights, question format and version. Confirm the current guide before booking.
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This is the first edition of the CKA field report, dated 20 December 2026. There is no earlier CKA edition in this project, so no prior-edition comparison is shown.
+
+\begin{manualtable}[caption={Edition record},label={tab:changelog}]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & First edition\\\midrule
+Report date & 20 December 2026\\
+Crawl window & 20 December 2025 -- 17 December 2026\\
+Selected post range & 22 December 2025 -- 5 December 2026\\
+Posts crawled & 26{,}563\\
+CKA mentions in title or body & 657\\
+Core reports kept & 52\\
+Context posts kept separately & 9\\
+Comment threads read (core) & 52\\
+Comments read after AutoModerator removal (core) & 940\\
+Context comments read & 169\\
+Published percentage scores & 30\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is in this edition}
+
+\begin{itemize}
+\item \textbf{Shared crawl.} The report reuses the 26,563-post crawl of ten communities through 17 December 2026. The selected CKA sample ends on 5 December 2026.
+\item \textbf{CKA floor.} The sample keeps CKA-primary reports with a 300+ character body and score $\ge$ 10 or comments $\ge$ 8 after manual exclusions, leaving 52 core reports; 9 multi-cert or other-primary posts are kept separately as context.
+\item \textbf{New analysis.} Scores, resources, topics, study windows, practice pairs and exam-day logistics were computed for CKA, with a 30-score distribution and an explicit no-invalidation observation.
+\item \textbf{First-edition cover and palette.} The report follows the shared field-report template with a navy and azure palette, the official CKA badge on a transparent background, and the same page geometry.
+\end{itemize}

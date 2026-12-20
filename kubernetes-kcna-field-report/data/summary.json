@@ -1,0 +1,843 @@
+{
+ "exam": "Kubernetes and Cloud Native Associate (KCNA)",
+ "exam_code": "KCNA",
+ "report_date": "2026-12-20",
+ "date_start": "2025-12-20",
+ "date_end": "2026-12-17",
+ "crawl_window": "2025-12-20 to 2026-12-20 (archive lag through 2026-12-17)",
+ "communities_crawled": [
+  "CKAExam",
+  "KubernetesCerts",
+  "cks",
+  "cloudnative",
+  "devops",
+  "devopsjobs",
+  "kubernetes",
+  "learnKubernetes",
+  "linuxadmin",
+  "sre"
+ ],
+ "raw_by_subreddit": {
+  "kubernetes": 4414,
+  "devops": 13226,
+  "linuxadmin": 2119,
+  "sre": 2067,
+  "KubernetesCerts": 355,
+  "devopsjobs": 3965,
+  "learnKubernetes": 2,
+  "cks": 33,
+  "cloudnative": 41,
+  "CKAExam": 341
+ },
+ "posts_crawled": 26563,
+ "posts_exam_mentions": 53,
+ "crosspost_duplicates_removed": 5,
+ "posts_after_crosspost_dedup": 48,
+ "posts_primary_title": 48,
+ "posts_other_exam_first_titles": 0,
+ "posts_manual_exclusions": 24,
+ "manual_exclusion_reasons": {
+  "career/CKNE post, not KCNA exam report": 1,
+  "vendor/promo: discount listing": 1,
+  "other exam/career question: Linux cert path": 1,
+  "career/job-planning question": 1,
+  "admin/voucher warning, not KCNA exam report": 1,
+  "community welcome/mod post": 2,
+  "job/career question": 2,
+  "non-report question thread/off-topic": 1,
+  "other exam primary: CKA": 1,
+  "career question": 1,
+  "non-report question thread": 3,
+  "admin/voucher request": 1,
+  "job listing": 1,
+  "self-promo: Kubestronaut roadmap blog": 2,
+  "career/certification-advice question": 1,
+  "job-seeking post": 1,
+  "career advice post": 1,
+  "career/learning-plan question": 1,
+  "low-quality/vendor-mention prep post with incorrect format facts": 1
+ },
+ "posts_after_manual": 12,
+ "posts_removed_or_short": 10,
+ "posts_body_300": 2,
+ "posts_below_floor_excluded": 0,
+ "posts_below_floor_included": 0,
+ "engagement_floor": "score >= 0 or comments >= 0",
+ "posts": 2,
+ "context_posts": 8,
+ "outcome_only_posts": 1,
+ "selection_rule": "all substantive KCNA mentions (body >= 300 chars) after manual exclusions; short outcome-only posts logged separately",
+ "selected_by_subreddit": {
+  "KubernetesCerts": 2
+ },
+ "context_by_subreddit": {
+  "devops": 1,
+  "CKAExam": 2,
+  "KubernetesCerts": 5
+ },
+ "official_facts": {
+  "format": "Online proctored multiple choice",
+  "questions": 60,
+  "minutes": 90,
+  "pass_mark": 75,
+  "price_usd": 250,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "prerequisites": "None",
+  "domains": {
+   "Kubernetes Fundamentals": 44,
+   "Kubernetes Orchestration": 28,
+   "Cloud Native Application Delivery": 16,
+   "Cloud Native Architecture": 12
+  },
+  "kubernetes_version": "v1.37",
+  "version_checked": "2026-12-20",
+  "v138_release": "2026-12-16",
+  "care": "Started 2026-01-01; CKA or CKAD earned or recertified on/after 2026-01-01 renews a previously held KCNA; CKS earned or recertified on/after 2026-06-18 renews CKA.",
+  "kubestronaut": "Requires KCNA, KCSA, CKA, CKAD and CKS; CKNE becomes a requirement on 2027-02-15."
+ },
+ "exam_facts": {
+  "questions": 60,
+  "minutes": 90,
+  "pass_mark": 75,
+  "price_usd": 250,
+  "validity_years": 2,
+  "scheduling_months": 12,
+  "attempts": 2,
+  "simulator": null,
+  "prerequisites": "None",
+  "format": "Online proctored multiple choice"
+ },
+ "date_range_selected": [
+  "2026-04-11",
+  "2026-07-11"
+ ],
+ "selected_dates": [
+  "2026-04-11",
+  "2026-07-11"
+ ],
+ "threads_with_comments": 2,
+ "comments": 6,
+ "context_threads_with_comments": 8,
+ "context_comments": 149,
+ "median_post_score": 5.0,
+ "median_post_comments": 2.5,
+ "resources_docs": {
+  "Practice exams / mocks (generic)": 1,
+  "YouTube courses": 1,
+  "AI assistant": 0,
+  "Anki / flashcards": 0,
+  "Books / study guides": 0,
+  "Community notes / repos": 0,
+  "KodeKloud / Mumshad": 0,
+  "Kubernetes official docs": 0,
+  "Linux Foundation / LFS250": 0
+ },
+ "resources_mentions": {
+  "Practice exams / mocks (generic)": 2,
+  "YouTube courses": 1,
+  "AI assistant": 0,
+  "Anki / flashcards": 0,
+  "Books / study guides": 0,
+  "Community notes / repos": 0,
+  "KodeKloud / Mumshad": 0,
+  "Kubernetes official docs": 0,
+  "Linux Foundation / LFS250": 0
+ },
+ "topics_docs": {
+  "CNCF ecosystem / landscape": 1,
+  "Cloud native application delivery": 1,
+  "Cloud native architecture": 1,
+  "Containers / runtimes": 1,
+  "Kubernetes fundamentals": 1,
+  "Networking / services": 1,
+  "Orchestration / scheduling": 1,
+  "Troubleshooting / observability": 1,
+  "Cost / FinOps": 0,
+  "GitOps / CI-CD": 0,
+  "Security / RBAC": 0,
+  "Storage": 0
+ },
+ "topics_mentions": {
+  "CNCF ecosystem / landscape": 4,
+  "Kubernetes fundamentals": 4,
+  "Cloud native application delivery": 2,
+  "Orchestration / scheduling": 2,
+  "Troubleshooting / observability": 2,
+  "Cloud native architecture": 1,
+  "Containers / runtimes": 1,
+  "Networking / services": 1,
+  "Cost / FinOps": 0,
+  "GitOps / CI-CD": 0,
+  "Security / RBAC": 0,
+  "Storage": 0
+ },
+ "logistics_docs": {
+  "Score format": 2,
+  "Exam data usage": 1,
+  "Scheduling / voucher": 1,
+  "90-minute clock": 0,
+  "CARE renewal": 0,
+  "ID / room check": 0,
+  "Kubestronaut": 0,
+  "Multiple-choice format": 0,
+  "PSI / online proctoring": 0,
+  "Pass mark 75%": 0,
+  "Result timing": 0,
+  "Retake / attempts": 0
+ },
+ "logistics_mentions": {
+  "Score format": 11,
+  "Exam data usage": 8,
+  "Scheduling / voucher": 1,
+  "90-minute clock": 0,
+  "CARE renewal": 0,
+  "ID / room check": 0,
+  "Kubestronaut": 0,
+  "Multiple-choice format": 0,
+  "PSI / online proctoring": 0,
+  "Pass mark 75%": 0,
+  "Result timing": 0,
+  "Retake / attempts": 0
+ },
+ "context_resources_docs": {
+  "Practice exams / mocks (generic)": 7,
+  "KodeKloud / Mumshad": 5,
+  "Community notes / repos": 4,
+  "Kubernetes official docs": 3,
+  "YouTube courses": 3,
+  "Linux Foundation / LFS250": 2,
+  "AI assistant": 1,
+  "Anki / flashcards": 0,
+  "Books / study guides": 0
+ },
+ "context_topics_docs": {
+  "Orchestration / scheduling": 5,
+  "Security / RBAC": 5,
+  "CNCF ecosystem / landscape": 3,
+  "Networking / services": 3,
+  "Cloud native application delivery": 2,
+  "Containers / runtimes": 2,
+  "Cost / FinOps": 2,
+  "Troubleshooting / observability": 2,
+  "Cloud native architecture": 1,
+  "Kubernetes fundamentals": 1,
+  "GitOps / CI-CD": 0,
+  "Storage": 0
+ },
+ "context_logistics_docs": {
+  "Kubestronaut": 8,
+  "Score format": 6,
+  "Retake / attempts": 5,
+  "Scheduling / voucher": 5,
+  "CARE renewal": 3,
+  "Exam data usage": 2,
+  "PSI / online proctoring": 2,
+  "90-minute clock": 1,
+  "Result timing": 1,
+  "ID / room check": 0,
+  "Multiple-choice format": 0,
+  "Pass mark 75%": 0
+ },
+ "duration_buckets": {
+  "<=2 weeks": 0,
+  "3-6 weeks": 0,
+  "2-3 months": 0,
+  "4+ months": 0
+ },
+ "context_duration_buckets": {
+  "<=2 weeks": 4,
+  "3-6 weeks": 1,
+  "2-3 months": 4,
+  "4+ months": 2
+ },
+ "scores": {
+  "mode": "kcna",
+  "count": 1,
+  "percent_count": 0,
+  "scale_count": 1,
+  "median": null,
+  "mean": null,
+  "min": null,
+  "max": null,
+  "below_pass": 0,
+  "below_pass_values": [],
+  "at_or_above_pass": 0,
+  "at_or_above_values": [],
+  "distribution": {
+   "under 75": 0,
+   "75-84": 0,
+   "85-94": 0,
+   "95-100": 0
+  },
+  "excluded_prior_attempts": 0,
+  "excluded_prior_attempt_ids": [],
+  "percentiles": {}
+ },
+ "score_by_post": {},
+ "scale_by_post": {
+  "1sietks": 850
+ },
+ "score_evidence": {
+  "1sietks": {
+   "kind": "scale",
+   "value": 850,
+   "text": "Passed KCNA (850"
+  }
+ },
+ "outcomes_title": {
+  "other": 1,
+  "pass": 1
+ },
+ "context_outcomes_title": {
+  "other": 6,
+  "pass": 2
+ },
+ "context_scores_by_post": {},
+ "context_list": [
+  {
+   "id": "1w45n0z",
+   "title": "My 3-month journey to becoming a Kubestronaut",
+   "score": 35,
+   "comments": 5,
+   "subreddit": "devops",
+   "created": "2026-09-01",
+   "url": "https://www.reddit.com/r/devops/comments/1w45n0z/"
+  },
+  {
+   "id": "1qrei2k",
+   "title": "Passed CKS with 85% - Tips & Feedback",
+   "score": 33,
+   "comments": 14,
+   "subreddit": "CKAExam",
+   "created": "2026-01-30",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qrei2k/"
+  },
+  {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-04-12",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/"
+  },
+  {
+   "id": "1psqkp5",
+   "title": "My CKA resources and tips",
+   "score": 13,
+   "comments": 25,
+   "subreddit": "CKAExam",
+   "created": "2025-12-22",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1psqkp5/"
+  },
+  {
+   "id": "1vs3ng5",
+   "title": "CKA, CKAD, CKS trifecta",
+   "score": 10,
+   "comments": 16,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-08-18",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/"
+  },
+  {
+   "id": "1y5te0g",
+   "title": "CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?",
+   "score": 9,
+   "comments": 11,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-11-26",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/"
+  },
+  {
+   "id": "1y497c0",
+   "title": "CARE program + Kubestronaut: does recertifying CKS early (6 months before expiry) extend CKA/KCSA/KCNA and keep my status?",
+   "score": 9,
+   "comments": 3,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-11-24",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y497c0/"
+  },
+  {
+   "id": "1vjrjhi",
+   "title": "CKAD & CKS",
+   "score": 7,
+   "comments": 4,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-08-09",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vjrjhi/"
+  }
+ ],
+ "outcome_only": [
+  {
+   "id": "1wydbhz",
+   "title": "Need advice for KCSA",
+   "score": 3,
+   "comments": 4,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-10-05",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wydbhz/",
+   "body": "Hey all, I'm going to take the KCSA. I already cleared the KCNA with 90%. I need advice or tips.\n\nIs KodeKloud enough to pass the exam, or do I need anything else?"
+  }
+ ],
+ "top_posts": [
+  {
+   "id": "1utdvcb",
+   "title": "data usage per exam",
+   "score": 5,
+   "comments": 3,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-07-11",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utdvcb/"
+  },
+  {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "subreddit": "KubernetesCerts",
+   "created": "2026-04-11",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/"
+  }
+ ],
+ "recent": {
+  "raw_posts_dec1_17": 995,
+  "selected_posts_dec1_17": 0,
+  "selected_ids": [],
+  "posts": []
+ },
+ "logistics_extra": {
+  "ran_out_of_time": 0,
+  "stopped_or_terminated_exam": 0,
+  "online_proctoring_mentions": 0,
+  "test_centre_mentions": 0,
+  "retake_or_fail_mentions": 0,
+  "result_delay_mentions": 0,
+  "copy_paste_mentions": 0,
+  "docs_allowed_mentions": 0,
+  "vim_or_editor_mentions": 0,
+  "killer_sh_mentions": 0,
+  "kodekloud_mentions": 0,
+  "kubectl_imperative_mentions": 0,
+  "yaml_mentions": 0,
+  "context_switch_mentions": 0
+ },
+ "versions": {
+  "threads_mentioning_v137": 0,
+  "threads_mentioning_v138": 0,
+  "threads_mentioning_v135": 0,
+  "threads_mentioning_v136": 0,
+  "threads_mentioning_version_bump": 0
+ },
+ "invalidation": {
+  "threads": 0,
+  "online_or_remote": 0,
+  "test_centre_or_in_person": 0,
+  "appeal_mentioned": 0,
+  "titles": []
+ },
+ "quotes": {
+  "d1": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "Just passed the KCNA with a score of 850 and wanted to share some thoughts because honestly\u2026 it was harder than I expected."
+  },
+  "d2": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "Even though it\u2019s considered an entry-level cert, I\u2019d say it\u2019s definitely harder than typical cloud practitioner exams."
+  },
+  "d3": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "It\u2019s not about memorizing services like in AWS/Azure fundamentals. You actually need to understand how Kubernetes and the cloud-native ecosystem work together."
+  },
+  "d4": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "Some questions are subtle and test real understanding"
+  },
+  "d5": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "KCNA is \u201ctheoretical\u201d, but it\u2019s not superficial."
+  },
+  "d6": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "James Spurin\u2019s KCNA practice exams on Udemy"
+  },
+  "d7": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "They were probably the closest thing to the real exam and helped a lot with:"
+  },
+  "d8": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "If you\u2019re coming from cloud (AWS/Azure), don\u2019t underestimate this exam."
+  },
+  "d9": {
+   "id": "1sietks",
+   "title": "Passed KCNA (850 score) \u2013 harder than expected, some tips",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-04-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sietks/",
+   "text": "It\u2019s \u201centry-level\u201d in name, but in reality it requires: \ud83d\udc49 a solid understanding of cloud-native systems, not just basics"
+  },
+  "d10": {
+   "id": "1utdvcb",
+   "title": "data usage per exam",
+   "score": 5,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utdvcb/",
+   "text": "For the KCNA, a 30-minute session uses around 200 MB of internet data. That means the full exam will consume roughly 600\u2013700 MB."
+  },
+  "d11": {
+   "id": "1utdvcb",
+   "title": "data usage per exam",
+   "score": 5,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utdvcb/",
+   "text": "For the hands-on exams (CKA and CKAD), data usage is higher\u2014about 250\u2013300 MB every 30 minutes, which works out to approximately 1.2\u20131.5 GB for the entire exam."
+  },
+  "d12": {
+   "id": "1utdvcb",
+   "title": "data usage per exam",
+   "score": 5,
+   "comments": 3,
+   "created": "2026-07-11",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1utdvcb/",
+   "text": "I hope this helps anyone who\u2019s concerned about internet usage or has a limited or unstable connection while planning for the exam"
+  },
+  "c1": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "Scores: CKA: 80%, CKAD: 92%, CKS: 94%, KCNA: 93%, KCSA: 90%"
+  },
+  "c2": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "The only materials I used were KodeKloud and my simulations which I created based on scenarios I found in the wild just to practice a bit more."
+  },
+  "c3": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "Each exam I finished with around 1hour / 50 mins to spare, so I could review my answers and still finish early."
+  },
+  "c4": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "The biggest blocker is fear and lack of practice"
+  },
+  "c5": {
+   "id": "1w45n0z",
+   "title": "My 3-month journey to becoming a Kubestronaut",
+   "score": 35,
+   "comments": 5,
+   "created": "2026-09-01",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1w45n0z/",
+   "text": "For KCNA and KCSA, my preparation was fairly straightforward and mainly consisted of the KodeKloud courses, KodeKloud notes, and practice tests, while CKAD, CKA, and especially CKS required much more hands-on practice with labs, mock exams, and repeated work on weaker areas."
+  },
+  "c6": {
+   "id": "1w45n0z",
+   "title": "My 3-month journey to becoming a Kubestronaut",
+   "score": 35,
+   "comments": 5,
+   "created": "2026-09-01",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1w45n0z/",
+   "text": "I recently completed the full Kubestronaut certification path after roughly three months of focused preparation."
+  },
+  "c7": {
+   "id": "1qrei2k",
+   "title": "Passed CKS with 85% - Tips & Feedback",
+   "score": 33,
+   "comments": 14,
+   "created": "2026-01-30",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qrei2k/",
+   "text": "I passed CKA, CKAD and KCNA about two years ago."
+  },
+  "c8": {
+   "id": "1qrei2k",
+   "title": "Passed CKS with 85% - Tips & Feedback",
+   "score": 33,
+   "comments": 14,
+   "created": "2026-01-30",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1qrei2k/",
+   "text": "Personally, I\u2019m planning to retake the KCNA, which expired recently, to finally become a Kubestronaut"
+  },
+  "c9": {
+   "id": "1y497c0",
+   "title": "CARE program + Kubestronaut: does recertifying CKS early (6 months before expiry) extend CKA/KCSA/KCNA and keep my status?",
+   "score": 9,
+   "comments": 3,
+   "created": "2026-11-24",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y497c0/",
+   "text": "Achieving or recertifying CKA or CKAD renews KCNA."
+  },
+  "c10": {
+   "id": "1y5te0g",
+   "title": "CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?",
+   "score": 9,
+   "comments": 11,
+   "created": "2026-11-26",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/",
+   "text": "I passed the CKA in January this year and the KCNA just yesterday"
+  },
+  "c11": {
+   "id": "1wydbhz",
+   "title": "Need advice for KCSA",
+   "score": 3,
+   "comments": 4,
+   "created": "2026-10-05",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1wydbhz/",
+   "text": "I already cleared the KCNA with 90%."
+  },
+  "c12": {
+   "id": "1psqkp5",
+   "title": "My CKA resources and tips",
+   "score": 13,
+   "comments": 25,
+   "created": "2025-12-22",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1psqkp5/",
+   "text": "completed CKAD in November and KCNA earlier this month."
+  },
+  "c13": {
+   "id": "1vjrjhi",
+   "title": "CKAD & CKS",
+   "score": 7,
+   "comments": 4,
+   "created": "2026-08-09",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1vjrjhi/",
+   "text": "my company recently sponsored my KCNA, KCSA, and CKA, so I have those under my belt."
+  },
+  "c14": {
+   "id": "1y497c0",
+   "title": "CARE program + Kubestronaut: does recertifying CKS early (6 months before expiry) extend CKA/KCSA/KCNA and keep my status?",
+   "score": 9,
+   "comments": 3,
+   "created": "2026-11-24",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y497c0/",
+   "text": "Achieving or recertifying CKS renews KCSA and CKA (CKA also if it already expired), and the CARE page says KCNA via the cascade."
+  },
+  "c15": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "I did not use [Killer.sh](http://Killer.sh) or killercoda"
+  },
+  "c16": {
+   "id": "1y497c0",
+   "title": "CARE program + Kubestronaut: does recertifying CKS early (6 months before expiry) extend CKA/KCSA/KCNA and keep my status?",
+   "score": 9,
+   "comments": 3,
+   "created": "2026-11-24",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y497c0/",
+   "text": "My current expiry dates (2-year validity):"
+  },
+  "c17": {
+   "id": "1y497c0",
+   "title": "CARE program + Kubestronaut: does recertifying CKS early (6 months before expiry) extend CKA/KCSA/KCNA and keep my status?",
+   "score": 9,
+   "comments": 3,
+   "created": "2026-11-24",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1y497c0/",
+   "text": "The Kubestronaut FAQ says all five must be active at the same time"
+  },
+  "c18": {
+   "id": "1w45n0z",
+   "title": "My 3-month journey to becoming a Kubestronaut",
+   "score": 35,
+   "comments": 5,
+   "created": "2026-09-01",
+   "subreddit": "devops",
+   "url": "https://www.reddit.com/r/devops/comments/1w45n0z/",
+   "text": "I recently completed the full Kubestronaut certification path after roughly three months of focused preparation."
+  },
+  "c19": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "The only materials I used were KodeKloud and my simulations"
+  },
+  "c20": {
+   "id": "1psqkp5",
+   "title": "My CKA resources and tips",
+   "score": 13,
+   "comments": 25,
+   "created": "2025-12-22",
+   "subreddit": "CKAExam",
+   "url": "https://www.reddit.com/r/CKAExam/comments/1psqkp5/",
+   "text": "completed CKAD in November and KCNA earlier this month."
+  },
+  "c21": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "Took around 1.5 months for CKA (first one, no experience), then 6 days for CKAD, 2 weeks for CKS, KCNA / KCSA barely an hour of study (its based on CKA/CKS/CKAD knowledge anyway mostly)"
+  },
+  "c22": {
+   "id": "1sja83t",
+   "title": "How I passed CKA, CKAD, CKS, KCNA & KCSA (Kubestronaut) in 28 days.",
+   "score": 18,
+   "comments": 11,
+   "created": "2026-04-12",
+   "subreddit": "KubernetesCerts",
+   "url": "https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/",
+   "text": "No k8s exposure before this."
+  }
+ },
+ "practice_pairs": [
+  {
+   "id": "1sietks",
+   "practice": "James Spurin KCNA practice exams on Udemy",
+   "outcome": "Pass, 850 (reported scale)",
+   "score": "850",
+   "quotes": [
+    "d6",
+    "d7"
+   ]
+  },
+  {
+   "id": "1sja83t",
+   "practice": "KodeKloud courses, notes and mocks; simulations (context)",
+   "outcome": "Pass, KCNA 93%",
+   "score": "93%",
+   "quotes": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "1w45n0z",
+   "practice": "KodeKloud courses, notes and practice tests (context)",
+   "outcome": "Kubestronaut; KCNA passed",
+   "score": "not stated",
+   "quotes": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "id": "1wydbhz",
+   "practice": "No prep detail; KCSA advice thread (outcome only)",
+   "outcome": "KCNA already cleared, 90%",
+   "score": "90%",
+   "quotes": [
+    "c11"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "<=2 weeks",
+   "detail": "All five Kubestronaut exams in 28 days (context)",
+   "id": "1sja83t",
+   "score": "93",
+   "quotes": [
+    "c1"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "Full Kubestronaut path in about 3 months (context)",
+   "id": "1w45n0z",
+   "score": "not stated",
+   "quotes": [
+    "c6"
+   ]
+  }
+ ]
+}

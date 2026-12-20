@@ -1,0 +1,141 @@
+\clearpage
+\section*{Score distribution}
+\addcontentsline{toc}{section}{Score distribution}
+\markboth{Score distribution}{Score distribution}
+
+Figure~\ref{fig:scores} shows the 30 published percentage scores. They run from 30 to 99: median 86, mean 80.1, 10th percentile 52 and 90th percentile 94. The pass mark is 66; 25 scores are at or above it and 5 are below it (30, 40, 52, 56, 61).
+
+\begin{manualfigure}[type={Chart}, title={Reported scores, 30 test-takers}, label={fig:scores},
+ caption={Scores from the analysed core posts, one per post. Only 30 percentage scores are in the sample: do not read this chart as a pass-rate estimate. Rose is below the 66 pass mark; amber is 66--74; green is 75--84; azure is 85--94; navy is 95--100. Practice scores and earlier-attempt scores were not converted or included; two earlier-attempt scores were excluded from the score count.}, source={Ten crawled communities, 20 December 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, bar width=18pt, bar shift=0pt, width=0.82\linewidth, height=5.8cm,
+  ymin=0, ymax=16, xmin=0.4, xmax=5.6,
+  ylabel={test-takers}, ylabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  xtick={1,...,5},
+  xticklabels={{under 66}, {66-74}, {75-84}, {85-94}, {95-100}}]
+\addplot[fill=ChartRose!85,draw=ChartRose] coordinates {(1,5)};
+\addplot[fill=ChartAmber!85,draw=ChartAmber] coordinates {(2,1)};
+\addplot[fill=ChartGreen!75,draw=ChartGreen] coordinates {(3,8)};
+\addplot[fill=ChartAqua!80,draw=ChartAqua] coordinates {(4,14)};
+\addplot[fill=ChartBlue!80,draw=ChartBlue] coordinates {(5,2)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{warnbox}
+30 scores are not a distribution of the population. They are self-reported posts out of 52 core reports. 25 are at or above the pass mark and 5 are below it. The chart is included for completeness; do not quote its bars as a pass probability.
+\end{warnbox}
+
+\clearpage
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the ten highest-ranked core reports. Each title links to the original post. Read them before you plan, not in the last week.
+
+\begin{manualtable}[caption={Highest-ranked core reports in the sample (titles shortened)},label={tab:posts}]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+270 & \href{https://www.reddit.com/r/devops/comments/1v9n87e/}{Passed CKA with 88\%, sharing my prep notes and exam experience} & 39 \\
+140 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1yd44m2/}{Passed CKA with 99\%} & 36 \\
+87 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1xqfkdn/}{Passed CKA} & 15 \\
+68 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1vjp7ht/}{Finally earned my CKA!} & 9 \\
+57 & \href{https://www.reddit.com/r/CKAExam/comments/1tm8naj/}{Passed CKA with 92} & 20 \\
+42 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1xfotzl/}{Cleared CKA with 93\% -- Detailed Breakdown of PSI Proctoring, Browser UI \& Exam Console Tips} & 18 \\
+42 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1xf54k8/}{Passed the CKA with 81\%} & 10 \\
+37 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1x6x4cj/}{Today i passed CKA} & 4 \\
+33 & \href{https://www.reddit.com/r/CKAExam/comments/1pxqtj2/}{Passed with 80\%} & 33 \\
+33 & \href{https://www.reddit.com/r/CKAExam/comments/1t0lx97/}{Just passed the CKA with 93\%!!} & 17 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\clearpage
+\section*{Context posts}
+\addcontentsline{toc}{section}{Context posts}
+\markboth{Context posts}{Context posts}
+
+Table~\ref{tab:context} lists the 9 context posts: multi-certification posts or posts whose primary subject is another exam. They are not part of the core sample or any core denominator. Two context posts state a CKA percentage (80, 85), but those scores are shown only as context and are not in Figure~\ref{fig:scores}.
+
+\begin{manualtable}[caption={Context posts (excluded from core counts)},label={tab:context}]
+\begin{tabularx}{\linewidth}{@{}r>{\raggedright\arraybackslash}Xllr@{}}
+\toprule
+Score & Title & Subreddit & Date & Comments\\\midrule
+40 & \href{https://www.reddit.com/r/devops/comments/1uec6v8/}{Passed CKA, CKAD, and CKS in under 2 months. Honest review of each + the resources that actually helped.} & r/devops & 2026-06-24 & 12 \\
+33 & \href{https://www.reddit.com/r/CKAExam/comments/1qrei2k/}{Passed CKS with 85\% - Tips \& Feedback} & r/CKAExam & 2026-01-30 & 14 \\
+21 & \href{https://www.reddit.com/r/CKAExam/comments/1qurnkd/}{passed CKA (80\%) and CKAD (76\%)} & r/CKAExam & 2026-02-03 & 10 \\
+21 & \href{https://www.reddit.com/r/CKAExam/comments/1qkjs28/}{Passed CKA (85) \& CKAD (76) -- thank you r/cka} & r/CKAExam & 2026-01-23 & 8 \\
+18 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1sja83t/}{How I passed CKA, CKAD, CKS, KCNA \& KCSA (Kubestronaut) in 28 days.} & r/KubernetesCerts & 2026-04-12 & 11 \\
+13 & \href{https://www.reddit.com/r/CKAExam/comments/1rincid/}{I passed both CKA and CKS certs within 2 months} & r/CKAExam & 2026-03-02 & 14 \\
+10 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1vs3ng5/}{CKA, CKAD, CKS trifecta} & r/KubernetesCerts & 2026-08-18 & 16 \\
+9 & \href{https://www.reddit.com/r/KubernetesCerts/comments/1y5te0g/}{CKAD after the Kubernetes v1.38 release (Dec 16): exam version bump and curriculum changes in early 2027?} & r/KubernetesCerts & 2026-11-26 & 11 \\
+5 & \href{https://www.reddit.com/r/CKAExam/comments/1q0lfvw/}{Passed CKAD \& CKA --- should I go for CKS next?} & r/CKAExam & 2025-12-31 & 4 \\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section*{Method and limits}
+\markboth{Method and limits}{Method and limits}
+
+\subsection*{Method}
+
+A script collected posts from ten communities through the Arctic Shift archive API for 20 December 2025 to 17 December 2026; archive lag ends on 17 December 2026. The 26,563 raw posts produced 657 CKA mentions. After 68 crosspost duplicates (normalised title + author) were removed, 589 unique posts remained. Excluding 209 titles whose primary subject was another exam left 380. Removing 67 manually excluded IDs (vendor or self-promotion, career or job posts, admin questions, non-report question threads, recalled-task walkthroughs and duplicates) left 307. A body of at least 300 characters removed 164 short or deleted posts and left 143. The engagement floor (score $\ge$ 10 or comments $\ge$ 8) removed 91 and left 52 core reports; no selected post was below the floor by exception.
+
+Comments were collected for all 52 core reports and 9 context posts: 52 core threads have 940 comments after AutoModerator boilerplate was removed, and the context threads have 169. Counts come from case-insensitive word matching; repeated advice inside one post counts once per post. Scores use at most one percentage per core post. The extractor skips practice, mock, hypothetical, other-certification and third-party contexts, and keeps the highest eligible score. Two earlier-attempt scores were excluded from the score count. Quoted sentences were checked against the stored text in \texttt{data/summary.json} by \texttt{scripts/curate\_evidence.py}.
+
+The official facts in Tables~\ref{tab:format} and~\ref{tab:domains} (format, time, pass mark, fee, validity, scheduling window, attempts, simulator, prerequisites, domain weights, Kubernetes version, v1.38 release, CARE and Kubestronaut notes) are recorded in \texttt{summary.json} and come from Linux Foundation and CNCF sources checked on 2026-12-20, not from Reddit reports.
+
+\subsection*{Limits}
+
+\begin{itemize}
+\item \textbf{Self-selected sample.} People who pass post more often than people who fail. 33 titles claim a pass, 8 claim a fail and 11 make neither claim. The 30 published scores are not a pass rate.
+\item \textbf{Archive coverage.} r/CKAExam covers only up to 24 May 2026 because of a subreddit restriction. 35 core reports come from r/CKAExam, 16 from r/KubernetesCerts and 1 from r/devops, so later-month coverage leans on r/KubernetesCerts.
+\item \textbf{Word-matching counts.} Topic and resource counts are approximate presence counts. A report can name several topics or resources.
+\item \textbf{Recall bias.} Authors describe what they noticed on their form. The topic counts are not official domain weights and should not be read as a question blueprint.
+\item \textbf{Deleted and removed posts.} Removed or deleted bodies are excluded; comments were read for all 52 core threads, but archive threads can be incomplete and AutoModerator boilerplate was dropped.
+\item \textbf{Self-report.} Scores, outcomes and study times are taken as posted and were not verified with the Linux Foundation or CNCF.
+\item \textbf{No invalidation evidence.} No selected CKA thread reports score invalidation, data forensics, an appeal or a stopped exam. That is a gap in the sample, not evidence that no such cases exist.
+\item \textbf{No vendor material.} This report uses no exam dumps and no live exam questions. It summarises public posts only.
+\end{itemize}
+
+Use this report for strategy and order of work; use the official Linux Foundation and CNCF exam pages for the current domain weights, question format and version. Confirm the current guide before booking.
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This is the first edition of the CKA field report, dated 20 December 2026. There is no earlier CKA edition in this project, so no prior-edition comparison is shown.
+
+\begin{manualtable}[caption={Edition record},label={tab:changelog}]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & First edition\\\midrule
+Report date & 20 December 2026\\
+Crawl window & 20 December 2025 -- 17 December 2026\\
+Selected post range & 22 December 2025 -- 5 December 2026\\
+Posts crawled & 26{,}563\\
+CKA mentions in title or body & 657\\
+Core reports kept & 52\\
+Context posts kept separately & 9\\
+Comment threads read (core) & 52\\
+Comments read after AutoModerator removal (core) & 940\\
+Context comments read & 169\\
+Published percentage scores & 30\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is in this edition}
+
+\begin{itemize}
+\item \textbf{Shared crawl.} The report reuses the 26,563-post crawl of ten communities through 17 December 2026. The selected CKA sample ends on 5 December 2026.
+\item \textbf{CKA floor.} The sample keeps CKA-primary reports with a 300+ character body and score $\ge$ 10 or comments $\ge$ 8 after manual exclusions, leaving 52 core reports; 9 multi-cert or other-primary posts are kept separately as context.
+\item \textbf{New analysis.} Scores, resources, topics, study windows, practice pairs and exam-day logistics were computed for CKA, with a 30-score distribution and an explicit no-invalidation observation.
+\item \textbf{First-edition cover and palette.} The report follows the shared field-report template with a navy and azure palette, the official CKA badge on a transparent background, and the same page geometry.
+\end{itemize}

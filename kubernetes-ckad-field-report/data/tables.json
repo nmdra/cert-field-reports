@@ -1,0 +1,53 @@
+{
+ "resources": {
+  "Kubernetes official docs": "kubernetes\\.io|official\\s+docs|k8s\\s+docs|documentation|allowed\\s+(?:docs|resources)|open\\s+(?:a\\s+)?tab",
+  "KodeKloud / Mumshad": "kodekloud|mumshad",
+  "Killer.sh": "killer\\.?sh|killer\\s*sh",
+  "Killercoda": "killercoda",
+  "Practice exams / mocks (generic)": "practice\\s*(?:exam|test)|mock\\s*(?:exam|test)|mocks?\\b|simulator|exam\\s+lab",
+  "YouTube courses": "youtube|techworld\\s+with\\s+nana|nana\\b|freecodecamp",
+  "Linux Foundation / LFS": "linux\\s+foundation|lfs\\d+|lfd\\d+|lf\\s+training|kubernetes\\s+for\\s+developers",
+  "Community labs / repos": "github\\.com|prepium|community\\s+lab|killercoda|iximiuz|repo\\b",
+  "AI assistant": "chat\\s*gpt|chatgpt|claude|gemini|copilot|perplexity",
+  "Books / study guides": "\\bbook\\b|study\\s+guide|oreilly|o'reilly",
+  "Anki / flashcards": "\\banki\\b|flash\\s*cards?|flashcards?"
+ },
+ "topics": {
+  "Container images / workloads": "container\\s+image|dockerfile|deployment|\\bpod\\b|replicaset|daemonset|statefulset",
+  "Multi-container patterns": "sidecar|init\\s*container|initcontainer|ambassador|adapter|multi[- ]container",
+  "Persistent / ephemeral volumes": "persistentvolume|\\bpvc\\b|\\bpv\\b|emptyDir|ephemeral|volume|storageclass",
+  "Blue/green / canary": "blue[- /]green|canary",
+  "Rolling updates / rollbacks": "rolling\\s*update|rollout|rollback|rollout\\s+undo|maxSurge|maxUnavailable",
+  "Helm / Kustomize": "\\bhelm\\b|kustomize|kustomization",
+  "Probes / health checks": "liveness|readiness|startup\\s*probe|probe",
+  "Logs / kubectl debugging": "kubectl\\s+logs|kubectl\\s+describe|debug|ephemeral\\s*container|kubectl\\s+exec",
+  "API deprecations": "deprecat|api[- ]?version|removed\\s+api",
+  "CRDs / operators": "\\bcrd\\b|customresourcedefinition|operator",
+  "Authn / authz / admission": "serviceaccount|\\brbac\\b|rolebinding|admission|securitycontext|runAsUser|security\\s+context",
+  "Requests / limits / quotas": "requests?\\s+and\\s+limits?|resource\\s+(?:request|limit|management)|resourcequota|limitrange|quota",
+  "ConfigMaps / Secrets": "configmap|\\bsecret\\b|envFrom|secretKeyRef|configMapKeyRef",
+  "Services / NetworkPolicy / Ingress": "\\bservice\\b|network\\s*policy|networkpolicy|ingress|gateway\\s*api|clusterip|nodeport",
+  "Jobs / CronJobs": "\\bjob\\b|cronjob|backoffLimit|completions",
+  "Labels / selectors / annotations": "label|selector|annotation|affinity|nodeSelector",
+  "Pod security / seccomp / capabilities": "seccomp|capabilities|apparmor|pod\\s+security|privileged",
+  "Observability / metrics / events": "metrics|events?|observability|prometheus|kubectl\\s+top|health"
+ },
+ "logistics": {
+  "Time pressure / management": "time\\s*(?:pressure|management|constraint)|ran\\s+out\\s+of\\s+time|out\\s+of\\s+time|time\\s+ran\\s+out|pacing",
+  "YAML speed / imperative kubectl": "kubectl\\s+(?:run|create|expose|explain|edit|patch|set|scale|autoscale)|imperative|dry[- ]run|\\byaml\\b|\\byml\\b",
+  "kubectl explain / docs lookup": "kubectl\\s+explain|kubernetes\\.io|official\\s+docs|documentation|docs\\s+(?:are|is)\\s+allowed|allowed\\s+resources",
+  "Copy / paste": "copy\\s*(?:and|/|&)?\\s*paste|clipboard|paste\\s+(?:yaml|from|the)",
+  "PSI / proctoring": "\\bpsi\\b|proctor|online\\s*(?:exam|proctor)|webcam|remote\\s+desktop",
+  "ID / room check": "id\\s+check|driver'?s?\\s+licen[cs]e|passport|room\\s+scan|environment\\s+check",
+  "Vim / editor": "\\bvim\\b|\\bvi\\b|nano|editor|kubectl\\s+edit",
+  "Flag and review": "\\bflag(?:ged)?\\b|mark\\s+for\\s+review|review\\s+(?:at\\s+the\\s+)?end|come\\s+back|re-?check",
+  "Verification / re-check": "verify|verification|double[- ]check|re-?check|validate|test\\s+your\\s+work",
+  "Retake / fail": "\\bfail(?:ed|ure)?\\b|retake|second\\s+attempt|attempt\\s*#?\\s*2",
+  "Result timing / delay": "results?\\s*(?:in|after|took|came|arrived|email)|hours?\\s+later|credly|waiting\\s+for\\s+(?:my\\s+)?result",
+  "Cancellation / disconnect": "cancel(?:led|ed)|disconnect|terminated|kicked\\s+out|connection\\s+(?:lost|dropped)|session\\s+ended",
+  "Pass mark 66%": "66\\s*%|66\\s*percent|pass(?:ing)?\\s+(?:mark|score)|cut[-\\s]?off",
+  "Context / namespace switching": "context|namespace|use-context|--context|kubectl\\s+config",
+  "killer.sh / simulator": "killer\\.?sh|killer\\s*sh|simulator",
+  "Scheduling / voucher": "voucher|discount|schedul(?:e|ing)\\s+(?:window|deadline)|expir"
+ }
+}
