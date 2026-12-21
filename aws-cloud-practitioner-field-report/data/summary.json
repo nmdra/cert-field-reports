@@ -1,0 +1,1141 @@
+{
+ "exam": "AWS Certified Cloud Practitioner",
+ "exam_code": "CLF-C02",
+ "report_date": "2026-12-20",
+ "date_start": "2025-06-01",
+ "date_end": "2026-12-17",
+ "posts_crawled": 8954,
+ "posts_title_match": 1042,
+ "posts_title_excluded": 53,
+ "posts_title_kept": 989,
+ "posts_excluded_ids": 41,
+ "posts_after_manual": 948,
+ "posts_removed_or_short": 465,
+ "posts_body_300": 483,
+ "posts_low_engagement": 280,
+ "posts": 203,
+ "selection_rule": "10+ points or 8+ comments",
+ "official_facts": {
+  "questions": 65,
+  "scored_questions": 50,
+  "unscored_questions": 15,
+  "minutes": 90,
+  "pass_mark": 700,
+  "max_score": 1000,
+  "price_usd": 100,
+  "esl_extra_minutes": 30,
+  "labs": 0,
+  "domains": {
+   "Cloud Concepts": 24,
+   "Security and Compliance": 30,
+   "Cloud Technology and Services": 34,
+   "Billing, Pricing and Support": 12
+  }
+ },
+ "exam_facts": {
+  "questions": 65,
+  "minutes": 90,
+  "pass_mark": 700,
+  "esl_extra_minutes": 30,
+  "max_score": 1000
+ },
+ "threads_with_comments": 203,
+ "comments": 2620,
+ "date_range_selected": [
+  "2025-06-01",
+  "2026-12-02"
+ ],
+ "median_post_score": 17,
+ "median_post_comments": 9,
+ "resources_docs": {
+  "Practice exams (generic)": 168,
+  "Stephane Maarek (Udemy)": 126,
+  "Tutorials Dojo (TD)": 99,
+  "AWS Skill Builder / official": 69,
+  "Hands-on labs / own projects": 60,
+  "AI assistant": 58,
+  "YouTube / freeCodeCamp / videos": 54,
+  "Whitepapers / docs / FAQs": 33,
+  "Anki / flashcards": 20,
+  "Books / study guides": 16,
+  "Neal Davis / Digital Cloud Training": 13,
+  "Jason Dion": 7,
+  "Whizlabs / other platforms": 7
+ },
+ "resources_mentions": {
+  "Practice exams (generic)": 623,
+  "Stephane Maarek (Udemy)": 483,
+  "Tutorials Dojo (TD)": 292,
+  "AWS Skill Builder / official": 164,
+  "Hands-on labs / own projects": 145,
+  "AI assistant": 124,
+  "YouTube / freeCodeCamp / videos": 113,
+  "Anki / flashcards": 42,
+  "Whitepapers / docs / FAQs": 42,
+  "Books / study guides": 28,
+  "Neal Davis / Digital Cloud Training": 13,
+  "Jason Dion": 10,
+  "Whizlabs / other platforms": 9
+ },
+ "topics_docs": {
+  "Databases (RDS / DynamoDB / Redshift)": 61,
+  "Billing / pricing / cost tools": 54,
+  "Compute (EC2 / Lambda / containers)": 42,
+  "Storage (S3 / EBS / EFS / Glacier)": 34,
+  "CAF / migration strategies": 33,
+  "IAM / MFA / roles": 27,
+  "Shared responsibility": 27,
+  "Security / compliance services": 24,
+  "Serverless / containers": 21,
+  "Networking (VPC / CDN / DNS)": 20,
+  "Support plans": 20,
+  "Well-Architected Framework": 19,
+  "AI / ML services": 10,
+  "Management / governance": 10,
+  "Application integration": 9,
+  "Encryption / KMS / ACM": 5,
+  "Cloud benefits / economics": 4,
+  "Global infrastructure": 4,
+  "Migration / DMS / Snowball": 3,
+  "Analytics / Glue / Athena": 2
+ },
+ "topics_mentions": {
+  "Databases (RDS / DynamoDB / Redshift)": 124,
+  "Billing / pricing / cost tools": 99,
+  "Compute (EC2 / Lambda / containers)": 86,
+  "CAF / migration strategies": 71,
+  "Storage (S3 / EBS / EFS / Glacier)": 71,
+  "Networking (VPC / CDN / DNS)": 50,
+  "Security / compliance services": 43,
+  "Well-Architected Framework": 42,
+  "Serverless / containers": 36,
+  "Shared responsibility": 35,
+  "IAM / MFA / roles": 34,
+  "Support plans": 34,
+  "Management / governance": 29,
+  "Application integration": 17,
+  "AI / ML services": 16,
+  "Encryption / KMS / ACM": 8,
+  "Cloud benefits / economics": 4,
+  "Global infrastructure": 4,
+  "Analytics / Glue / Athena": 3,
+  "Migration / DMS / Snowball": 3
+ },
+ "logistics_docs": {
+  "Result delay": 57,
+  "Retake / fail": 44,
+  "Online proctoring": 34,
+  "Score reported": 30,
+  "Test centre": 21,
+  "Flag and review": 9,
+  "Time discipline": 7,
+  "Long questions": 2
+ },
+ "logistics_mentions": {
+  "Result delay": 100,
+  "Retake / fail": 90,
+  "Online proctoring": 72,
+  "Score reported": 37,
+  "Test centre": 28,
+  "Flag and review": 11,
+  "Time discipline": 9,
+  "Long questions": 3
+ },
+ "duration_buckets": {
+  "<=2 weeks": 81,
+  "3-6 weeks": 27,
+  "2-3 months": 21,
+  "4+ months": 12
+ },
+ "scores": {
+  "count": 37,
+  "median": 805,
+  "mean": 817.5,
+  "min": 650,
+  "max": 1000,
+  "below_pass": 1,
+  "below_pass_values": [
+   650
+  ],
+  "near_miss_last_20": 0,
+  "at_or_above_pass": 36,
+  "distribution": {
+   "<700": 1,
+   "700-739": 5,
+   "740-779": 7,
+   "780-819": 6,
+   "820-859": 9,
+   "860-899": 3,
+   "900-1000": 6
+  },
+  "pass_bins": {
+   "under 700": 1,
+   "700-779": 12,
+   "780-819": 6,
+   "820-859": 9,
+   "860-899": 3,
+   "900-1000": 6
+  },
+  "excluded_conflicts": 0,
+  "excluded_conflicts_ids": [],
+  "excluded_prior_attempts": 0,
+  "excluded_prior_attempt_ids": [],
+  "percentiles": {
+   "p10": 711,
+   "p90": 963
+  }
+ },
+ "score_by_post": {
+  "1x29dpw": 1000,
+  "1wxf2nc": 751,
+  "1wwh2b3": 844,
+  "1wt6aba": 650,
+  "1wt2c5p": 775,
+  "1va3x3j": 827,
+  "1uq2q12": 900,
+  "1u5ergt": 729,
+  "1u01wek": 745,
+  "1twy5fq": 821,
+  "1tnq5zb": 761,
+  "1tgdwso": 1000,
+  "1t64cza": 711,
+  "1skefb6": 838,
+  "1sh54l8": 881,
+  "1sejan2": 783,
+  "1sc190i": 858,
+  "1s3awxj": 703,
+  "1rmvlk7": 805,
+  "1qpcdal": 805,
+  "1qjqu64": 967,
+  "1pyejr6": 805,
+  "1pwu0pa": 711,
+  "1pw8v96": 881,
+  "1pqm7fq": 795,
+  "1oe3q9j": 712,
+  "1o0pvha": 772,
+  "1nxsqyy": 762,
+  "1nvvmfv": 795,
+  "1nfy54c": 837,
+  "1n41cwa": 772,
+  "1mhlfrt": 963,
+  "1m8x6ha": 837,
+  "1m58v8i": 880,
+  "1lyp5kq": 912,
+  "1lewbvj": 837,
+  "1lcyepc": 821
+ },
+ "outcomes_title": {
+  "other": 58,
+  "fail": 5,
+  "pass": 140
+ },
+ "top_posts": [
+  {
+   "id": "1t68q18",
+   "score": 170,
+   "comments": 9,
+   "title": "Passed Cloud Practitioner!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1t68q18/",
+   "created": "2026-05-07"
+  },
+  {
+   "id": "1lvbs08",
+   "score": 95,
+   "comments": 25,
+   "title": "Passed my AWS Cloud Practitioner Certification !!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lvbs08/",
+   "created": "2025-07-09"
+  },
+  {
+   "id": "1lcyepc",
+   "score": 94,
+   "comments": 16,
+   "title": "Cleared AWS Cloud Practitioner \u2013 Scored 821 !!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lcyepc/",
+   "created": "2025-06-16"
+  },
+  {
+   "id": "1qjqu64",
+   "score": 92,
+   "comments": 14,
+   "title": "Passed Cloud Practitioner 967/1000 on first try, but\u2026",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qjqu64/",
+   "created": "2026-01-22"
+  },
+  {
+   "id": "1ty9dv0",
+   "score": 87,
+   "comments": 13,
+   "title": "Passed AWS Cloud Practitioner Today!!!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ty9dv0/",
+   "created": "2026-06-06"
+  },
+  {
+   "id": "1nc0n35",
+   "score": 87,
+   "comments": 10,
+   "title": "I scored 100% on AWS Cloud Practitioner (CLF-C02) \u2013 here are my full notes",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nc0n35/",
+   "created": "2025-09-08"
+  },
+  {
+   "id": "1ms0klh",
+   "score": 81,
+   "comments": 16,
+   "title": "After months of procrastinating\u2026 I finally got my AWS CCP!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ms0klh/",
+   "created": "2025-08-16"
+  },
+  {
+   "id": "1mhlfrt",
+   "score": 77,
+   "comments": 65,
+   "title": "[Exam] Passed AWS Cloud Practitioner \u2013 963/1000 (3\u20134 Day Prep)",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mhlfrt/",
+   "created": "2025-08-04"
+  },
+  {
+   "id": "1tsqlst",
+   "score": 75,
+   "comments": 6,
+   "title": "Passed Cloud Practitioner",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1tsqlst/",
+   "created": "2026-05-31"
+  },
+  {
+   "id": "1nsefy4",
+   "score": 72,
+   "comments": 18,
+   "title": "Passed my AWS Cloud Practitioner!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nsefy4/",
+   "created": "2025-09-28"
+  }
+ ],
+ "recent": {
+  "raw_posts_dec1_17": 206,
+  "selected_posts_dec1_17": 1,
+  "selected_ids": [
+   "1ybchxg"
+  ],
+  "posts": [
+   {
+    "id": "1ybchxg",
+    "title": "AWS Cloud Practitioner TD advice",
+    "score": 3,
+    "comments": 8,
+    "created": "2026-12-02",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1ybchxg/"
+   }
+  ]
+ },
+ "logistics_extra": {
+  "ran_out_of_time": 1,
+  "stopped_or_terminated_exam": 0,
+  "both_td_and_maarek": 70,
+  "test_centre_mentions": 21,
+  "online_proctoring_mentions": 27
+ },
+ "versions": {
+  "threads_mentioning_c02": 99,
+  "threads_mentioning_c01": 0
+ },
+ "invalidation": {
+  "threads": 1,
+  "online_or_remote": 0,
+  "test_centre_or_in_person": 0,
+  "appeal_mentioned": 0,
+  "titles": [
+   {
+    "id": "1uh0t1s",
+    "title": "Passed my AWS CLF-C02 today but (read body)",
+    "score": 13,
+    "comments": 10,
+    "created": "2026-06-27",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1uh0t1s/"
+   }
+  ]
+ },
+ "quotes": {
+  "hassle_free": {
+   "id": "1ulks47",
+   "title": "Passed the AWS CLF-C02 at 18, Here's How I Did It (My first Certification)",
+   "score": 31,
+   "comments": 7,
+   "created": "2026-07-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ulks47/",
+   "text": "completely hassle-free"
+  },
+  "webcam_refuse": {
+   "id": "1s55ows",
+   "title": "Certified Cloud Practitioner - A very stressful pass",
+   "score": 11,
+   "comments": 2,
+   "created": "2026-03-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1s55ows/",
+   "text": "completely refused to work"
+  },
+  "stat_anomaly": {
+   "id": "1uh0t1s",
+   "title": "Passed my AWS CLF-C02 today but (read body)",
+   "score": 13,
+   "comments": 10,
+   "created": "2026-06-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uh0t1s/",
+   "text": "the statistical anomaly flag put by AWS"
+  },
+  "promo_ccp": {
+   "id": "1y8eh6k",
+   "title": "Passed CCP (CLF-C02)",
+   "score": 24,
+   "comments": 4,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8eh6k/",
+   "text": "pass AI Practitioner and get CCP free."
+  },
+  "cost_effective": {
+   "id": "1sc190i",
+   "title": "Passed CLF-C02, with score 858 - here's my full study breakdown and exam experience",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-04-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sc190i/",
+   "text": "most cost-effective"
+  },
+  "mock_learn": {
+   "id": "1ulks47",
+   "title": "Passed the AWS CLF-C02 at 18, Here's How I Did It (My first Certification)",
+   "score": 31,
+   "comments": 7,
+   "created": "2026-07-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ulks47/",
+   "text": "where you really learn how AWS asks questions and how to eliminate wrong answers."
+  },
+  "hard1": {
+   "id": "1trxfsv",
+   "title": "Just passed the AWS Cloud Practitioner (CLF C02) exam today! \ud83c\udf89",
+   "score": 52,
+   "comments": 10,
+   "created": "2026-05-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1trxfsv/",
+   "text": "In my opinion, the exam is not quite as easy as some people make it sound."
+  },
+  "hard2": {
+   "id": "1s3awxj",
+   "title": "Passed AWS Cloud Practitioner Certificate......BUT!!!!!",
+   "score": 12,
+   "comments": 13,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1s3awxj/",
+   "text": "Was getting 75%+ mostly still its a bare pass."
+  },
+  "bare": {
+   "id": "1s3awxj",
+   "title": "Passed AWS Cloud Practitioner Certificate......BUT!!!!!",
+   "score": 12,
+   "comments": 13,
+   "created": "2026-03-25",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1s3awxj/",
+   "text": "Passed AWS CCP yesterday but barely."
+  },
+  "exam_fair": {
+   "id": "1tsqlst",
+   "title": "Passed Cloud Practitioner",
+   "score": 75,
+   "comments": 6,
+   "created": "2026-05-31",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1tsqlst/",
+   "text": "The exam itself was fair and focused heavily on understanding AWS services, cloud concepts, pricing, billing, security, and the shared responsibility model rather than deep technical implementation."
+  },
+  "breadth": {
+   "id": "1vqxluv",
+   "title": "Passed AWS Cloud Practitioner today \ud83c\udf89",
+   "score": 69,
+   "comments": 9,
+   "created": "2026-08-17",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vqxluv/",
+   "text": "This one leaned more into core AWS services and account/billing fundamentals than deep technical stuff, so it rewarded knowing the breadth over the depth."
+  },
+  "time70": {
+   "id": "1sc190i",
+   "title": "Passed CLF-C02, with score 858 - here's my full study breakdown and exam experience",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-04-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sc190i/",
+   "text": "Finished in about 70 minutes, had time to go back and review"
+  },
+  "time30": {
+   "id": "1oe3q9j",
+   "title": "I passed AWS CCP in 30 minutes with minimal prep , here's how I did it",
+   "score": 17,
+   "comments": 7,
+   "created": "2025-10-23",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oe3q9j/",
+   "text": "I finished in about 30 minutes, and the result popped up right away."
+  },
+  "timereview": {
+   "id": "1wwh2b3",
+   "title": "Finally passed CLF-C02 after putting it off for a year",
+   "score": 13,
+   "comments": 2,
+   "created": "2026-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wwh2b3/",
+   "text": "What probably made me pass the exam was I reviewed my answers 3x since I finished the initial pass at around 50 mins so I had 40 mins left for review."
+  },
+  "wording": {
+   "id": "1sc190i",
+   "title": "Passed CLF-C02, with score 858 - here's my full study breakdown and exam experience",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-04-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sc190i/",
+   "text": "Pay attention to exact wording - \"most cost-effective\" and \"fastest\" lead to different answers"
+  },
+  "billing_shared": {
+   "id": "1sc190i",
+   "title": "Passed CLF-C02, with score 858 - here's my full study breakdown and exam experience",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-04-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sc190i/",
+   "text": "More billing and shared responsibility questions than I expected"
+  },
+  "caf1": {
+   "id": "1trxfsv",
+   "title": "Just passed the AWS Cloud Practitioner (CLF C02) exam today! \ud83c\udf89",
+   "score": 52,
+   "comments": 10,
+   "created": "2026-05-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1trxfsv/",
+   "text": "I strongly recommend learning the AWS Cloud Adoption Framework and the AWS Well Architected Framework thoroughly."
+  },
+  "caf2": {
+   "id": "1xja6cg",
+   "title": "Passed CLF-C02 in under 2 weeks: resources I used and what actually mattered",
+   "score": 15,
+   "comments": 4,
+   "created": "2026-10-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xja6cg/",
+   "text": "For CLF-02 - know Cloud Adoption framework with 5 pillars in details and Well Architected Framework with 6 pillars, each pillars details will effectively enable you to answer atleast 5 or maybe even 10 questions correctly."
+  },
+  "caf3": {
+   "id": "1va3x3j",
+   "title": "Passed AWS CLF-C02",
+   "score": 70,
+   "comments": 9,
+   "created": "2026-07-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1va3x3j/",
+   "text": "For me, AWS Well-Architected Framework and especially AWS CAF fell into that category."
+  },
+  "core": {
+   "id": "1v6pe8m",
+   "title": "Struggling to get through AWS CLF-C02",
+   "score": 8,
+   "comments": 13,
+   "created": "2026-07-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1v6pe8m/",
+   "text": "The same small set keeps coming back: EC2 and its pricing models, S3 and storage classes, IAM, RDS, the cost and billing tools, Trusted Advisor, the shared responsibility model, Region vs AZ vs edge, and the security set (Shield, WAF, GuardDuty, Inspector, Macie)."
+  },
+  "keywords": {
+   "id": "1ulks47",
+   "title": "Passed the AWS CLF-C02 at 18, Here's How I Did It (My first Certification)",
+   "score": 31,
+   "comments": 7,
+   "created": "2026-07-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ulks47/",
+   "text": "AWS loves to include keywords like MOST cost-effective, HIGHLY available, or LEAST operational overhead, and those tiny details often change the correct answer."
+  },
+  "wa": {
+   "id": "1vq1rci",
+   "title": "Passed AWS Certified Cloud Practitioner (CLF-C02) in 5 days of prep, no videos",
+   "score": 72,
+   "comments": 14,
+   "created": "2026-08-16",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vq1rci/",
+   "text": "Important Note: This exam focuses heavily on the AWS Well-Architected Framework"
+  },
+  "shared": {
+   "id": "1vugg90",
+   "title": "AWS CERTIFIED CLOUD PRACTITIONER - PASSED",
+   "score": 42,
+   "comments": 13,
+   "created": "2026-08-21",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vugg90/",
+   "text": "For my particular exam, I noticed quite a few questions around the AWS Shared Responsibility Model."
+  },
+  "td_mvp": {
+   "id": "1lyp5kq",
+   "title": "Passed AWS Cloud Practitioner \u2013 912/1000 \u2013 No prior cloud experience, here's what worked for me (CLF-C02)",
+   "score": 30,
+   "comments": 4,
+   "created": "2025-07-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lyp5kq/",
+   "text": "Tutorials Dojo (aka the MVP)"
+  },
+  "td_close": {
+   "id": "1lyp5kq",
+   "title": "Passed AWS Cloud Practitioner \u2013 912/1000 \u2013 No prior cloud experience, here's what worked for me (CLF-C02)",
+   "score": 30,
+   "comments": 4,
+   "created": "2025-07-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lyp5kq/",
+   "text": "The mock exams are extremely close to the real thing \u2014 same style, same tricks, same \u201cwait is this a trick question?\u201d vibes."
+  },
+  "review_td": {
+   "id": "1n7q0tw",
+   "title": "Passed both Cloud Practitioner (CLF-002) and Solutions Architect Associate (SAA-003)",
+   "score": 41,
+   "comments": 15,
+   "created": "2025-09-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1n7q0tw/",
+   "text": "Out of all of the resources I definitely think the tutorial dojo review mode helped the most."
+  },
+  "review_td2": {
+   "id": "1n7q0tw",
+   "title": "Passed both Cloud Practitioner (CLF-002) and Solutions Architect Associate (SAA-003)",
+   "score": 41,
+   "comments": 15,
+   "created": "2025-09-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1n7q0tw/",
+   "text": "Being able to see a full in-depth explanation of why an answer was wrong was huge."
+  },
+  "review_all": {
+   "id": "1x29dpw",
+   "title": "Passed CLF-C02 with 1000/1000. Mechanical engineer with no IT job, 4 weeks of study",
+   "score": 44,
+   "comments": 6,
+   "created": "2026-10-10",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1x29dpw/",
+   "text": "I reviewed every wrong answer, and also any answer I got right by guessing."
+  },
+  "review_explanation": {
+   "id": "1x29dpw",
+   "title": "Passed CLF-C02 with 1000/1000. Mechanical engineer with no IT job, 4 weeks of study",
+   "score": 44,
+   "comments": 6,
+   "created": "2026-10-10",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1x29dpw/",
+   "text": "Read the explanation for every question you weren\u2019t 100% sure about, even if you got it right."
+  },
+  "review_own": {
+   "id": "1u53btz",
+   "title": "Just passed Cloud Practitioner with ZERO experience",
+   "score": 31,
+   "comments": 11,
+   "created": "2026-06-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1u53btz/",
+   "text": "Most of my learning came from reviewing every question, researching services I wasn't confident about, and writing down explanations in my own words so I could remember and differentiate them."
+  },
+  "review_mock": {
+   "id": "1ulks47",
+   "title": "Passed the AWS CLF-C02 at 18, Here's How I Did It (My first Certification)",
+   "score": 31,
+   "comments": 7,
+   "created": "2026-07-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ulks47/",
+   "text": "The mock exams are where you really learn how AWS asks questions and how to eliminate wrong answers."
+  },
+  "maarek_feedback": {
+   "id": "1qjqu64",
+   "title": "Passed Cloud Practitioner 967/1000 on first try, but\u2026",
+   "score": 92,
+   "comments": 14,
+   "created": "2026-01-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qjqu64/",
+   "text": "What helped me most was, beyond Maarek\u2018s course, working through the feedback for my wrong answers on all practice exams."
+  },
+  "maarek_binge": {
+   "id": "1qjqu64",
+   "title": "Passed Cloud Practitioner 967/1000 on first try, but\u2026",
+   "score": 92,
+   "comments": 14,
+   "created": "2026-01-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qjqu64/",
+   "text": "I binged the entire official skill builder learning path (38 hours) without enthusiasm - and after that, scored \u201eonly\u201c 60% upwards on tutorial dojo."
+  },
+  "notes_5days": {
+   "id": "1vq1rci",
+   "title": "Passed AWS Certified Cloud Practitioner (CLF-C02) in 5 days of prep, no videos",
+   "score": 72,
+   "comments": 14,
+   "created": "2026-08-16",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vq1rci/",
+   "text": "Passed AWS Certified Cloud Practitioner (CLF-C02) in 5 days of prep, no videos"
+  },
+  "notes_claude": {
+   "id": "1tvix05",
+   "title": "Passed AWS CCP!",
+   "score": 65,
+   "comments": 18,
+   "created": "2026-06-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1tvix05/",
+   "text": "Started with AWS Skill Builder. Then purchased Udemy Stephane course. Finished 60% of the course by watching the lectures at 1.25x. Then started copying video transcripts and gave a prompt to Claude to divide the content into: 1. Core content 2. Real-life examples 3.Possible scenario questions 4. Common traps."
+  },
+  "cheat": {
+   "id": "1u5ergt",
+   "title": "Passed CLF-C02 with 729 after scoring 52-62% on practice tests",
+   "score": 48,
+   "comments": 13,
+   "created": "2026-06-14",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1u5ergt/",
+   "text": "Made a cheat sheet for services I kept mixing up"
+  },
+  "reversed": {
+   "id": "1va3x3j",
+   "title": "Passed AWS CLF-C02",
+   "score": 70,
+   "comments": 9,
+   "created": "2026-07-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1va3x3j/",
+   "text": "You could say I reversed the logic of my review process by using practice exams instead of rereading my notes."
+  },
+  "freecodecamp": {
+   "id": "1wt6aba",
+   "title": "Failed AWS Certified Cloud Practitioner (650/1000) \u2014 How should I prepare in 2\u20133 weeks using one resource?",
+   "score": 0,
+   "comments": 9,
+   "created": "2026-09-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wt6aba/",
+   "text": "I\u2019ve already completed the 13-hour freeCodeCamp AWS course and have a decent understanding of AWS, so I\u2019m not starting from the basics."
+  },
+  "time_week": {
+   "id": "1mhlfrt",
+   "title": "[Exam] Passed AWS Cloud Practitioner \u2013 963/1000 (3\u20134 Day Prep)",
+   "score": 77,
+   "comments": 65,
+   "created": "2025-08-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mhlfrt/",
+   "text": "You don\u2019t need weeks to prepare \u2014 focused study of a week is enough"
+  },
+  "caf_take": {
+   "id": "1mhlfrt",
+   "title": "[Exam] Passed AWS Cloud Practitioner \u2013 963/1000 (3\u20134 Day Prep)",
+   "score": 77,
+   "comments": 65,
+   "created": "2025-08-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mhlfrt/",
+   "text": "Understand pricing models, support plans, and AWS CAF"
+  },
+  "pair_52": {
+   "id": "1u5ergt",
+   "title": "Passed CLF-C02 with 729 after scoring 52-62% on practice tests",
+   "score": 48,
+   "comments": 13,
+   "created": "2026-06-14",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1u5ergt/",
+   "text": "I was hitting 52-62% a few days out."
+  },
+  "pair_mock": {
+   "id": "1sc190i",
+   "title": "Passed CLF-C02, with score 858 - here's my full study breakdown and exam experience",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-04-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sc190i/",
+   "text": "Mock scores: Test 1 (68%), Test 2 (77%), Test 3 (84%), Test 4 (85%), Test 5(80%)"
+  },
+  "pair_60": {
+   "id": "1oe3q9j",
+   "title": "I passed AWS CCP in 30 minutes with minimal prep , here's how I did it",
+   "score": 17,
+   "comments": 7,
+   "created": "2025-10-23",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oe3q9j/",
+   "text": "I didn\u2019t prepare that much, did two practice exams (50% and 60%), scored about 60% on the official AWS 20-question sample, and still passed the real exam with a 712."
+  },
+  "pair_3days": {
+   "id": "1mhlfrt",
+   "title": "[Exam] Passed AWS Cloud Practitioner \u2013 963/1000 (3\u20134 Day Prep)",
+   "score": 77,
+   "comments": 65,
+   "created": "2025-08-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mhlfrt/",
+   "text": "I had about 3\u20134 days to prepare (after rescheduling twice), so I tried to stay focused and make the most of it."
+  },
+  "pair_4weeks": {
+   "id": "1x29dpw",
+   "title": "Passed CLF-C02 with 1000/1000. Mechanical engineer with no IT job, 4 weeks of study",
+   "score": 44,
+   "comments": 6,
+   "created": "2026-10-10",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1x29dpw/",
+   "text": "4 weeks of study, all outside my working hours."
+  },
+  "pair_2days": {
+   "id": "1wxf2nc",
+   "title": "Passed AWS Cloud Practitioner CL02 within 2 days!",
+   "score": 12,
+   "comments": 11,
+   "created": "2026-10-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wxf2nc/",
+   "text": "I studied for 12-14 hours maximum, both days combined."
+  },
+  "pair_weekend": {
+   "id": "1wxf2nc",
+   "title": "Passed AWS Cloud Practitioner CL02 within 2 days!",
+   "score": 12,
+   "comments": 11,
+   "created": "2026-10-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wxf2nc/",
+   "text": "I started my preparation on Saturday morning and my exam was scheduled for 9:45 PM last Sunday."
+  },
+  "pair_34weeks": {
+   "id": "1lyp5kq",
+   "title": "Passed AWS Cloud Practitioner \u2013 912/1000 \u2013 No prior cloud experience, here's what worked for me (CLF-C02)",
+   "score": 30,
+   "comments": 4,
+   "created": "2025-07-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lyp5kq/",
+   "text": "I prepared 3-4 weeks, but that was because I really wanted to emphasize and understand on a deeper level so I can go for a more advanced certificate later."
+  },
+  "pair_6weeks": {
+   "id": "1twy5fq",
+   "title": "Passed AWS Cloud Practitioner!!",
+   "score": 16,
+   "comments": 9,
+   "created": "2026-06-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1twy5fq/",
+   "text": "I just passed the AWS Cloud Practitioner exam with a score of 821 after studying for 6 weeks."
+  },
+  "pair_3weeks": {
+   "id": "1sc190i",
+   "title": "Passed CLF-C02, with score 858 - here's my full study breakdown and exam experience",
+   "score": 6,
+   "comments": 8,
+   "created": "2026-04-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sc190i/",
+   "text": "Study Breakdown: 3 weeks (~45 hours)"
+  },
+  "pair_1week": {
+   "id": "1nj8a3a",
+   "title": "Passed AWS Certified Cloud Practitioner!",
+   "score": 47,
+   "comments": 16,
+   "created": "2025-09-17",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nj8a3a/",
+   "text": "I studied for a week and sat for the exam on the 7th day."
+  },
+  "pair_failedmocks": {
+   "id": "1nj8a3a",
+   "title": "Passed AWS Certified Cloud Practitioner!",
+   "score": 47,
+   "comments": 16,
+   "created": "2025-09-17",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nj8a3a/",
+   "text": "I did all of my exam prep a couple hours before sitting for the exam, failed almost all of them (3x Stephane Maarek, 1x Tutorial Dojo)."
+  },
+  "fail_650": {
+   "id": "1wt6aba",
+   "title": "Failed AWS Certified Cloud Practitioner (650/1000) \u2014 How should I prepare in 2\u20133 weeks using one resource?",
+   "score": 0,
+   "comments": 9,
+   "created": "2026-09-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wt6aba/",
+   "text": "Unfortunately, I took the exam recently and scored 650/1000, just below the 700 passing score."
+  },
+  "fail_pain": {
+   "id": "1xpu1no",
+   "title": "\u274e\u274e\u274e Successfully Failed My AWS Cloud Practitioner Exam Today  \u274c \u274c \u274c",
+   "score": 32,
+   "comments": 21,
+   "created": "2026-11-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xpu1no/",
+   "text": "After putting in so much effort, seeing that I failed was really painful."
+  },
+  "fail_lessons": {
+   "id": "1xpu1no",
+   "title": "\u274e\u274e\u274e Successfully Failed My AWS Cloud Practitioner Exam Today  \u274c \u274c \u274c",
+   "score": 32,
+   "comments": 21,
+   "created": "2026-11-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xpu1no/",
+   "text": "Failing an exam doesn't mean I failed to learn."
+  },
+  "fail_firehose": {
+   "id": "1rxl475",
+   "title": "Failed the AWS Cloud Practitioner Exam Twice",
+   "score": 21,
+   "comments": 42,
+   "created": "2026-03-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rxl475/",
+   "text": "I've gone over the material and I've even been using flash cards but it's like drinking from a firehose there's too much information to retain and the questions feel too vague for me to put a finger on any one correct answer."
+  },
+  "fail_under": {
+   "id": "1v4k8ub",
+   "title": "From Failure to Certification: My AWS Cloud Practitioner Journey",
+   "score": 16,
+   "comments": 3,
+   "created": "2026-07-23",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1v4k8ub/",
+   "text": "At first, I underestimated the exam because I thought it was one of the easiest certifications in cloud computing."
+  },
+  "retake_persist": {
+   "id": "1nvvmfv",
+   "title": "Passed AWS CCP on my 2nd attempt!",
+   "score": 14,
+   "comments": 6,
+   "created": "2025-10-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nvvmfv/",
+   "text": "To anyone else who didn't pass on the first try: don't give up and try again!"
+  },
+  "proctor_load": {
+   "id": "1vez0yk",
+   "title": "Passed CCP !",
+   "score": 53,
+   "comments": 10,
+   "created": "2026-08-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vez0yk/",
+   "text": "Also, during the online exam, I had a problem where I got stuck loading when trying to get to the next page."
+  },
+  "proctor_restart": {
+   "id": "1vez0yk",
+   "title": "Passed CCP !",
+   "score": 53,
+   "comments": 10,
+   "created": "2026-08-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vez0yk/",
+   "text": "I asked the proctor and he said he'll restart my session which I waited for 10-15 mins but never happened, and I seemed to lose connection cus they were not answering my alerts anymore."
+  },
+  "webcam": {
+   "id": "1s55ows",
+   "title": "Certified Cloud Practitioner - A very stressful pass",
+   "score": 11,
+   "comments": 2,
+   "created": "2026-03-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1s55ows/",
+   "text": "Today when I did the tests during my check-in my webcam completely refused to work, it was constantly saying webcam was not available."
+  },
+  "center_hassle": {
+   "id": "1ulks47",
+   "title": "Passed the AWS CLF-C02 at 18, Here's How I Did It (My first Certification)",
+   "score": 31,
+   "comments": 7,
+   "created": "2026-07-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ulks47/",
+   "text": "It was completely hassle-free, I didn't have to worry about my webcam or room setup (I heard it's a pain in the ass), and I actually had a fun day because the test center was in the city."
+  },
+  "center_table": {
+   "id": "1xja6cg",
+   "title": "Passed CLF-C02 in under 2 weeks: resources I used and what actually mattered",
+   "score": 15,
+   "comments": 4,
+   "created": "2026-10-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xja6cg/",
+   "text": "If you're worried about the online proctoring checks (webcam, clearing your room, getting flagged for looking away), a test centre takes all of that off the table."
+  },
+  "center_smooth": {
+   "id": "1tsqlst",
+   "title": "Passed Cloud Practitioner",
+   "score": 75,
+   "comments": 6,
+   "created": "2026-05-31",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1tsqlst/",
+   "text": "I took the exam at an authorized test center and the entire experience was smooth and professional."
+  },
+  "result_1030": {
+   "id": "1uh0t1s",
+   "title": "Passed my AWS CLF-C02 today but (read body)",
+   "score": 13,
+   "comments": 10,
+   "created": "2026-06-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uh0t1s/",
+   "text": "My exam was finished at 10:30 AM today and my results have still not come in the mail unlike others that I have spoken to."
+  },
+  "result_portal": {
+   "id": "1uh0t1s",
+   "title": "Passed my AWS CLF-C02 today but (read body)",
+   "score": 13,
+   "comments": 10,
+   "created": "2026-06-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uh0t1s/",
+   "text": "Right now after waking up since there was no mail my anxiety went through the roof and I quickly logged in on the official certmetric website and there I was showing I passed and I downloaded my certificate."
+  },
+  "stat_flag": {
+   "id": "1uh0t1s",
+   "title": "Passed my AWS CLF-C02 today but (read body)",
+   "score": 13,
+   "comments": 10,
+   "created": "2026-06-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uh0t1s/",
+   "text": "Now to tell a bit about myself I am a very anxious person especially these days because of something I read about the statistical anomaly flag put by AWS and I was so anxious and more worried about not getting banned from AWS that I can't tell you."
+  },
+  "result_days": {
+   "id": "1vldayx",
+   "title": "Passed AWS CLF-C02",
+   "score": 14,
+   "comments": 7,
+   "created": "2026-08-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vldayx/",
+   "text": "I know scorecards take 1-5 days to arrive but do we not recieve any email confirmation of sorts?"
+  },
+  "voucher_refund": {
+   "id": "1tzfnhs",
+   "title": "Passed my clf-co2",
+   "score": 25,
+   "comments": 1,
+   "created": "2026-06-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1tzfnhs/",
+   "text": "I originally booked my exam on May 14 and later cancelled it on May 20 because I found a voucher code that made the exam much cheaper."
+  },
+  "promo_free": {
+   "id": "1y8eh6k",
+   "title": "Passed CCP (CLF-C02)",
+   "score": 24,
+   "comments": 4,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8eh6k/",
+   "text": "I did AI Practitioner first because of the promo I saw here \u2014 pass AI Practitioner and get CCP free."
+  },
+  "retake_offer": {
+   "id": "1qjqu64",
+   "title": "Passed Cloud Practitioner 967/1000 on first try, but\u2026",
+   "score": 92,
+   "comments": 14,
+   "created": "2026-01-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qjqu64/",
+   "text": "I came later when learning about the global retake offer before Christmas, and registered for the next available session in a local test center (a month later)."
+  },
+  "free_voucher": {
+   "id": "1wxgkoe",
+   "title": "Passed AWS Certified Cloud Practitioner using the free voucher from OutSystem's build campaign",
+   "score": 2,
+   "comments": 8,
+   "created": "2026-10-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wxgkoe/",
+   "text": "Used the free exam voucher OutSystems was giving out as part of their AI agent build campaign, so figured I'd share in case others here find that route useful too."
+  }
+ },
+ "practice_pairs": [
+  {
+   "id": "1u5ergt",
+   "practice": "52\u201362% a few days out",
+   "outcome": "Pass, studied over a week",
+   "score": "729",
+   "quotes": [
+    "pair_52"
+   ]
+  },
+  {
+   "id": "1sc190i",
+   "practice": "Mock scores 68\u201385%",
+   "outcome": "Pass, 3 weeks (~45 hours)",
+   "score": "858",
+   "quotes": [
+    "pair_mock",
+    "pair_3weeks"
+   ]
+  },
+  {
+   "id": "1oe3q9j",
+   "practice": "Two practice exams 50% and 60%; official sample about 60%",
+   "outcome": "Pass in about 30 minutes",
+   "score": "712",
+   "quotes": [
+    "pair_60"
+   ]
+  },
+  {
+   "id": "1qjqu64",
+   "practice": "TD 60% upwards, later 70ish; Maarek 70ish to 90%+ on repetition",
+   "outcome": "Pass on first try",
+   "score": "967",
+   "quotes": [
+    "maarek_binge"
+   ]
+  },
+  {
+   "id": "1nj8a3a",
+   "practice": "Failed almost all mocks (3x Maarek, 1x TD)",
+   "outcome": "Pass after one week and 24 study hours",
+   "score": "not stated",
+   "quotes": [
+    "pair_failedmocks",
+    "pair_1week"
+   ]
+  },
+  {
+   "id": "1mhlfrt",
+   "practice": "About 700\u2013800 practice questions",
+   "outcome": "Pass, 3\u20134 days",
+   "score": "963",
+   "quotes": [
+    "pair_3days"
+   ]
+  },
+  {
+   "id": "1x29dpw",
+   "practice": "Maarek and Tutorials Dojo; reviewed wrong and guessed answers",
+   "outcome": "Pass, 4 weeks",
+   "score": "1000",
+   "quotes": [
+    "pair_4weeks",
+    "review_all"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "<=2 weeks",
+   "detail": "Two days, 12\u201314 hours, Claude Code and one official pre-test",
+   "id": "1wxf2nc",
+   "score": "751",
+   "quotes": [
+    "pair_2days"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "Five days of Claude-generated notes; no videos",
+   "id": "1vq1rci",
+   "score": "not stated",
+   "quotes": [
+    "notes_5days"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "One week, 24 hours, despite failing almost all mocks",
+   "id": "1nj8a3a",
+   "score": "not stated",
+   "quotes": [
+    "pair_1week"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "3\u20134 weeks from zero cloud experience",
+   "id": "1lyp5kq",
+   "score": "912",
+   "quotes": [
+    "pair_34weeks"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "Four weeks alongside a full-time engineering job",
+   "id": "1x29dpw",
+   "score": "1000",
+   "quotes": [
+    "pair_4weeks"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "Six weeks, 62 hours tracked",
+   "id": "1twy5fq",
+   "score": "821",
+   "quotes": [
+    "pair_6weeks"
+   ]
+  },
+  {
+   "window": "4+ months",
+   "detail": "Putting off a voucher for a year, then weekend study from September",
+   "id": "1wwh2b3",
+   "score": "844",
+   "quotes": [
+    "timereview"
+   ]
+  }
+ ]
+}

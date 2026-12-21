@@ -1,0 +1,165 @@
+\ManualPart{number={1}, title={What Test-Takers Report},
+ deck={What the exam felt like, what was on it, and what went wrong.},
+ contents={1\quad The exam experience\\ 2\quad Question mix\\ 3\quad Exam day, booking and invalidation}}
+
+\section{The exam experience}
+
+\subsection{Difficulty}
+
+Most posts say the same thing. The exam is harder than the practice tests suggest, but it is passable. The questions are long. The wrong answers are plausible. Two services often fit the question, and one detail decides the answer.
+
+\begin{clarifybox}
+``During the exam, I honestly couldn't tell if I would pass. Many questions felt 50/50.''\\
+\hfill --- 911/1000 scorer, March 2026
+\end{clarifybox}
+
+\begin{clarifybox}
+``From 65 questions I got 50+ questions like high school essays.''\\
+\hfill --- pass, 809/1000
+\end{clarifybox}
+
+\subsection{Exam facts}
+
+Table~\ref{tab:format} lists the facts that test-takers report.
+
+\begin{manualtable}[caption={Exam and booking facts from the posts},label=tab:format]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Reported detail\\\midrule
+Questions & 65 scored questions, single and multiple response\\
+Time & 130 minutes. Non-native English speakers can request 30 extra minutes (the ESL extension), asked for when you book\\
+Pass mark & 720 out of 1000 (scaled score)\\
+Question style & Long scenario stems; 42 reports mention long questions\\
+Review & You can flag a question and go back to it before you submit; 104 reports mention flagging or review\\
+Result & A result email follows the exam; 180 reports mention result timing or delays\\
+Delivery & Pearson VUE test centre, or OnVUE online proctored. 53 reports mention test centres and 82 mention online proctoring\\
+Booking & Vouchers and discount campaigns are common; 195 reports mention retaking or failing\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{Time is the limit}
+
+130 minutes for 65 questions is about two minutes per question. 14 reports mention running out of time or nearly doing so, and 58 mention time discipline. Posts that describe the clock point to three problems.
+
+\begin{itemize}
+\item \textbf{Slow first pass.} ``The last step is very important because I spent 130 minutes in the first 40 questions and then had to go in the 8th gear to finish the last 25 questions in 20 minutes.''
+\item \textbf{Flagged questions left behind.} ``Marked 12 questions for review but ran out of time to revist them - realized I should have practiced tests in timed mode.''
+\item \textbf{Rushing the end.} ``Exam day I still ran out of time and had to rush the last twenty questions.''
+\end{itemize}
+
+\begin{impbox}
+``Time management is everything --- aim to finish your first round by \textasciitilde1h45m.'' Finish the first pass early; keep the last part of the exam for flagged questions.
+\end{impbox}
+
+\subsection{What the questions test}
+
+The high-score reports repeat one method. It is about decisions, not service trivia.
+
+\begin{enumerate}
+\item Read the last sentence first. It holds the requirement: lowest cost, least effort, highest availability, or must stay private.
+\item Remove the options that break one hard requirement.
+\item Compare what is left with the trade-off the question names.
+\item If only one option is a managed service, it is usually the intended answer.
+\end{enumerate}
+
+\section{Question mix}
+
+Figure~\ref{fig:topics} counts service and topic names across the 680 reports. Storage, cost, networking, compute, serverless and databases sit at the top. Niche services appear in the tracked themes, but rarely as the whole question.
+
+\begin{manualfigure}[type={Chart}, title={Services and topics named per 680 exam reports}, label=fig:topics,
+ caption={Posts naming each of the 20 tracked services or topics (of 680 reports). Blue marks the seven themes named in 75 or more reports, teal the next four, and plum the remaining nine. One report can name several topics; word matching is approximate.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=5.6pt, bar shift=0pt, width=0.84\linewidth, height=11cm,
+  enlarge y limits=0.03, xmin=0, xmax=170,
+  xlabel={reports naming the topic}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=false, xmajorgrids=true,
+  grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,20},
+  yticklabels={{S3}, {Cost / pricing}, {VPC / networking}, {EC2 / ASG / EBS},
+    {Lambda / serverless}, {RDS / Aurora}, {IAM / policies},
+    {SQS / SNS / EventBridge}, {Route 53 / CloudFront}, {ECS / EKS / Fargate},
+    {Storage Gateway / EFS / FSx}, {DR / backup}, {Security services},
+    {Monitoring / logging}, {Hybrid / DX / VPN / TGW}, {Analytics / Glue / Athena},
+    {Organizations / SCP}, {KMS / encryption}, {ML / AI services},
+    {Migration / DMS / Snowball}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {
+ (136,1) (114,2) (110,3) (108,4) (88,5) (81,6) (75,7)};
+\addplot[fill=ChartAqua!70,draw=ChartAqua] coordinates {
+ (65,8) (65,9) (53,10) (47,11)};
+\addplot[fill=ChartPlum!45,draw=ChartPlum] coordinates {
+ (39,12) (34,13) (32,14) (29,15) (27,16) (21,17) (20,18) (19,19) (18,20)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\clearpage
+\subsection{Services named in first-hand reports}
+
+The table below groups first-hand recall sentences from the reports. Use it as a reading list. Do not use it as a prediction.
+
+\begin{manualtable}[caption={Services and features named in exam-recall posts},label=tab:recall]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Group & Named in reports\\\midrule
+Storage & S3 (lifecycle, policies, replication, Object Lock), EFS vs EBS vs FSx, Storage Gateway, Glacier classes\\
+Compute & EC2 families and purchase options, ASG, ALB vs NLB, ECS and Fargate\\
+Serverless & Lambda, API Gateway, Step Functions, DynamoDB (DAX, GSI)\\
+Networking & VPC design, endpoints, NAT gateway, peering, Direct Connect, VPN, Transit Gateway, Route 53 policies\\
+Data & RDS vs Aurora, Multi-AZ vs read replica, ElastiCache, Kinesis\\
+Integration & SQS standard vs FIFO, SNS fan-out, EventBridge rules\\
+Security & IAM policies and roles, KMS keys, SCPs (Service Control Policies, which cap account permissions), Cognito, WAF, GuardDuty\\
+Management & CloudWatch vs CloudTrail, Config, Trusted Advisor, Organizations, Control Tower\\
+Analytics & Glue and Glue Catalog, Lake Formation, Athena, Redshift\\
+Cost & Cost Explorer, Savings Plans, spot vs on-demand, data transfer\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{tipbox}
+The tail is real but thin: 21 reports name Organizations or SCPs, 20 name KMS or encryption, and 19 name ML or AI services. With one month, learn the purpose of each service and its one main difference. Skip the console detail.
+\end{tipbox}
+
+\section{Exam day, booking and invalidation risks}
+
+\subsection{Online proctoring and invalidation}\label{sec:inval}
+
+Nine selected threads mention invalidation or data forensics. Seven name statistical anomalies and five name data forensics. Six mention online or remote exams and five mention test centres or in-person exams; eight mention an appeal, two note a 14-day appeal window, and two report a pass on retake.
+
+Online threads describe an email with no warning during the exam. In the 8 December thread (60 comments), the author took the exam online on 7 December: ``I took my first AWS Solutions Architect Associate (SAA-C03) exam on December 7, 2026, through Pearson VUE online proctoring from home.'' The author added: ``I was never interrupted or warned by the proctor during the exam.'' A 30 November post was invalidated ``12 hours later'' after a 67-minute exam and had already raised an appeal ticket. A 22 October post was invalidated after about 60 minutes without a preliminary result; the email said the author could ``appeal within 14 days'' and could retake at a physical test centre. A 19 September thread reported that the online proctor ``did not raise a single issue, warning, or flag during the entire duration of the exam.''
+
+Test centres were not immune either. In a 20 August thread, the author took the exam at a physical centre, spent too much time on the first 18 questions, panicked and rushed; 16 hours later a data-forensics email invalidated the score and restricted the author to in-person centres. A 30 April post from a centre said ``The proctor was absent during my exam.'' The appeal was denied, AWS issued a free retake voucher, and the author retook the exam on April 24 and passed. The author of a 19 April post was invalidated three months after a centre exam, then passed again with 843/1000. A November 2025 post from a test centre received the invalidation email three weeks later. A late-October online thread submitted its appeal on 27 October and wrote that, as of 30 October, it had still received no confirmation or feedback.
+
+\begin{manualtable}[caption={Selected invalidation and data-forensics threads},label=tab:inval]
+\begin{tabularx}{\linewidth}{@{}l l X@{}}
+\toprule
+Posted & Setting & Report\\\midrule
+8 Dec 2026 & Online & \href{https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/}{Invalidated after 7 Dec online exam; no proctor warning; appeal window 14 days}\\
+30 Nov 2026 & Not stated & \href{https://www.reddit.com/r/AWSCertifications/comments/1y92jav/}{Invalidated 12 hours after a 67-minute exam; appeal ticket raised}\\
+29 Oct 2026 & Online & \href{https://www.reddit.com/r/AWSCertifications/comments/1xit8de/}{Appeal submitted 27 Oct; no confirmation or feedback by 30 Oct}\\
+22 Oct 2026 & Online & \href{https://www.reddit.com/r/AWSCertifications/comments/1xc92wb/}{About 60 minutes, no preliminary result; 14-day appeal; remote restriction; retake at centre}\\
+19 Sep 2026 & Online & \href{https://www.reddit.com/r/AWSCertifications/comments/1wkp9gu/}{No proctor warning or flag; appeal submitted}\\
+20 Aug 2026 & Test centre & \href{https://www.reddit.com/r/AWSCertifications/comments/1vt84lq/}{Rushed after first 18 questions; data forensics 16 hours later; in-person restriction}\\
+30 Apr 2026 & Test centre & \href{https://www.reddit.com/r/AWSCertifications/comments/1szsnmn/}{Proctor absent; appeal denied; free retake voucher; retook 24 Apr and passed}\\
+19 Apr 2026 & Test centre & \href{https://www.reddit.com/r/AWSCertifications/comments/1sq0x2j/}{Invalidated three months later; passed again with 843/1000}\\
+11 Nov 2025 & Test centre & \href{https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/}{Exam taken 24 Oct; invalidation email three weeks later}\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+A 3 December follow-up sits outside the 680-report sample because its title does not name the exam. The author updated a 16 October online invalidation: ``Once I was able to book a test center slot, I put my head down, prepped again, went in person, and cleared the exam.''
+
+\begin{warnbox}
+If a test centre is within reach, the record in this sample favours the centre, but a centre is not a guarantee. Clear the room before an online exam. Keep your hands visible and still. Do not talk to yourself. Keep your own recording of the room. If an invalidation email arrives, note the appeal deadline: the cited emails say 14 days. Appeal with course and practice evidence, ask the centre to preserve CCTV footage, and ask for the specific finding. 3 reports mention an exam stopped or terminated.
+\end{warnbox}
+
+\subsection{Booking costs}
+
+\begin{itemize}
+\item Vouchers and deadlines can compress preparation. One fail report found out about a 50\% discount on 5 November and had to sit the exam by 17 November. A giveaway was advertised until 13 December, and an AWS ETC shutdown coupon appeared on 11 December.
+\item 195 reports mention retaking or failing. Check the expiry date on any retake voucher before you book.
+\item 180 reports mention result timing or delays. A delay alone does not tell you the result; wait for the email or the certification portal.
+\end{itemize}

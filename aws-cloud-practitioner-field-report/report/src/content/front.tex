@@ -1,0 +1,85 @@
+\FieldReportCover{%
+ eyebrow={AWS CERTIFIED CLOUD PRACTITIONER},%
+ meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ titleone={CLF-C02},%
+ titletwo={Field Report},%
+ subtitle={What test-takers report about the CLF-C02 exam.},%
+ metricone={8,954},%
+ metriconelabel={POSTS CRAWLED},%
+ metrictwo={203},%
+ metrictwolabel={DETAILED REPORTS},%
+ metricthree={37},%
+ metricthreelabel={PUBLISHED SCORES},%
+ tagonelabel={EVIDENCE},%
+ tagtwolabel={RESOURCES},%
+ tagthreelabel={TIMING},%
+ tagfourlabel={STUDY PLAN},%
+ companion={Companion data: 8,954 posts \textperiodcentered\ 203 reports \textperiodcentered\ 2,620 comments \textperiodcentered\ 37 scores.},%
+ footereyebrow={CLF-C02 \textperiodcentered\ FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ footertitle={CLF-C02 Field Report},%
+ footersub={Evidence from r/AWSCertifications \textperiodcentered\ June 2025 -- December 2026},%
+ footermeta={203 REPORTS \textperiodcentered\ 37 SCORES},%
+ footerlineone={Independent study material.},%
+ footerlinetwo={Not an official Amazon Web Services publication.}%
+}
+\clearpage
+\markboth{Contents}{Contents}
+\tableofcontents
+\clearpage
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+\markboth{Executive summary}{Executive summary}
+
+\begin{recentupdates}
+\textbf{Recent window (1--17 December 2026).}
+The shared crawl added 206 raw posts for 1--17 December; one met the CLF-C02 selection filters and entered the sample: a \href{https://www.reddit.com/r/AWSCertifications/comments/1ybchxg/}{2 December Tutorials Dojo advice thread} (3 points, 8 comments). The selected CLF sample therefore ends on 2 December 2026, while the crawl runs to 17 December. This is the first edition; there is no earlier CLF edition to compare.
+\end{recentupdates}
+
+\begin{enumerate}
+\item \textbf{The evidence base is 203 reports.} A shared crawl of 8,954 posts produced 1,042 CLF title matches. After 53 other-certificate title exclusions, 41 manual exclusions, 465 short or removed bodies and 280 low-engagement posts, 203 reports remained. All 203 selected threads were read: 2,620 comments after AutoModerator boilerplate was dropped.
+\item \textbf{Title outcomes lean strongly to passing.} 140 of the 203 titles claim a pass, 5 claim a fail and 58 make neither claim. This is a self-selected sample, not a pass rate.
+\item \textbf{Reported scores are high.} 37 posts give a scaled score. The median is 805/1000 and the mean is 817.5; scores run from 650 to 1000. 36 are at or above the 700 pass mark and one is below it. The 10th percentile is 711 and the 90th is 963.
+\item \textbf{Short study windows are common.} 81 reports mention two weeks or less, 27 mention three to six weeks, 21 mention two to three months and 12 mention four months or more. Reports can match more than one window.
+\item \textbf{One course and one practice bank dominate.} Practice exams appear in 168 of 203 reports, Stephane Maarek's Udemy course in 126 and Tutorials Dojo in 99. 70 reports mention both Tutorials Dojo and Maarek.
+\item \textbf{Practice scores are a weak signal.} One 729 scorer was hitting 52--62\% a few days out; one 712 scorer had 50\% and 60\% on two practice exams; another passed after failing almost all mocks. A 1000 scorer reviewed every wrong answer and every lucky guess.
+\item \textbf{The exam rewards breadth and careful reading.} Databases (61 reports), billing and pricing (54), compute (42), storage (34) and CAF and migration strategies (33) lead the tracked themes. Billing, shared responsibility, exact wording and newer services recur in recall posts.
+\item \textbf{The clock is generous, not irrelevant.} The exam is 65 questions in 90 minutes (50 scored and 15 unscored). 9 reports mention flagging or review, 7 mention time discipline and one mentions running out of time.
+\item \textbf{Online delivery has friction.} 34 reports mention online proctoring and 21 mention a test centre. One selected thread mentions anxiety about the statistical anomaly flag and a delayed email; no selected thread reports an actual invalidation.
+\item \textbf{The official frame.} CLF-C02 has 65 questions (50 scored, 15 unscored), 90 minutes, a pass mark of 700/1000, a \$100 fee, a 30-minute ESL extension, no labs, and domain weights of 24/30/34/12\% for cloud concepts, security and compliance, cloud technology and services, and billing, pricing and support.
+\item \textbf{A 30-day plan fits the evidence.} Section~\ref{sec:plan} turns the reports into four weeks, decision triggers and an exam-day checklist.
+\end{enumerate}
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}
+\markboth{How to read this report}{How to read this report}
+
+This report answers two questions. What should you expect on the CLF-C02 exam? What should you do in the month before you take it?
+
+The evidence is public text from people who took the exam. It is not vendor marketing. Every count in this report comes from \texttt{data/summary.json}; the scripts that build it are in \texttt{scripts/}.
+
+\subsection*{Data}
+
+A script collected posts from r/AWSCertifications through the Arctic Shift archive API. It then kept only posts that name the exam. Table~\ref{tab:data} shows the sample. The counts come from word matching, so read them as approximate.
+
+\begin{manualtable}[caption={Sample and filters},label=tab:data]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Count\\\midrule
+Posts crawled (1 June 2025 -- 17 December 2026) & 8{,}954\\
+Title matches for CLF, CCP or Cloud Practitioner & 1{,}042\\
+... after excluding 53 other-certificate-first titles & 989\\
+... after 41 manual exclusions (vendor, dump, career, duplicate) & 948\\
+... with a body of 300+ characters (465 removed or short) & 483\\
+... kept for analysis (10+ points or 8+ comments; 280 removed) & 203\\
+Comment threads read & 203\\
+Comments read after AutoModerator removal & 2{,}620\\
+Posts with a numeric CLF-C02 score & 37\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+The sample is self-selected. People who pass write more often than people who fail. High scorers write more often than low scorers. 36 of the 37 reported scores are at or above the 700 pass mark. Those numbers describe the writers, not your chance of passing.
+\end{notebox}

@@ -1,0 +1,103 @@
+\section*{Score distribution}
+\addcontentsline{toc}{section}{Score distribution}
+
+Figure~\ref{fig:scores} groups the 143 published scores. Scores run from 679 to 996; the median is 807 and the mean is 808.3. The pass mark is 720: 11 reported scores sit below it and 132 sit at or above it.
+
+\begin{manualfigure}[type={Chart}, title={Reported scores, 143 test-takers}, label=fig:scores,
+ caption={Scores from the analysed posts, one per post. Rose is below the 720 pass mark; amber is 720--779; green is 780--859; teal is 860--899; blue is 900 and above. One post with conflicting title and body scores and 3 posts whose only scaled scores were earlier failed attempts (despite a later pass) are excluded.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, bar width=18pt, bar shift=0pt, width=0.82\linewidth, height=5.8cm,
+  ymin=0, ymax=55, xmin=0.4, xmax=6.6,
+  ylabel={test-takers}, ylabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  xtick={1,...,6},
+  xticklabels={{under 720}, {720--779}, {780--819}, {820--859}, {860--899}, {900--1000}}]
+\addplot[fill=ChartRose!85,draw=ChartRose] coordinates {(1,11)};
+\addplot[fill=ChartAmber!85,draw=ChartAmber] coordinates {(2,27)};
+\addplot[fill=ChartGreen!75,draw=ChartGreen] coordinates {(3,47) (4,35)};
+\addplot[fill=ChartAqua!80,draw=ChartAqua] coordinates {(5,13)};
+\addplot[fill=ChartBlue!80,draw=ChartBlue] coordinates {(6,10)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\clearpage
+\clearpage
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the ten highest-ranked reports. Each title links to the original post. Read them before you plan, not in the last week.
+
+\begin{manualtable}[caption={Highest-ranked reports in the sample (titles shortened)},label=tab:posts]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+324 & \href{https://www.reddit.com/r/AWSCertifications/comments/1rivnsj/}{If you are preparing for SAA, read this first (911)} & 84\\
+318 & \href{https://www.reddit.com/r/AWSCertifications/comments/1whqoua/}{The score I never expected for my SAA} & 123\\
+317 & \href{https://www.reddit.com/r/AWSCertifications/comments/1ozd42o/}{How I scored 933/1000: preparation strategy} & 55\\
+270 & \href{https://www.reddit.com/r/AWSCertifications/comments/1lhyho1/}{Passed my SAA exam yesterday} & 53\\
+225 & \href{https://www.reddit.com/r/AWSCertifications/comments/1q4mwg0/}{Passed SAA-C03 with 996} & 45\\
+206 & \href{https://www.reddit.com/r/AWSCertifications/comments/1x3y7qs/}{Passed Cloud, AI and SAA certifications within 2 weeks} & 34\\
+200 & \href{https://www.reddit.com/r/AWSCertifications/comments/1nxq95j/}{Read this before SAA-C03 -- don't make the same mistake} & 65\\
+188 & \href{https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/}{Revoked certification: SAA} & 105\\
+184 & \href{https://www.reddit.com/r/AWSCertifications/comments/1oha3g7/}{From plumber to cloud architect (960)} & 60\\
+181 & \href{https://www.reddit.com/r/AWSCertifications/comments/1mdi6uf/}{Pretty proud with my solution architect associate score} & 32\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section{Method and limits}
+
+\subsection{Method}
+
+A script collected posts from the Arctic Shift archive API for 1 June 2025 to 17 December 2026. Of 8,954 posts, 2,275 matched the title pattern. Removing 111 pure SAP/Professional titles left 2,164; a body of at least 300 characters left 1,325; the engagement filter (15+ points or 12+ comments) left 680. Comments were collected for the 180 highest-engagement reports: 6,468 comments. Counts come from case-insensitive word matching; repeated advice inside one post counts once per post.
+
+Scores use at most one scaled score per post. The extractor skips practice, mock, hypothetical, other-certification and third-party contexts, and keeps the highest eligible score. A post whose title claims a pass but whose only numeric score is below 720 is treated as a prior failed attempt and excluded. One post with conflicting title and body scores was excluded, and percentages were not converted. Quoted sentences were checked against the stored text in \texttt{data/summary.json}.
+
+\subsection{Limits}
+
+\begin{itemize}
+\item \textbf{Survivorship.} People who fail post less often. 132 of the 143 reported scores are at or above 720; that shows who writes, not your chance of passing.
+\item \textbf{Recall bias.} Authors describe what they noticed. Memorable services, such as Lake Formation, get more weight than they deserve.
+\item \textbf{Missing content.} Deleted and removed posts are excluded. Comments were read only for the 180 highest-engagement reports, and some archive threads are not complete.
+\item \textbf{Self-report.} Scores and outcomes are taken as posted and were not verified with AWS. Where a post reports several attempts, only one score is counted.
+\item \textbf{No vendor material.} This report uses no exam dumps and no live exam questions. It summarises public posts only.
+\end{itemize}
+
+All posts discuss SAA-C03. Use this report for strategy and order of work; use the official AWS exam guide for the current domain weights, question format and any later exam version.
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This edition updates the 30 November 2026 report with posts through 17 December 2026 and rebuilds the cover, figures and invalidation section.
+
+\begin{manualtable}[caption={Edition comparison},label=tab:changelog]
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Item & 30 Nov 2026 & 18 Dec 2026\\\midrule
+Posts crawled & 8{,}731 & 8{,}954\\
+Title matches & 2{,}224 & 2{,}275\\
+Detailed reports & 678 & 680\\
+Comment threads read & 71 & 180\\
+Comments read & 3{,}354 & 6{,}468\\
+Published scores & 103 & 143\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What changed}
+
+\begin{itemize}
+\item \textbf{Crawl extended.} The window now runs to 17 December 2026. The 1--17 December window added 206 raw posts, of which 9 met the selection filters.
+\item \textbf{Cover rebuilt.} The cover now follows the report template: cream grid, navy and brown bands, the SAA badge, three headline metrics and four colour tags.
+\item \textbf{Charts refreshed.} The question-mix, resource and score charts use the current sample. A new study-window diagram shows the 180, 108, 149 and 84 reports in each window.
+\item \textbf{Score audit.} The score count rose from 103 to 143 after the single-score audit and the new posts. One conflicting post and 3 prior-attempt-only scores were excluded.
+\item \textbf{Invalidation expanded.} The section now covers the 9 selected invalidation threads, the 3 December test-centre follow-up and an appeal checklist.
+\item \textbf{Recent updates.} A recent-updates box in the Executive summary highlights the December posts and voucher activity, and this changelog closes the report.
+\end{itemize}

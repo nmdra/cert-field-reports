@@ -1,0 +1,170 @@
+\ManualPart{number={1}, title={What Test-Takers Report},
+ deck={What the exam felt like, what was on it, and what went wrong.},
+ contents={1\quad The exam experience\\ 2\quad Question mix\\ 3\quad Exam day, booking and result delays}}
+
+\section{The exam experience}
+
+\subsection{Difficulty}
+
+The reports do not agree that the exam is trivial. Many describe it as a breadth test: fair questions, broad coverage and occasional scenario stems that reward careful reading more than deep hands-on skill.
+
+\begin{clarifybox}
+``In my opinion, the exam is not quite as easy as some people make it sound.''\\
+\hfill --- pass, 52 points
+\end{clarifybox}
+
+\begin{clarifybox}
+``This one leaned more into core AWS services and account/billing fundamentals than deep technical stuff, so it rewarded knowing the breadth over the depth.''\\
+\hfill --- pass, 69 points
+\end{clarifybox}
+
+A 703 scorer who used Maarek and Tutorials Dojo wrote: ``Was getting 75\%+ mostly still its a bare pass.'' The exam is passable with standard preparation, but the margin can be thin.
+
+\subsection{Exam facts}
+
+Table~\ref{tab:format} lists the official frame and the delivery details that test-takers report. The counts in the right column come from the 203 selected reports.
+
+\begin{manualtable}[caption={Exam and delivery facts},label=tab:format]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Detail\\\midrule
+Questions & 65 total: 50 scored and 15 unscored; single and multiple response\\
+Time & 90 minutes; a 30-minute ESL extension is available if English is not your first language\\
+Pass mark & 700 out of 1000 (scaled score)\\
+Fee & \$100 (official list price)\\
+Labs & None; multiple-choice and multiple-response questions only\\
+Domains & Cloud Concepts 24\%, Security and Compliance 30\%, Cloud Technology and Services 34\%, Billing, Pricing and Support 12\%\\
+Delivery & Pearson VUE test centre or OnVUE online proctored; 21 reports mention test centres and 34 mention online proctoring\\
+Results & 57 reports mention result timing or delays; 30 mention a reported score\\
+Retakes & 44 reports mention retaking or failing; 1 report mentions running out of time\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The clock}
+
+90 minutes for 65 questions is well under two minutes per question. The reports confirm that many people finish early enough to review. One 858 scorer wrote: ``Finished in about 70 minutes, had time to go back and review''. Another 712 scorer finished in about 30 minutes and saw the result immediately.
+
+\begin{itemize}
+\item \textbf{Use the review pass.} A 844 scorer wrote: ``What probably made me pass the exam was I reviewed my answers 3x since I finished the initial pass at around 50 mins so I had 40 mins left for review.''
+\item \textbf{Flag, do not stall.} 9 reports mention flagging or review and 7 mention time discipline. One report mentions actually running out of time; the fixed 90-minute clock is the constraint to respect.
+\item \textbf{Read for the deciding words.} An 858 scorer: ``Pay attention to exact wording - ``most cost-effective'' and ``fastest'' lead to different answers''.
+\end{itemize}
+
+\begin{impbox}
+The 30-minute ESL extension is requested when you book. If English is not your first language, request it before exam day rather than during check-in.
+\end{impbox}
+
+\subsection{What the questions test}
+
+The recall posts point to breadth, service recognition and scenario reading rather than deep architecture design.
+
+\begin{enumerate}
+\item Read the last sentence first. It carries the requirement: most cost-effective, highly available, least operational overhead, or a specific support-plan feature.
+\item Remove options that clearly break the requirement. Many reports say two choices can be eliminated quickly once the basics are solid.
+\item Use the domain weights as a map, not a guarantee. Security and compliance and cloud technology and services carry the most weight in the exam guide.
+\item Practise explaining the difference between look-alike services in one sentence. That is what the practice questions reward.
+\end{enumerate}
+
+\begin{tipbox}
+One recall comment listed the recurring cluster: EC2 pricing, S3 storage classes, IAM, RDS, cost and billing tools, Trusted Advisor, the shared responsibility model, Regions and Availability Zones, and the security services. Treat it as a revision checklist, not a leak.
+\end{tipbox}
+
+\section{Question mix}
+
+Figure~\ref{fig:topics} counts service and topic names across the 203 reports. Databases, billing, compute, storage, CAF and migration strategies, and IAM and shared responsibility sit at the top. One report can name several topics.
+
+\begin{manualfigure}[type={Chart}, title={Services and topics named per 203 exam reports}, label=fig:topics,
+ caption={Posts naming each of the 20 tracked services or topics (of 203 reports). Blue marks the five themes named in 33 or more reports, teal the next four, and plum the remaining eleven. One report can name several topics; word matching is approximate.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=5.6pt, bar shift=0pt, width=0.84\linewidth, height=11cm,
+  enlarge y limits=0.03, xmin=0, xmax=70,
+  xlabel={reports naming the topic}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=false, xmajorgrids=true,
+  grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,20},
+  yticklabels={{Databases}, {Billing / pricing / cost tools}, {Compute}, {Storage},
+    {CAF / migration}, {IAM / MFA / roles}, {Shared responsibility},
+    {Security / compliance services}, {Serverless / containers}, {Networking},
+    {Support plans}, {Well-Architected Framework}, {AI / ML services},
+    {Management / governance}, {Application integration}, {Encryption / KMS},
+    {Cloud benefits}, {Global infrastructure}, {Migration services},
+    {Analytics / Glue / Athena}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {
+ (61,1) (54,2) (42,3) (34,4) (33,5)};
+\addplot[fill=ChartAqua!70,draw=ChartAqua] coordinates {
+ (27,6) (27,7) (24,8) (21,9)};
+\addplot[fill=ChartPlum!45,draw=ChartPlum] coordinates {
+ (20,10) (20,11) (19,12) (10,13) (10,14) (9,15) (5,16) (4,17) (4,18) (3,19) (2,20)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\clearpage
+\subsection{Services named in first-hand reports}
+
+The table groups recall sentences from the reports. Use it as a reading list. Do not use it as a prediction.
+
+\begin{manualtable}[caption={Topics and services named in exam-recall posts},label=tab:recall]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Group & Named in reports\\\midrule
+Cloud concepts & Regions, Availability Zones, edge locations, elasticity, scalability, high availability, fault tolerance, cloud economics\\
+Compute & EC2 instance families and purchasing options, Lambda, containers, load balancers, Auto Scaling\\
+Storage & S3 and storage classes, EBS, EFS, Glacier, backup and replication\\
+Databases & RDS, Aurora, DynamoDB, Redshift, ElastiCache\\
+Networking & VPC, subnets, security groups, NACLs, NAT Gateway, VPC endpoints, Route 53, CloudFront\\
+Security & Shared responsibility model, IAM users, roles and policies, MFA, KMS, ACM, WAF, Shield, GuardDuty, Inspector, Macie\\
+Management & CloudWatch, CloudTrail, Config, Trusted Advisor, Systems Manager, Organizations, Control Tower\\
+Billing & Pricing models, Savings Plans, Reserved and Spot Instances, Cost Explorer, Budgets, Cost and Usage Report, support plans\\
+Frameworks & AWS Cloud Adoption Framework (CAF), Well-Architected Framework pillars and design principles\\
+AI and analytics & Bedrock, SageMaker, Rekognition, Comprehend, Glue, Athena, Kinesis\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+The frameworks are a repeated theme in the posts. A 72-point pass wrote: ``Important Note: This exam focuses heavily on the AWS Well-Architected Framework''. A 52-point pass recommended learning both the Cloud Adoption Framework and the Well-Architected Framework thoroughly. One 70-point pass listed CAF among the topics they found difficult, and another described CAF and Well-Architected as easy to underestimate.
+
+\begin{tipbox}
+The long tail is thin: Support plans appear in 20 reports, AI and ML services in 10, analytics in 2 and migration services in 3. With one month, learn the purpose of each service and the one difference that separates it from its nearest look-alike. Skip console detail.
+\end{tipbox}
+
+\section{Exam day, booking and result delays}\label{sec:inval}
+
+\subsection{Online proctoring and test centres}
+
+21 reports mention a test centre and 34 mention online proctoring. The posts divide into smooth experiences and check-in problems, with no single delivery mode winning on every account.
+
+\begin{itemize}
+\item \textbf{Test centres.} A 75-point pass: ``I took the exam at an authorized test center and the entire experience was smooth and professional.'' Another wrote that a centre was ``completely hassle-free'' and removed webcam and room setup worry.
+\item \textbf{Online check-in can go wrong.} One pass got stuck loading during the online exam and had to call Pearson VUE support after the proctor restart did not arrive. Another spent the check-in fighting a webcam that ``completely refused to work'' before it finally passed the system test.
+\item \textbf{Choose deliberately.} A 15-point pass who took a centre wrote: ``If you're worried about the online proctoring checks (webcam, clearing your room, getting flagged for looking away), a test centre takes all of that off the table.''
+\end{itemize}
+
+\subsection{Result delays}
+
+57 reports mention result timing or delays. The reports range from a result on screen immediately after a 30-minute exam to a wait of several hours or longer for the email. One 13-point pass finished at 10:30 AM and had still not received the email when posting; the author logged into the certification portal and found the pass certificate there.
+
+\begin{clarifybox}
+``Right now after waking up since there was no mail my anxiety went through the roof and I quickly logged in on the official certmetric website and there I was showing I passed and I downloaded my certificate.''\\
+\hfill --- pass, 13 points
+\end{clarifybox}
+
+\subsection{Invalidation and anti-dump warnings}
+
+The selected CLF sample contains no thread reporting an actual score invalidation, data-forensics email or appeal. It does contain one June 2026 thread where the author describes anxiety about ``the statistical anomaly flag put by AWS'' while waiting for a delayed result, and says the certification portal already showed a pass. That is a delay and anxiety report, not an invalidation report.
+
+\begin{notebox}
+Do not import the SAA report's invalidation findings into CLF-C02. Separate exam, separate sample. In these 203 CLF threads, the observed risk is result-delay anxiety and check-in friction, not a documented invalidation pattern.
+\end{notebox}
+
+\subsection{Booking and vouchers}
+
+\begin{itemize}
+\item \textbf{Promotions compress decisions.} One pass took AI Practitioner first because of a promotion: ``pass AI Practitioner and get CCP free.'' Another used a free exam voucher from a vendor campaign.
+\item \textbf{Refunds can lag.} One 25-point pass cancelled and rebooked with a cheaper voucher code and then spent the post chasing a refund that Pearson VUE had attempted several times.
+\item \textbf{Retake pressure is real.} 44 reports mention retaking or failing. A 92-point post registered for a local test centre under a holiday retake offer and then studied for the remaining month.
+\end{itemize}

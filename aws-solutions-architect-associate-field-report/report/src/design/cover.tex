@@ -1,0 +1,194 @@
+% Cover for the SAA-C03 field report.
+% Geometry and palette follow the study-edition cover: cream grid, navy/brown
+% bands, oversized two-line title, three metrics, four colour tags, footer band.
+\usepackage{fontspec}
+\newfontfamily\CoverDisplay{Inter}
+\newfontfamily\CoverDisplayBold{Inter Bold}
+\newfontfamily\CoverText{Source Sans 3}
+
+\definecolor{CoverPaper}{HTML}{F8F3EA}
+\definecolor{CoverGrid}{HTML}{0D1B2C}
+\definecolor{CoverNavy}{HTML}{0D1B2C}
+\definecolor{CoverBrown}{HTML}{A85A08}
+\definecolor{CoverAmber}{HTML}{F0A43A}
+\definecolor{CoverMuted}{HTML}{5E6A78}
+\definecolor{CoverRule}{HTML}{D8DEE7}
+\definecolor{CoverBlue}{HTML}{1F4E79}
+\definecolor{CoverTeal}{HTML}{0E7490}
+\definecolor{CoverPlum}{HTML}{6B5B7A}
+\definecolor{CoverSoft}{HTML}{AAAFB5}
+\definecolor{CoverDim}{HTML}{999FA6}
+
+\pgfkeys{/field cover/.is family,/field cover,%
+  eyebrow/.store in=\FCEyebrow,%
+  meta/.store in=\FCMeta,%
+  titleone/.store in=\FCTitleOne,%
+  titletwo/.store in=\FCTitleTwo,%
+  subtitle/.store in=\FCSubtitle,%
+  metricone/.store in=\FCMetricOne,%
+  metriconelabel/.store in=\FCMetricOneLabel,%
+  metrictwo/.store in=\FCMetricTwo,%
+  metrictwolabel/.store in=\FCMetricTwoLabel,%
+  metricthree/.store in=\FCMetricThree,%
+  metricthreelabel/.store in=\FCMetricThreeLabel,%
+  tagonelabel/.store in=\FCTagOneLabel,%
+  tagtwolabel/.store in=\FCTagTwoLabel,%
+  tagthreelabel/.store in=\FCTagThreeLabel,%
+  tagfourlabel/.store in=\FCTagFourLabel,%
+  companion/.store in=\FCCompanion,%
+  footereyebrow/.store in=\FCFooterEyebrow,%
+  footertitle/.store in=\FCFooterTitle,%
+  footersub/.store in=\FCFooterSub,%
+  footermeta/.store in=\FCFooterMeta,%
+  footerlineone/.store in=\FCFooterLineOne,%
+  footerlinetwo/.store in=\FCFooterLineTwo,%
+  badge/.store in=\FCBadge,%
+}
+
+% Position helper: node anchored at a baseline coordinate measured from the
+% top-left corner of the page, in PDF points.
+\newcommand{\CoverNode}[4]{%
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt, #3]
+    at ([xshift=#1pt, yshift=-#2pt]current page.north west) {#4};%
+}
+
+\newcommand{\CoverTag}[4]{%
+  \fill[#2] ([xshift=#1pt, yshift=-605.77pt]current page.north west)
+    rectangle ++(5.95pt,-5.95pt);
+  \CoverNode{#3}{611.45}{font=\CoverDisplay\fontsize{8}{8}\selectfont,text=CoverMuted}%
+    {\TrackedUpper{#4}}%
+}
+
+\newcommand{\FieldReportCover}[1]{%
+  \pgfkeys{/field cover,%
+    eyebrow={AWS CERTIFIED SOLUTIONS ARCHITECT – ASSOCIATE},%
+    meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+    titleone={SAA-C03},%
+    titletwo={Field Report},%
+    subtitle={What test-takers report about the SAA-C03 exam.},%
+    metricone={0},%
+    metriconelabel={POSTS CRAWLED},%
+    metrictwo={0},%
+    metrictwolabel={DETAILED REPORTS},%
+    metricthree={0},%
+    metricthreelabel={PUBLISHED SCORES},%
+    tagonelabel={EVIDENCE},%
+    tagtwolabel={RESOURCES},%
+    tagthreelabel={TIMING},%
+    tagfourlabel={STUDY PLAN},%
+    companion={},%
+    footereyebrow={SAA-C03 \textperiodcentered\ FIELD REPORT},%
+    footertitle={SAA-C03 Field Report},%
+    footersub={},%
+    footermeta={},%
+    footerlineone={Independent study material.},%
+    footerlinetwo={Not an official Amazon Web Services publication.},%
+    badge={assets/saa-badge.png},%
+    #1}%
+  \begin{titlepage}\thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    % Paper and grid
+    \fill[CoverPaper] (current page.south west) rectangle (current page.north east);
+    \begin{scope}
+      \clip (current page.south west) rectangle (current page.north east);
+      \foreach \gx in {13.04,33.45,...,610} {
+        \draw[CoverGrid,opacity=0.04,line width=0.18pt]
+          ([xshift=\gx pt]current page.north west) -- ([xshift=\gx pt]current page.south west);
+      }
+      \foreach \gy in {28.80,49.21,...,850} {
+        \draw[CoverGrid,opacity=0.04,line width=0.18pt]
+          ([yshift=-\gy pt]current page.north west) -- ([yshift=-\gy pt]current page.north east);
+      }
+    \end{scope}
+    % Top rule: navy band with a thin brown strip.
+    \fill[CoverNavy] ([yshift=0pt]current page.north west)
+      rectangle ([xshift=595.28pt,yshift=-9.51pt]current page.north west);
+    \fill[CoverBrown] ([yshift=-9.51pt]current page.north west)
+      rectangle ([xshift=595.28pt,yshift=-11.21pt]current page.north west);
+    % Footer bands: brown strip above the navy block.
+    \fill[CoverBrown] ([yshift=-714.50pt]current page.north west)
+      rectangle ([xshift=595.28pt,yshift=-716.76pt]current page.north west);
+    \fill[CoverNavy] ([yshift=-716.76pt]current page.north west)
+      rectangle ([xshift=595.28pt,yshift=-841.89pt]current page.north west);
+
+    % Badge (top right). The SAA badge PNG has a transparent margin; place the
+    % square so the visible hexagon matches the reference cover footprint.
+    \node[anchor=north west, inner sep=0pt, outer sep=0pt]
+      at ([xshift=453.05pt,yshift=-69.08pt]current page.north west)
+      {\includegraphics[width=87.8pt]{\FCBadge}};
+
+    % Header block
+    \CoverNode{53.86}{75.10}{font=\CoverDisplay\fontsize{10}{10}\selectfont,text=CoverBrown}
+      {\TrackedUpper{\FCEyebrow}}
+    \CoverNode{53.86}{95.90}{font=\CoverText\fontsize{10}{10}\selectfont,text=CoverMuted}
+      {\TrackedUpper{\FCMeta}}
+
+    % Section eyebrow, title, underline, subtitle
+    \CoverNode{53.86}{223.90}{font=\CoverDisplay\fontsize{11}{11}\selectfont,text=CoverBrown}
+      {\TrackedUpper{Field report \textperiodcentered\ 2026}}
+    \CoverNode{53.86}{298.96}{font=\CoverDisplayBold\fontsize{72}{72}\selectfont,text=CoverNavy}
+      {\FCTitleOne}
+    \CoverNode{53.86}{360.50}{font=\CoverDisplayBold\fontsize{72}{72}\selectfont,text=CoverBrown}
+      {\FCTitleTwo}
+    \draw[CoverBrown,line width=1.7pt]
+      ([xshift=53.86pt,yshift=-384.50pt]current page.north west) --
+      ([xshift=195.45pt,yshift=-384.50pt]current page.north west);
+    \CoverNode{53.86}{418.50}{font=\CoverText\fontsize{19}{19}\selectfont,text=CoverMuted}
+      {\FCSubtitle}
+
+    % Rules and metrics
+    \draw[CoverRule,line width=0.5pt]
+      ([xshift=53.86pt,yshift=-173.75pt]current page.north west) --
+      ([xshift=541.42pt,yshift=-173.75pt]current page.north west);
+    \draw[CoverRule,line width=0.5pt]
+      ([xshift=53.86pt,yshift=-470.86pt]current page.north west) --
+      ([xshift=541.42pt,yshift=-470.86pt]current page.north west);
+    \draw[CoverRule,line width=0.5pt]
+      ([xshift=53.86pt,yshift=-636.94pt]current page.north west) --
+      ([xshift=541.42pt,yshift=-636.94pt]current page.north west);
+
+    \CoverNode{53.86}{523.50}{font=\CoverDisplayBold\fontsize{46}{46}\selectfont,text=CoverNavy}
+      {\FCMetricOne}
+    \CoverNode{224.50}{523.50}{font=\CoverDisplayBold\fontsize{46}{46}\selectfont,text=CoverNavy}
+      {\FCMetricTwo}
+    \CoverNode{395.15}{523.50}{font=\CoverDisplayBold\fontsize{46}{46}\selectfont,text=CoverNavy}
+      {\FCMetricThree}
+    \CoverNode{53.86}{541.50}{font=\CoverDisplay\fontsize{9}{9}\selectfont,text=CoverMuted}
+      {\TrackedUpper{\FCMetricOneLabel}}
+    \CoverNode{224.50}{541.50}{font=\CoverDisplay\fontsize{9}{9}\selectfont,text=CoverMuted}
+      {\TrackedUpper{\FCMetricTwoLabel}}
+    \CoverNode{395.15}{541.50}{font=\CoverDisplay\fontsize{9}{9}\selectfont,text=CoverMuted}
+      {\TrackedUpper{\FCMetricThreeLabel}}
+
+    % Four colour tags
+    \CoverTag{53.79}{CoverBlue}{64.35}{\FCTagOneLabel}
+    \CoverTag{172.75}{CoverTeal}{183.44}{\FCTagTwoLabel}
+    \CoverTag{300.68}{CoverBrown}{311.53}{\FCTagThreeLabel}
+    \CoverTag{462.82}{CoverPlum}{473.86}{\FCTagFourLabel}
+
+    % Companion note
+    \CoverNode{53.86}{654.00}{font=\CoverText\fontsize{9.5}{9.5}\selectfont,text=CoverMuted}
+      {\FCCompanion}
+
+    % Footer block
+    \CoverNode{57.38}{762.85}{font=\CoverDisplay\fontsize{10}{10}\selectfont,text=CoverAmber}
+      {\TrackedUpper{\FCFooterEyebrow}}
+    \CoverNode{57.38}{799.00}{font=\CoverDisplayBold\fontsize{24}{24}\selectfont,text=white}
+      {\FCFooterTitle}
+    \CoverNode{57.38}{817.50}{font=\CoverText\fontsize{9}{9}\selectfont,text=CoverDim}
+      {\FCFooterSub}
+    \node[anchor=base east, inner sep=0pt, outer sep=0pt,
+      font=\CoverDisplay\fontsize{9}{9}\selectfont, text=CoverSoft]
+      at ([xshift=537.17pt,yshift=-762.85pt]current page.north west)
+      {\TrackedUpper{\FCFooterMeta}};
+    \node[anchor=base east, inner sep=0pt, outer sep=0pt,
+      font=\CoverText\fontsize{9}{9}\selectfont, text=CoverDim]
+      at ([xshift=537.91pt,yshift=-793.10pt]current page.north west)
+      {\FCFooterLineOne};
+    \node[anchor=base east, inner sep=0pt, outer sep=0pt,
+      font=\CoverText\fontsize{8.5}{8.5}\selectfont, text=CoverDim]
+      at ([xshift=537.91pt,yshift=-813.37pt]current page.north west)
+      {\FCFooterLineTwo};
+  \end{tikzpicture}
+  \end{titlepage}%
+}

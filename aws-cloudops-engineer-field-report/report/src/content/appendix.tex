@@ -1,0 +1,115 @@
+\section*{Score distribution}
+\addcontentsline{toc}{section}{Score distribution}
+
+Figure~\ref{fig:scores} shows the five published scaled scores. They are 655, 790, 844, 854 and 877 (854 is a legacy SOA-C02 score): median 844, mean 804, minimum 655 and maximum 877. The pass mark is 720; four scores are at or above it and one is below it.
+
+\begin{manualfigure}[type={Chart}, title={Reported scores, 5 test-takers}, label={fig:scores},
+ caption={Scores from the analysed posts, one per post. Only 5 scaled scores are in the sample: do not read this chart as a pass-rate estimate. Rose is below the 720 pass mark; amber is 700--779; green is 780--859; teal is 860--899; blue is 900 and above. Percentages and practice scores were not converted; one legacy post whose only scaled scores were earlier failed SysOps attempts was excluded from the score count.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, bar width=18pt, bar shift=0pt, width=0.82\linewidth, height=5.8cm,
+  ymin=0, ymax=3, xmin=0.4, xmax=6.6,
+  ylabel={test-takers}, ylabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  xtick={1,...,6},
+  xticklabels={{under 700}, {700--779}, {780--819}, {820--859}, {860--899}, {900--1000}}]
+\addplot[fill=ChartRose!85,draw=ChartRose] coordinates {(1,1)};
+\addplot[fill=ChartAmber!85,draw=ChartAmber] coordinates {(2,0)};
+\addplot[fill=ChartGreen!75,draw=ChartGreen] coordinates {(3,1) (4,2)};
+\addplot[fill=ChartAqua!80,draw=ChartAqua] coordinates {(5,1)};
+\addplot[fill=ChartBlue!80,draw=ChartBlue] coordinates {(6,0)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{warnbox}
+Five scores are not a distribution. They are five self-reported posts out of 72 reports. Four are at or above 720 and one is 655. The chart is included for completeness; do not quote its bars as a pass probability.
+\end{warnbox}
+
+\clearpage
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the ten highest-ranked reports. Each title links to the original post. Read them before you plan, not in the last week.
+
+\begin{manualtable}[caption={Highest-ranked reports in the sample (titles shortened)},label={tab:posts}]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+123 & \href{https://www.reddit.com/r/AWSCertifications/comments/1xv4kxg/}{Certified AWS CloudOps Engineer (SOA-C03)!} & 14\\
+60 & \href{https://www.reddit.com/r/AWSCertifications/comments/1rw6p4v/}{Passed CloudOps Engineer Associate (SOA-CO3) today} & 18\\
+53 & \href{https://www.reddit.com/r/AWSCertifications/comments/1uat7dy/}{Passed CloudOps -- 6/12 on the Golden Path} & 21\\
+46 & \href{https://www.reddit.com/r/AWSCertifications/comments/1y8zvv1/}{Passed AWS CloudOps SOA-C03 exam} & 15\\
+44 & \href{https://www.reddit.com/r/AWSCertifications/comments/1r108am/}{Passed AWS CloudOps Engineer Associate (SOA-C03)} & 6\\
+40 & \href{https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/}{Cleared AWS CloudOps Engineer associate SOA-C03 exam \& Its tough} & 9\\
+37 & \href{https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/}{Passed Sysops Administrator} & 13\\
+37 & \href{https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/}{Passed AWS Certified CloudOps Engineer -- Associate (SOA-C03)} & 8\\
+37 & \href{https://www.reddit.com/r/AWSCertifications/comments/1m9bh2b/}{Passed: SOA-C02} & 8\\
+37 & \href{https://www.reddit.com/r/AWSCertifications/comments/1vt31hn/}{Failed AWS SysOps Twice, but Cleared AWS DevOps Pro on the First Attempt!} & 6\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section{Method and limits}
+
+\subsection{Method}
+
+A script collected posts from the Arctic Shift archive API for 1 June 2025 to 17 December 2026. Of 8,954 posts, 189 matched the SOA, SysOps or CloudOps title pattern. Removing 29 titles that named another certificate first left 160. Removing 19 manually excluded IDs (career, recertification, admin, duplicate or not-SOA posts) left 141. A body of at least 300 characters removed 69 short or deleted posts and left 72. No selected post was removed by the engagement floor, because the SOA-C03 sample uses all substantial bodies after manual exclusions.
+
+Comments were collected for the selected reports: 70 threads have comments and 612 comments remain after AutoModerator boilerplate was removed. Counts come from case-insensitive word matching; repeated advice inside one post counts once per post. Scores use at most one scaled score per post. The extractor skips practice, mock, hypothetical, other-certification and third-party contexts, and keeps the highest eligible score. Percentages were not converted. One legacy post whose only scaled scores were earlier failed SysOps attempts was excluded, so the score count is 5. Quoted sentences were checked against the stored text in \texttt{data/summary.json} by \texttt{scripts/curate\_evidence.py}.
+
+The official facts in Tables~\ref{tab:format} and~\ref{tab:domains} (65 questions, 50 scored and 15 unscored, 130 minutes, pass mark 720/1000, fee \$150, 30-minute ESL extension, no labs, domain weights 22/22/22/16/18, SOA-C02 last day 29 September 2025 and SOA-C03 first day 30 September 2025) are recorded in \texttt{summary.json} and come from the AWS exam guide and AWS exam-update notices, not from Reddit reports.
+
+\subsection{Limits}
+
+\begin{itemize}
+\item \textbf{Tiny score sample.} Only 5 reports state a scaled score. Do not generalise the median, mean or pass share. The 72 reports support qualitative themes, not precise rates.
+\item \textbf{Two exam generations.} 26 selected reports predate 1 October 2025 and discuss SOA-C02 or SysOps; 46 post-date it and discuss SOA-C03. Legacy posts may describe old domain weights, old service names and courses that are no longer sold. They are labelled where used.
+\item \textbf{Survivorship.} 23 titles claim a pass, 3 claim a fail and 46 are neutral. People who fail or who do not post are under-represented.
+\item \textbf{Recall bias.} Authors describe what they noticed. A June 2026 form with 15--16 observability questions is one form, not the blueprint.
+\item \textbf{Missing content.} Deleted and removed posts are excluded. Comments were read for 70 of 72 selected threads; some archive threads are incomplete and AutoModerator boilerplate was dropped.
+\item \textbf{Self-report.} Scores and outcomes are taken as posted and were not verified with AWS. Where a post reports several attempts, only one score is counted.
+\item \textbf{No invalidation evidence.} No selected SOA thread reports score invalidation, data forensics, an appeal or a stopped exam. That is a gap in the sample, not evidence that no such cases exist.
+\item \textbf{No vendor material.} This report uses no exam dumps and no live exam questions. It summarises public posts only.
+\end{itemize}
+
+Use this report for strategy and order of work; use the official AWS exam guide for the current domain weights, question format and any later exam version. SOA-C03 replaced SOA-C02 on 30 September 2025; confirm the current guide before booking.
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This is the first edition of the SOA-C03 field report, dated 20 December 2026. There is no earlier SOA edition in this project, so no prior-edition comparison is shown.
+
+\begin{manualtable}[caption={Edition record},label={tab:changelog}]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & First edition\\\midrule
+Report date & 20 December 2026\\
+Crawl window & 1 June 2025 -- 17 December 2026\\
+Selected post range & 3 June 2025 -- 30 November 2026\\
+Posts crawled & 8{,}954\\
+SOA/SysOps/CloudOps title matches & 189\\
+Detailed reports kept & 72\\
+Legacy posts (before 1 October 2025) & 26\\
+SOA-C03 posts (on or after 1 October 2025) & 46\\
+Comment threads read & 70\\
+Comments read (after AutoModerator removal) & 612\\
+Published numeric scores & 5\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is in this edition}
+
+\begin{itemize}
+\item \textbf{Shared crawl.} The report reuses the 8,954-post r/AWSCertifications crawl through 17 December 2026. The selected SOA sample ends on 30 November 2026 because the 1--17 December window added no qualifying post.
+\item \textbf{SOA floor.} The sample keeps every substantial body of 300+ characters after manual exclusions, leaving 72 reports; no engagement floor removed a post.
+\item \textbf{Exam rename handled.} Pre-October 2025 posts are labelled legacy SOA-C02/SysOps evidence; post-October 2025 posts are SOA-C03 evidence. The report states the change dates and the new domain weights.
+\item \textbf{New analysis.} Scores, resources, topics, study windows, practice pairs and exam-day logistics were computed for SOA-C03/SOA-C02, with a 5-score distribution and an explicit no-invalidation observation.
+\item \textbf{First-edition cover and palette.} The report follows the SAA template with an indigo and cobalt palette, the official CloudOps badge on a transparent background, and the same page geometry.
+\end{itemize}

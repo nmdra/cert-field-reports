@@ -1,0 +1,92 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A 30-day plan built from the reports of people who passed in a short time.},
+ contents={6\quad The four weeks\\ 7\quad Decision triggers\\ 8\quad Exam-day checklist}}
+
+\section{The four weeks}\label{sec:plan}
+
+This plan assumes roughly 15--20 hours a week, an exam booked at the end of week 4, and no earlier AWS certification. If you use AWS at work every day, join weeks 1 and 2 into one focused pass.
+
+\begin{manualtable}[caption={30-day plan},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Week & Work\\\midrule
+1 & Course pass at 1.5--2x speed: cloud concepts, global infrastructure, compute, storage, networking and security foundations. Take the section quizzes immediately. At the end of the week, take one cold practice test and book the exam date.\\
+2 & Finish the course: databases, serverless, billing and pricing, support plans, CAF and the Well-Architected Framework. Start the practice bank. Two sets in review mode, untimed. Write one line for every wrong answer and lucky guess.\\
+3 & Two timed sets, plus targeted revision. Rebuild weak areas: a service-decision table for compute, storage and databases; the shared responsibility model; the support-plan comparison; and the CAF and Well-Architected pillars. Re-answer last week's misses after a few days.\\
+4 & Two timed sets early in the week. One full pass over your own notes. In the last three days, revise only. Take no new material. The day before the exam: sleep, check the system or plan the route, and do not cram.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily shape}
+
+\begin{itemize}
+\item 60--90 minutes of learning or note review.
+\item 40--60 minutes of practice questions, then 20 minutes of written review.
+\item One small hands-on task each week to make a service concrete: create an S3 bucket and lifecycle rule, launch a small EC2 instance, compare RDS and DynamoDB, or set a budget alert. The exam has no labs, but small labs help the names stick.
+\end{itemize}
+
+\begin{notebox}
+Do not copy notes word for word from the videos. Make one-page decision tables for each service family instead. The default stack in this sample is practice exams (168 reports), Maarek's course (126) and Tutorials Dojo (99); 70 reports mention both Tutorials Dojo and Maarek.
+\end{notebox}
+
+\subsection{Shorter and longer timelines}
+
+All four study windows appear in the reports: 81 mention two weeks or less, 27 mention three to six weeks, 21 mention two to three months, and 12 mention four months or more (Table~\ref{tab:timeline}). One report can name more than one window, so the groups overlap.
+
+\begin{itemize}
+\item \textbf{Two to three months.} Run the four weeks, then use the extra time for a second pass over wrong answers and two more timed sets. 21 reports mention this window.
+\item \textbf{Three to six weeks.} Keep the weekly shape, but replace the full course pass with the high-yield sections: cloud concepts, security and compliance, core services, billing and pricing, and the frameworks. 27 reports mention this window.
+\item \textbf{Two weeks or less.} Use one course and one practice bank. Do not start a long course. 81 reports mention this window; one pass used five days of Claude-generated notes, and another passed after one week despite failing almost all mocks.
+\end{itemize}
+
+\clearpage
+\section{Decision triggers}
+
+Most CLF-C02 questions reduce to one keyword in the question and one service property. Table~\ref{tab:trig} is the short list from the recall posts and from the most discussed topics.
+
+\begin{manualtable}[caption={Question keyword to service decision},label=tab:trig]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+Run code without managing servers & AWS Lambda\\
+Object storage, lifecycle, archive, replication & Amazon S3 storage classes, including Glacier tiers\\
+Block storage for one EC2 instance vs shared file system & Amazon EBS vs Amazon EFS\\
+Relational database vs key-value vs data warehouse & RDS or Aurora vs DynamoDB vs Redshift\\
+Lowest cost for a steady workload vs flexible / interruptible work & Reserved Instances or Savings Plans vs Spot Instances vs On-Demand\\
+Track spend, forecast, alert or get detailed usage data & Cost Explorer, AWS Budgets, Cost and Usage Report\\
+Support plan with a Technical Account Manager or faster response & Compare the current official support-plan matrix before you answer\\
+Who secures what in the cloud & AWS Shared Responsibility Model: security \emph{of} the cloud vs security \emph{in} the cloud\\
+Framework for cloud adoption vs design principles for workloads & AWS Cloud Adoption Framework (CAF) vs Well-Architected Framework\\
+Centrally manage many accounts and apply permission guardrails & AWS Organizations and Service Control Policies (SCPs)\\
+Global content delivery and DNS routing & Amazon CloudFront and Amazon Route 53\\
+Threat detection vs vulnerability scan vs sensitive-data discovery & GuardDuty vs Inspector vs Macie\\
+Audit API calls vs resource configuration history vs metrics and alarms & CloudTrail vs AWS Config vs CloudWatch\\
+Moving applications to the cloud & CAF perspectives and migration strategies (rehost, replatform, refactor, and others)\\
+Managed AI or ML capability & Amazon Bedrock, SageMaker, Rekognition, Comprehend and related services\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Book when you can explain why every wrong option is wrong, not when a practice score feels safe. The practice-pair table (Table~\ref{tab:cal}) includes a 729 scorer who was at 52--62\% a few days out, a 712 scorer whose mocks were 50--60\%, and a 1000 scorer who reviewed every wrong and guessed answer.
+\end{notebox}
+
+\clearpage
+\section{Exam-day checklist}
+
+\begin{enumerate}
+\item Ask for the 30-minute ESL extension when you book if English is not your first language.
+\item Decide between a test centre and online proctoring deliberately. The reports describe smooth experiences in both modes and check-in failures in both; 57 reports mention result timing or delays.
+\item Arrive or check in 30 minutes early. For OnVUE, run the system test the day before and check the webcam, microphone and room.
+\item Clear the desk and the room. No paper, phone or second screen. Keep your hands visible and do not read aloud.
+\item Plan the clock. The exam is 65 questions in 90 minutes. Finish the first pass with time to spare and use the review pass for flagged questions.
+\item Read the last sentence of the question first, then the options, then the full text. Exact wording such as ``most cost-effective'' and ``fastest'' changes the answer.
+\item For multiple-response questions, count the required answers before you read. Two answers means two options to remove.
+\item Do not change an answer on feeling alone. Change it only when you find a broken requirement.
+\item Submit when the review pass ends. If the email is delayed, check the certification portal; a 13-point pass found the certificate there while waiting.
+\end{enumerate}
+
+\begin{impbox}
+If the opening questions feel hard, do not panic. 9 reports mention flagging or review and 7 mention time discipline; only one mentions running out of time. Answer what you can, flag the rest, and keep moving.
+\end{impbox}

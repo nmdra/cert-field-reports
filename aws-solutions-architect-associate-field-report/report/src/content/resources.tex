@@ -1,0 +1,138 @@
+\clearpage
+\section{Study resources}
+
+\subsection{Most people use the same two resources}
+
+Figure~\ref{fig:res} counts how many of the 680 reports name each resource. The pattern is stable. One video course gives coverage. One practice-exam bank gives feedback. 321 reports mention both Tutorials Dojo and Stephane Maarek.
+
+\begin{manualfigure}[type={Chart}, title={Ten most-named resources per 680 exam reports}, label=fig:res,
+ caption={Posts naming each of the ten most-named resources (of 680 reports). Green: the three most-named options; amber: the next two; blue: the rest of the top ten. Three smaller categories (Anki 59, Neal Davis 32, Whizlabs 31) are given in the text. One report can name several resources; word matching is approximate.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=7pt, bar shift=0pt, width=0.84\linewidth, height=7.0cm,
+  enlarge y limits=0.06, xmin=0, xmax=540,
+  xlabel={reports naming the resource}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,10},
+  yticklabels={{Practice exams (any)}, {Tutorials Dojo (TD)}, {Stephane Maarek (Udemy)},
+    {Hands-on labs / own projects}, {AI assistant}, {Whitepapers / docs / FAQs},
+    {Books / study guides}, {AWS Skill Builder}, {YouTube / freeCodeCamp}, {Adrian Cantrill}}]
+\addplot[fill=ChartGreen,draw=ChartGreen!80!black] coordinates {
+ (478,1) (447,2) (414,3)};
+\addplot[fill=ChartAmber!70,draw=ChartAmber] coordinates {
+ (220,4) (165,5)};
+\addplot[fill=ChartBlue!35,draw=ChartBlue] coordinates {
+ (95,6) (95,7) (74,8) (62,9) (60,10)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Resource verdicts from the posts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}l r X@{}}
+\toprule
+Resource & Reports & What the reports say\\\midrule
+Practice exams (any) & 478 & The main feedback loop. Most used are Tutorials Dojo and Maarek's included exam.\\
+Tutorials Dojo (TD) & 447 & Harder than the real exam. Explanations cover all four options. Most use review mode more than timed mode; early scores often sit below the pass standard.\\
+Stephane Maarek (Udemy) & 414 & Full video course with an included practice exam. Some rewatch sections rather than taking notes once.\\
+Hands-on labs / own projects & 220 & The usual fix without a cloud job. Build one VPC, one small web app and one backup test; do not lab every service.\\
+AI assistant (ChatGPT, Claude, Gemini) & 165 & Used to explain why options were wrong, compare look-alike services and generate follow-ups from weak practice tests.\\
+Whitepapers / docs / FAQs & 95 & Useful for the service that keeps tripping you up; rarely a first resource for a short timeline.\\
+Books / study guides & 95 & Small share. Good for revision tables and service limits.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+Smaller shares: AWS Skill Builder or official material (74), YouTube or freeCodeCamp (62), Adrian Cantrill (60), Anki or flashcards (59), Neal Davis (32) and Whizlabs or other platforms (31). Cantrill's course is deep and long; it fits a longer timeline better.
+
+\subsection{The review habit that works}
+
+The strongest habit in high-score posts is not more tests. It is a written review of each wrong answer.
+
+\begin{clarifybox}
+``Reviewed every wrong answer, asked ``why is each option right or wrong?'' --- used ChatGPT and Claude heavily here.''\\
+\hfill --- pass, 799/1000, April 2026
+\end{clarifybox}
+
+\begin{tipbox}
+For each wrong answer, write one line. Name the keyword in the question, the service that wins, and the property that removes each wrong option. Answer the same set again after a few days. A recent post after its first TD test put it simply: ``I used Stephane's SAA-C03 course, but I feel like I did not retain a lot of what I watched.'' Written review is the fix.
+\end{tipbox}
+
+\subsection{How long people study}
+
+Reported timelines fall into four overlapping groups. Figure~\ref{fig:windows} shows the counts and representative reports. The buckets overlap: one post can mention more than one window.
+
+\begin{manualfigure}[type={Diagram}, title={Reported study windows across 680 exam reports}, label=fig:windows,
+ caption={How many reports mention each study window, with representative passes from Table~\ref{tab:timeline}. One report can match more than one window.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}[
+  stage/.style={draw=Rule,rounded corners=2mm,minimum height=37mm,text width=0.19\linewidth,
+    align=center,font=\sffamily\scriptsize,inner sep=2.5mm},
+  every node/.style={font=\sffamily}]
+\node[stage,draw=ChartRose,fill=ChartRose!8] (a) at (0,0)
+  {\textbf{\small 2 weeks or less}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}180}\\[1pt] reports\\[4pt]7-day pass\\ 848 after about a week};
+\node[stage,draw=ChartRose,fill=ChartRose!8,right=3mm of a] (b)
+  {\textbf{\small 3--6 weeks}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}108}\\[1pt] reports\\[4pt]858 in 24 days\\ 878 after 1 month\\ 800 in 5 weeks};
+\node[stage,draw=ChartAmber,fill=ChartAmber!8,right=3mm of b] (c)
+  {\textbf{\small 2--3 months}\\[3pt]{\sffamily\bfseries\Large\color{ChartAmber}149}\\[1pt] reports\\[4pt]849 first AWS exam\\ after 2--3 months};
+\node[stage,draw=ChartBlue,fill=ChartBlue!8,right=3mm of c] (d)
+  {\textbf{\small 4+ months}\\[3pt]{\sffamily\bfseries\Large\color{ChartBlue}84}\\[1pt] reports\\[4pt]812 after 5 months\\ 5-month study path};
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]a.east) -- ([yshift=6mm]b.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]b.east) -- ([yshift=6mm]c.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]c.east) -- ([yshift=6mm]d.west);
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Representative reports behind the study windows},label=tab:timeline]
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Window & Representative report & Score\\\midrule
+2 weeks or less & 7-day pass; Tutorials Dojo maximum 66\%, no practice exam passed; did not pass a single exam & not stated\\
+2 weeks or less & About a week using Maarek's Udemy course & 848\\
+3--6 weeks & 24-day pass & 858\\
+3--6 weeks & 5-week pass with no prior experience & 800\\
+3--6 weeks & 1 month of after-work preparation & 878\\
+2--3 months & First AWS exam, about 2--3 months, Maarek and TD & 849\\
+4+ months & 5 months of preparation & 812\\
+4+ months & 5-month study path; author later passed with TD never above 64\% & not stated\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{Practice scores and real results}
+
+The link between practice scores and the real result is weak in both directions. Table~\ref{tab:cal} shows reported pairs. Do not book because a mock score looks safe: book when you can explain why every wrong option is wrong.
+
+\begin{manualtable}[caption={Reported practice scores and real outcomes},label=tab:cal]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Practice reported & Outcome & Score\\\midrule
+TD maximum 66\%; no practice exam passed & Pass, 7-day prep & not stated\\
+TD 60s at first, mid-80s later; official practice 82\% & Pass & not stated\\
+TD 52.8--63.1\%; Maarek 47\% & Pass & 770\\
+TD 58--75\%; Maarek 69\% & Pass, 24 days & 858\\
+TD first attempts 56--73\% & Pass & 812\\
+TD 50--60\% initially & Pass & 911\\
+Never broke 90\% on TD & Pass & 996\\
+TD 85--90\% & Pass & 754\\
+TD 60\% each time; retakes 90\% & Pass & 825\\
+First attempt 690; practice 65\%, 69\% & Pass on retake & 76\% pass\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section{Why people fail}
+
+Of 680 detailed posts, 471 claim a pass in the title and 17 claim a fail; the rest make neither claim, and 143 posts state a numeric score. 195 reports mention retaking or failing. The failure posts name five causes.
+
+\begin{enumerate}
+\item \textbf{A deadline set by a voucher.} One author found out about a discount on 5 November and realised they had to take the exam by 17 November. They scored 689 after 10 days. Another scored 709 after moving an exam forward for a coupon.
+\item \textbf{Watching without retrieval.} ``I realised I was just watching and forgetting everything.'' A recent post after one TD test said: ``I used Stephane's SAA-C03 course, but I feel like I did not retain a lot of what I watched.''
+\item \textbf{Two choices and a guess.} ``I could usually narrow it down to two choices, but then I wasn't sure which one was right.'' Another author wrote: ``I changed the answers and I think I failed for this reason.''
+\item \textbf{A weak domain left unaddressed.} One three-attempt report at 698 wrote: ``But I keep slipping on Security.''
+\item \textbf{A pause followed by too little review.} ``In between, my university exams came up, so I had to pause my AWS prep for a while.'' The same author then completed 4 TD practice tests in review mode, averaging 60\%.
+\end{enumerate}
+
+\begin{warnbox}
+The below-720 scores cluster close to the line. Of the 11 scores below 720, 8 are 697--709. The other three are 679, 680 and 689. These are small gaps, not big holes, which supports more written review rather than another course.
+\end{warnbox}

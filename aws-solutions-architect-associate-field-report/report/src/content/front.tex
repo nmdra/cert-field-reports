@@ -1,0 +1,88 @@
+\FieldReportCover{%
+ eyebrow={AWS CERTIFIED SOLUTIONS ARCHITECT – ASSOCIATE},%
+ meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ titleone={SAA-C03},%
+ titletwo={Field Report},%
+ subtitle={What test-takers report about the SAA-C03 exam.},%
+ metricone={8,954},%
+ metriconelabel={POSTS CRAWLED},%
+ metrictwo={680},%
+ metrictwolabel={DETAILED REPORTS},%
+ metricthree={143},%
+ metricthreelabel={PUBLISHED SCORES},%
+ tagonelabel={EVIDENCE},%
+ tagtwolabel={RESOURCES},%
+ tagthreelabel={TIMING},%
+ tagfourlabel={STUDY PLAN},%
+ companion={Companion data: 8,954 posts \textperiodcentered\ 680 reports \textperiodcentered\ 180 threads \textperiodcentered\ 143 scores.},%
+ footereyebrow={SAA-C03 \textperiodcentered\ FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ footertitle={SAA-C03 Field Report},%
+ footersub={Evidence from r/AWSCertifications \textperiodcentered\ June 2025 -- December 2026},%
+ footermeta={680 REPORTS \textperiodcentered\ 143 SCORES},%
+ footerlineone={Independent study material.},%
+ footerlinetwo={Not an official Amazon Web Services publication.}%
+}
+\clearpage
+\markboth{Contents}{Contents}
+\tableofcontents
+\clearpage
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+\markboth{Executive summary}{Executive summary}
+
+\begin{recentupdates}
+\textbf{Recent updates (1--17 December 2026).}
+\begin{itemize}
+\item The crawl added 206 posts from 1--17 December; 9 met the selection filters. The sample now has 680 reports, 180 comment threads and 6,468 comments.
+\item New passes include a \href{https://www.reddit.com/r/AWSCertifications/comments/1ya072n/}{7-day pass} (Tutorials Dojo maximum 66\%, no practice exam passed), an \href{https://www.reddit.com/r/AWSCertifications/comments/1yj30pd/}{849/1000} pass on a first AWS exam after about 2--3 months, and an \href{https://www.reddit.com/r/AWSCertifications/comments/1yjux3p/}{812/1000} pass after 5 months.
+\item An \href{https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/}{8 December online-invalidation thread} (60 comments) reports ``statistical anomalies'' with no proctor warning. A \href{https://www.reddit.com/r/AWSCertifications/comments/1yc1jvi/}{3 December follow-up} says the author cleared the exam at a test centre. Separately, a \href{https://www.reddit.com/r/AWSCertifications/comments/1yarxhi/}{2 December fail report} at 697 drew 62 comments but is outside the selected sample.
+\item Voucher activity continued: an \href{https://www.reddit.com/r/AWSCertifications/comments/1yi3dhv/}{AWS ETC shutdown coupon} (11 December) and a \href{https://www.reddit.com/r/AWSCertifications/comments/1yf0uad/}{partner giveaway through 13 December}. The score sample rose from 103 in the 30 November edition to 143.
+\end{itemize}
+\end{recentupdates}
+
+\begin{enumerate}
+\item \textbf{Most study windows are short.} 180 reports mention two weeks or less, 108 mention three to six weeks, 149 mention two to three months, and 84 mention four months or more. A report can match more than one window.
+\item \textbf{Two resources dominate.} Practice exams appear in 478 of 680 reports. Tutorials Dojo appears in 447 and Stephane Maarek's Udemy course in 414. 321 reports mention both TD and Maarek.
+\item \textbf{Practice scores do not predict the real exam.} Table~\ref{tab:cal} includes a 996 scorer who never broke 90\% on TD and a 911 scorer who began at 50--60\%.
+\item \textbf{Time is the limit.} 14 reports mention running out of time or nearly doing so. The exam gives 130 minutes for 65 questions, about two minutes per question.
+\item \textbf{The exam tests service choice.} High-score reports repeat one method: read the requirement, remove options that break it, then compare the trade-off.
+\item \textbf{Hands-on work helps people without a cloud job.} 220 of 680 reports mention labs or own projects.
+\item \textbf{Reported scores are high.} 143 scores have median 807/1000 and mean 808.3. 11 fall below the 720 pass mark, and 8 of those are 697--709. 132 of the 143 are at or above the pass mark.
+\item \textbf{The question mix is concentrated.} S3 (136 reports), cost/pricing (114), VPC/networking (110), EC2/ASG/EBS (108), Lambda (88), RDS/Aurora (81) and IAM (75) lead the 20 tracked themes.
+\item \textbf{Invalidation is a separate risk.} 9 selected threads discuss invalidation or data forensics. 6 mention online or remote exams, 5 mention test centres or in-person exams, 8 mention appeals, and 2 end with a pass on retake.
+\item \textbf{A 30-day plan works.} Section~\ref{sec:plan} turns the reports into a four-week plan and a table of decision triggers.
+\end{enumerate}
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}
+\markboth{How to read this report}{How to read this report}
+
+This report answers two questions. What should you expect on the SAA-C03 exam?\footnote{SAA-C03 is the exam code for AWS Certified Solutions Architect -- Associate.} What should you do in the month before you take it?
+
+The evidence is public text from people who took the exam. It is not vendor marketing. Every count in this report comes from \texttt{data/summary.json}; the scripts that build it are in \texttt{scripts/}.
+
+\subsection*{Data}
+
+A script collected posts from r/AWSCertifications through the Arctic Shift archive API. It then kept only posts that name the exam. Table~\ref{tab:data} shows the sample. The counts come from word matching, so read them as approximate.
+
+\begin{manualtable}[caption={Sample and filters},label=tab:data]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Count\\\midrule
+Posts crawled (1 June 2025 -- 17 December 2026) & 8{,}954\\
+Title matches for SAA or Solutions Architect & 2{,}275\\
+... after excluding pure SAP/Professional titles & 2{,}164\\
+... with a body longer than 300 characters & 1{,}325\\
+... kept for analysis (15+ points or 12+ comments) & 680\\
+Comment threads read (highest-engagement reports) & 180\\
+Comments read from those threads & 6{,}468\\
+Posts with a numeric SAA-C03 score & 143\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+The sample is self-selected. People who pass write more often than people who fail. High scorers write more often than low scorers. 132 of the 143 reported scores are at or above the 720 pass mark. Those numbers describe the writers, not your chance of passing.
+\end{notebox}

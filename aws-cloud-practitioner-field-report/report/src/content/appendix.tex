@@ -1,0 +1,110 @@
+\section*{Score distribution}
+\addcontentsline{toc}{section}{Score distribution}
+
+Figure~\ref{fig:scores} groups the 37 published scores. Scores run from 650 to 1000; the median is 805 and the mean is 817.5. The pass mark is 700: one reported score sits below it and 36 sit at or above it. The 10th percentile is 711 and the 90th is 963.
+
+\begin{manualfigure}[type={Chart}, title={Reported scores, 37 test-takers}, label={fig:scores},
+ caption={Scores from the analysed posts, one per post. Rose is below the 700 pass mark; amber is 700--779; green is 780--859; teal is 860--899; blue is 900 and above. Percentages and practice scores were not converted; a post with conflicting scores was excluded.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, bar width=18pt, bar shift=0pt, width=0.82\linewidth, height=5.8cm,
+  ymin=0, ymax=18, xmin=0.4, xmax=6.6,
+  ylabel={test-takers}, ylabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  xtick={1,...,6},
+  xticklabels={{under 700}, {700--779}, {780--819}, {820--859}, {860--899}, {900--1000}}]
+\addplot[fill=ChartRose!85,draw=ChartRose] coordinates {(1,1)};
+\addplot[fill=ChartAmber!85,draw=ChartAmber] coordinates {(2,12)};
+\addplot[fill=ChartGreen!75,draw=ChartGreen] coordinates {(3,6) (4,9)};
+\addplot[fill=ChartAqua!80,draw=ChartAqua] coordinates {(5,3)};
+\addplot[fill=ChartBlue!80,draw=ChartBlue] coordinates {(6,6)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{notebox}
+The score sample is small and self-selected. 36 of 37 scores are at or above 700. Read the chart as a description of people who chose to post, not as an estimate of the population pass rate.
+\end{notebox}
+
+\clearpage
+\section*{Top posts in the sample}
+\addcontentsline{toc}{section}{Top posts in the sample}
+\markboth{Top posts in the sample}{Top posts in the sample}
+
+Table~\ref{tab:posts} lists the ten highest-ranked reports. Each title links to the original post. Read them before you plan, not in the last week.
+
+\begin{manualtable}[caption={Highest-ranked reports in the sample (titles shortened)},label={tab:posts}]
+\begin{tabularx}{\linewidth}{@{}rXr@{}}
+\toprule
+Score & Title & Comments\\\midrule
+170 & \href{https://www.reddit.com/r/AWSCertifications/comments/1t68q18/}{Passed Cloud Practitioner!} & 9\\
+95 & \href{https://www.reddit.com/r/AWSCertifications/comments/1lvbs08/}{Passed my AWS Cloud Practitioner Certification !!} & 25\\
+94 & \href{https://www.reddit.com/r/AWSCertifications/comments/1lcyepc/}{Cleared AWS Cloud Practitioner -- Scored 821 !!} & 16\\
+92 & \href{https://www.reddit.com/r/AWSCertifications/comments/1qjqu64/}{Passed Cloud Practitioner 967/1000 on first try, but...} & 14\\
+87 & \href{https://www.reddit.com/r/AWSCertifications/comments/1ty9dv0/}{Passed AWS Cloud Practitioner Today!!!} & 13\\
+87 & \href{https://www.reddit.com/r/AWSCertifications/comments/1nc0n35/}{I scored 100\% on AWS Cloud Practitioner (CLF-C02) -- here are my full notes} & 10\\
+81 & \href{https://www.reddit.com/r/AWSCertifications/comments/1ms0klh/}{After months of procrastinating... I finally got my AWS CCP!} & 16\\
+77 & \href{https://www.reddit.com/r/AWSCertifications/comments/1mhlfrt/}{Passed AWS Cloud Practitioner -- 963/1000 (3--4 Day Prep)} & 65\\
+75 & \href{https://www.reddit.com/r/AWSCertifications/comments/1tsqlst/}{Passed Cloud Practitioner} & 6\\
+72 & \href{https://www.reddit.com/r/AWSCertifications/comments/1nsefy4/}{Passed my AWS Cloud Practitioner!} & 18\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\section{Method and limits}
+
+\subsection{Method}
+
+A script collected posts from the Arctic Shift archive API for 1 June 2025 to 17 December 2026. Of 8,954 posts, 1,042 matched the CLF title pattern. Removing 53 titles that named another certificate first left 989. Removing 41 manually excluded IDs (vendor, promotion, dump, ExamTopics, career, which-certificate, duplicate or SAA-first posts) left 948. A body of at least 300 characters removed 465 short or deleted posts and left 483. The engagement filter (10+ points or 8+ comments) removed 280 and left 203.
+
+Comments were collected for the 203 selected reports: 2,620 comments after AutoModerator boilerplate was removed. Counts come from case-insensitive word matching; repeated advice inside one post counts once per post. Scores use at most one scaled score per post. The extractor skips practice, mock, hypothetical, other-certification and third-party contexts, and keeps the highest eligible score. Percentages were not converted. Quoted sentences were checked against the stored text in \texttt{data/summary.json} by \texttt{scripts/curate\_evidence.py}.
+
+The official facts in Table~\ref{tab:format} (65 questions, 50 scored and 15 unscored, 90 minutes, pass mark 700/1000, fee \$100, 30-minute ESL extension, no labs, domain weights 24/30/34/12) are recorded in \texttt{summary.json} and come from the AWS exam guide, not from Reddit reports.
+
+\subsection{Limits}
+
+\begin{itemize}
+\item \textbf{Survivorship.} People who fail post less often. 36 of the 37 reported scores are at or above 700; that shows who writes, not your chance of passing.
+\item \textbf{Recall bias.} Authors describe what they noticed. Framework topics such as CAF and Well-Architected get heavy weight because they were memorable, not necessarily because every form is dominated by them.
+\item \textbf{Missing content.} Deleted and removed posts are excluded. Comments were read for all 203 selected reports, but some archive threads are not complete and AutoModerator boilerplate was dropped.
+\item \textbf{Self-report.} Scores and outcomes are taken as posted and were not verified with AWS. Where a post reports several attempts, only one score is counted; the 37-score sample excludes percentages and prior-attempt-only scores.
+\item \textbf{Word matching.} Resource and topic counts are approximate. A mention in a comment counts for the thread; a single report can name many topics.
+\item \textbf{No vendor material.} This report uses no exam dumps and no live exam questions. It summarises public posts only.
+\end{itemize}
+
+All selected posts discuss CLF-C02 or Cloud Practitioner generally; 99 selected threads mention C02 explicitly and none mentions C01. Use this report for strategy and order of work; use the official AWS exam guide for the current domain weights, question format and any later exam version.
+
+\clearpage
+\section*{Changelog}
+\addcontentsline{toc}{section}{Changelog}
+\markboth{Changelog}{Changelog}
+
+This is the first edition of the CLF-C02 field report, dated 20 December 2026. There is no earlier CLF edition in this project, so no prior-edition comparison is shown.
+
+\begin{manualtable}[caption={Edition record},label={tab:changelog}]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & First edition\\\midrule
+Report date & 20 December 2026\\
+Crawl window & 1 June 2025 -- 17 December 2026\\
+Selected post range & 1 June 2025 -- 2 December 2026\\
+Posts crawled & 8{,}954\\
+CLF title matches & 1{,}042\\
+Detailed reports kept & 203\\
+Comment threads read & 203\\
+Comments read (after AutoModerator removal) & 2{,}620\\
+Published numeric scores & 37\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection*{What is in this edition}
+
+\begin{itemize}
+\item \textbf{Shared crawl.} The report reuses the 8,954-post r/AWSCertifications crawl through 17 December 2026. The selected CLF sample ends on 2 December 2026 because the 1--17 December window added only one qualifying post.
+\item \textbf{CLF floor.} The sample keeps posts with 10+ points or 8+ comments and a body of 300+ characters after manual exclusions, leaving 203 reports.
+\item \textbf{New analysis.} Scores, resources, topics, study windows, practice pairs and exam-day logistics were computed for CLF-C02, with a 37-score distribution and a small 1-thread invalidation-adjacent observation.
+\item \textbf{First-edition cover and palette.} The report follows the SAA template with a slate and teal palette, the official CLF badge on a transparent background, and the same page geometry.
+\end{itemize}

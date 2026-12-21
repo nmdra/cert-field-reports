@@ -1,0 +1,154 @@
+\clearpage
+\section{Study resources}
+
+\subsection{Most people use the same core stack}
+
+Figure~\ref{fig:res} counts how many of the 72 reports name each resource. The top three are practice exams, Tutorials Dojo and Stephane Maarek's Udemy course. 29 reports mention both Tutorials Dojo and Maarek.
+
+\begin{manualfigure}[type={Chart}, title={Ten most-named resources per 72 exam reports}, label=fig:res,
+ caption={Posts naming each of the ten most-named resources (of 72 reports). Green: the three most-named options; amber: the next two; blue: the rest of the top ten. Smaller categories (AI assistant 7, YouTube or freeCodeCamp 7, Anki 1) are given in the text. One report can name several resources; word matching is approximate.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=7pt, bar shift=0pt, width=0.84\linewidth, height=7.0cm,
+  enlarge y limits=0.06, xmin=0, xmax=58,
+  xlabel={reports naming the resource}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,10},
+  yticklabels={{Practice exams (any)}, {Tutorials Dojo (TD)}, {Stephane Maarek (Udemy)},
+    {Hands-on labs / own projects}, {Whitepapers / docs / FAQs}, {AWS Skill Builder},
+    {Neal Davis / Digital Cloud Training}, {Whizlabs / other platforms}, {Adrian Cantrill},
+    {Books / study guides}}]
+\addplot[fill=ChartGreen,draw=ChartGreen!80!black] coordinates {
+ (51,1) (44,2) (41,3)};
+\addplot[fill=ChartAmber!70,draw=ChartAmber] coordinates {
+ (29,4) (16,5)};
+\addplot[fill=ChartBlue!35,draw=ChartBlue] coordinates {
+ (15,6) (14,7) (13,8) (12,9) (10,10)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Resource verdicts from the posts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}l r X@{}}
+\toprule
+Resource & Reports & What the reports say\\\midrule
+Practice exams (any) & 51 & The main feedback loop. Tutorials Dojo and Neal Davis dominate the named banks.\\
+Tutorials Dojo (TD) & 44 & Often called harder than the real exam, with detailed explanations. One multi-cert pass was disappointed with the SOA question sets.\\
+Stephane Maarek (Udemy) & 41 & The default video course. Several SAA or DVA holders skipped overlapping sections and went straight to practice.\\
+Hands-on labs / own projects & 29 & Study labs, not exam tasks. The exam has no labs, but practice builds the configuration intuition recall posts reward.\\
+Whitepapers / docs / FAQs & 16 & Used to close a gap or verify a service limit. One 877 scorer read the AWS docs for services they were not confident about.\\
+AWS Skill Builder / official & 15 & Free review sections and official practice questions are cited; one pass lost paid access mid-study but kept the free review material.\\
+Neal Davis / Digital Cloud Training & 14 & Practice exams described as closer in difficulty to the real exam than Tutorials Dojo.\\
+Whizlabs / other platforms & 13 & A secondary bank; some candidates used it alongside TD or Maarek.\\
+Adrian Cantrill & 12 & Deep course. Some used the older SysOps course; others chose it for the longer timeline.\\
+Books / study guides & 10 & Small share. Good for revision tables and service limits.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+Smaller shares: AI assistant (7), YouTube or freeCodeCamp (7) and Anki or flashcards (1). One 877 scorer combined practice tests with review, AWS docs and quick labs, and wrote that Neal Davis's exams felt closer in difficulty than Tutorials Dojo's. Another 844 scorer passed in part by building open-source practice exams after a Skill Builder subscription expired.
+
+\subsection{The review habit that works}
+
+The strongest habit in the passing posts is written review of every wrong answer, including why each wrong option fails.
+
+\begin{clarifybox}
+``What helped me most was reading their explanations and understanding why the other choices were wrong, rather than memorizing the answers.''\\
+\hfill --- pass
+\end{clarifybox}
+
+\begin{clarifybox}
+``Review mode really helps understand the answer choices even if you scored right on the question.''\\
+\hfill --- pass, 10-day preparation
+\end{clarifybox}
+
+\begin{tipbox}
+For each wrong answer, write one line: the symptom or requirement in the question, the service that wins, and the property that removes each wrong option. One candidate spent at least three hours on a practice exam, reading the explanations for wrong answers and then the AWS docs; another explained each option out loud during every mock. Written review beats another video pass.
+\end{tipbox}
+
+\subsection{How long people study}
+
+Reported timelines fall into four overlapping groups. Figure~\ref{fig:windows} shows the counts and representative reports. One post can mention more than one window.
+
+\begin{manualfigure}[type={Diagram}, title={Reported study windows across 72 exam reports}, label={fig:windows},
+ caption={How many reports mention each study window, with representative passes from Table~\ref{tab:timeline}. One report can match more than one window.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}[
+  stage/.style={draw=Rule,rounded corners=2mm,minimum height=37mm,text width=0.19\linewidth,
+    align=center,font=\sffamily\scriptsize,inner sep=2.5mm},
+  every node/.style={font=\sffamily}]
+\node[stage,draw=ChartRose,fill=ChartRose!8] (a) at (0,0)
+  {\textbf{\small 2 weeks or less}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}19}\\[1pt] reports\\[4pt]12-day pass\\ under a week};
+\node[stage,draw=ChartRose,fill=ChartRose!8,right=3mm of a] (b)
+  {\textbf{\small 3--6 weeks}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}7}\\[1pt] reports\\[4pt]3 weeks after work\\ 4 weeks};
+\node[stage,draw=ChartAmber,fill=ChartAmber!8,right=3mm of b] (c)
+  {\textbf{\small 2--3 months}\\[3pt]{\sffamily\bfseries\Large\color{ChartAmber}6}\\[1pt] reports\\[4pt]months of grinding\\ 877 path};
+\node[stage,draw=ChartBlue,fill=ChartBlue!8,right=3mm of c] (d)
+  {\textbf{\small 4+ months}\\[3pt]{\sffamily\bfseries\Large\color{ChartBlue}6}\\[1pt] reports\\[4pt]5 months of study\\ months of prep};
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]a.east) -- ([yshift=6mm]b.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]b.east) -- ([yshift=6mm]c.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]c.east) -- ([yshift=6mm]d.west);
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Representative reports behind the study windows},label=tab:timeline]
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Window & Representative report & Score\\\midrule
+2 weeks or less & 12-day pass; first AWS certification & not stated\\
+2 weeks or less & Under a week with 4 years of AWS experience & not stated\\
+2 weeks or less & 10 days while working as a DevOps engineer & not stated\\
+2 weeks or less & Two weeks using Maarek and Neal Davis & not stated\\
+2 weeks or less & Scheduled two weeks after DVA, after earlier SAA and DVA study & 877\\
+3--6 weeks & 3 weeks after work, about 3--4 hours a day & not stated\\
+3--6 weeks & 4 weeks while working with AWS daily & not stated\\
+2--3 months & Months of grinding before the associate triad & 844\\
+4+ months & 5 months of study & not stated\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+The windows overlap and the score column is sparse. Only two of these nine reports state a scaled score. Use the timeline to choose a study rhythm, not to predict your result.
+\end{notebox}
+
+\subsection{Practice scores and real results}
+
+The link between practice scores and the real result is weak. Table~\ref{tab:cal} shows the reported pairs. Legacy rows are labelled; they come from SOA-C02 or SysOps reports before October 2025.
+
+\begin{manualtable}[caption={Reported practice scores and real outcomes},label={tab:cal}]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Practice reported & Outcome & Score\\\midrule
+Neal Davis 61\% and 69\% on last two tests & Pass, 2 weeks & not stated\\
+TD first attempts 58--88\% & Pass & not stated\\
+TD 70--90\%; Neal Davis 80\%+ & Pass & 877\\
+Neal Davis 69--82\% & Pass, 12 days & not stated\\
+TD 60--67\% first; 75--89\% timed later & Pass & not stated\\
+TD 75--96\%; bonus set 61\% & Pass (legacy SOA-C02) & 854\\
+TD 52--67\% in review mode & Pass, 10 days & not stated\\
+Maarek 60--70\% & Pass (legacy SysOps) & not stated\\
+TD 70\%, then 67\%; retake 96\% & Pass (legacy SysOps) & not stated\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+One pass scored 52--67\% on four exam attempts and still passed after 10 days. Another had 61\% and 69\% on the last two practice exams and passed. A third scored 75--96\% on TD and passed with 854 on SOA-C02. Practice percentage is not a scaled score and cannot be converted directly.
+\end{notebox}
+
+\section{Why people fail}
+
+Of the 72 detailed reports, 23 claim a pass in the title, 3 claim a fail and 46 make neither claim; only 5 posts state a numeric scaled score. 19 reports mention retaking or failing. The three fail-titled threads include one legacy SysOps story that ends with a DevOps Pro pass. The failure posts name four recurring causes.
+
+\begin{enumerate}
+\item \textbf{Practice volume without diagnosis.} One fail author finished a CloudOps course and then spent two weeks on Tutorials Dojo at ``about 2--3 tests per day.'' More tests did not fix the gap. The author wrote: ``I failed the CloudOps Engineer exam and I’m not sure how to move forward now.''
+\item \textbf{Prior certificates are not a guarantee.} A 655 scorer held SAA and DVA, had projects and a cloud degree, and still missed the pass mark. They wrote that they used Maarek for the first attempt and Neal Davis before the second, and still felt neither course explained the exam well.
+\item \textbf{Second-guessing under pressure.} A legacy SysOps pass who later posted a detailed debrief wrote that looking up questions afterwards, they immediately knew of three answers they should not have changed. They named simple details such as CNAME versus Alias in Route 53 and S3 default replication as the kind of thing that trips candidates.
+\item \textbf{Exam wording and enterprise context.} One candidate with over a year of AWS experience posted immediately after sitting the exam: ``I have never felt more defeated taking the exam.'' They added that the wording required practical enterprise context and that some of it could not be replicated easily in labs.
+\end{enumerate}
+
+\begin{warnbox}
+The scaled-score sample is five people. One score is below 720 (655) and four are at or above it (790, 844, 854, 877). Do not calculate a pass rate from five self-selected scores. Use the failure themes to direct study, not to judge your odds.
+\end{warnbox}

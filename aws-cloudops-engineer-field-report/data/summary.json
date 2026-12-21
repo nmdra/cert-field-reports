@@ -1,0 +1,1264 @@
+{
+ "exam": "AWS Certified CloudOps Engineer - Associate",
+ "exam_code": "SOA-C03",
+ "report_date": "2026-12-20",
+ "date_start": "2025-06-01",
+ "date_end": "2026-12-17",
+ "posts_crawled": 8954,
+ "posts_title_match": 189,
+ "posts_title_excluded": 29,
+ "posts_title_kept": 160,
+ "posts_excluded_ids": 19,
+ "posts_after_manual": 141,
+ "posts_removed_or_short": 69,
+ "posts_body_300": 72,
+ "posts_low_engagement": 0,
+ "posts": 72,
+ "selection_rule": "all substantial bodies (300+ characters) after manual exclusions",
+ "official_facts": {
+  "questions": 65,
+  "scored_questions": 50,
+  "unscored_questions": 15,
+  "minutes": 130,
+  "pass_mark": 720,
+  "max_score": 1000,
+  "price_usd": 150,
+  "esl_extra_minutes": 30,
+  "labs": 0,
+  "domains": {
+   "Monitoring, Logging, Analysis, Remediation and Performance Optimization": 22,
+   "Reliability and Business Continuity": 22,
+   "Deployment, Provisioning and Automation": 22,
+   "Security and Compliance": 16,
+   "Networking and Content Delivery": 18
+  },
+  "replaced_code": "SOA-C02",
+  "replaced_name": "AWS Certified SysOps Administrator - Associate",
+  "last_day_old_exam": "2025-09-29",
+  "first_day_new_exam": "2025-09-30"
+ },
+ "exam_facts": {
+  "questions": 65,
+  "minutes": 130,
+  "pass_mark": 720,
+  "esl_extra_minutes": 30,
+  "max_score": 1000
+ },
+ "threads_with_comments": 70,
+ "comments": 612,
+ "date_range_selected": [
+  "2025-06-03",
+  "2026-11-30"
+ ],
+ "median_post_score": 7.0,
+ "median_post_comments": 5.0,
+ "resources_docs": {
+  "Practice exams (generic)": 51,
+  "Tutorials Dojo (TD)": 44,
+  "Stephane Maarek (Udemy)": 41,
+  "Hands-on labs / own projects": 29,
+  "Whitepapers / docs / FAQs": 16,
+  "AWS Skill Builder / official": 15,
+  "Neal Davis / Digital Cloud Training": 14,
+  "Whizlabs / other platforms": 13,
+  "Adrian Cantrill": 12,
+  "Books / study guides": 10,
+  "AI assistant": 7,
+  "YouTube / freeCodeCamp / videos": 7,
+  "Anki / flashcards": 1
+ },
+ "resources_mentions": {
+  "Practice exams (generic)": 172,
+  "Hands-on labs / own projects": 164,
+  "Stephane Maarek (Udemy)": 151,
+  "Tutorials Dojo (TD)": 116,
+  "AWS Skill Builder / official": 43,
+  "Whizlabs / other platforms": 29,
+  "Neal Davis / Digital Cloud Training": 27,
+  "Whitepapers / docs / FAQs": 25,
+  "YouTube / freeCodeCamp / videos": 24,
+  "Adrian Cantrill": 23,
+  "AI assistant": 16,
+  "Books / study guides": 16,
+  "Anki / flashcards": 1
+ },
+ "topics_docs": {
+  "CloudWatch metrics / alarms": 16,
+  "EC2 / ASG / EBS performance": 14,
+  "Containers / ECS / EKS": 13,
+  "CloudFormation / CDK": 11,
+  "IAM / Organizations / SCP": 11,
+  "VPC / networking": 11,
+  "S3 / storage performance": 9,
+  "EventBridge / SNS / SQS": 8,
+  "Lambda / event-driven automation": 7,
+  "Cost optimization / budgets": 6,
+  "ELB / Route 53 / DNS": 6,
+  "Backup / DR / RTO RPO": 5,
+  "KMS / ACM / Secrets Manager": 5,
+  "Systems Manager / automation": 5,
+  "CloudTrail / Config / logging": 4,
+  "RDS / DynamoDB / ElastiCache": 4,
+  "Security groups / NACL / WAF": 4,
+  "Terraform / third-party IaC": 4,
+  "Hybrid / DX / VPN": 1,
+  "Security Hub / GuardDuty / Inspector": 1,
+  "Network troubleshooting / Flow Logs": 0
+ },
+ "topics_mentions": {
+  "CloudWatch metrics / alarms": 32,
+  "Containers / ECS / EKS": 27,
+  "CloudFormation / CDK": 20,
+  "EC2 / ASG / EBS performance": 20,
+  "IAM / Organizations / SCP": 17,
+  "ELB / Route 53 / DNS": 15,
+  "Backup / DR / RTO RPO": 14,
+  "S3 / storage performance": 12,
+  "VPC / networking": 12,
+  "EventBridge / SNS / SQS": 11,
+  "Systems Manager / automation": 10,
+  "KMS / ACM / Secrets Manager": 9,
+  "Lambda / event-driven automation": 9,
+  "Cost optimization / budgets": 8,
+  "CloudTrail / Config / logging": 7,
+  "RDS / DynamoDB / ElastiCache": 5,
+  "Terraform / third-party IaC": 5,
+  "Security groups / NACL / WAF": 4,
+  "Security Hub / GuardDuty / Inspector": 2,
+  "Hybrid / DX / VPN": 1,
+  "Network troubleshooting / Flow Logs": 0
+ },
+ "logistics_docs": {
+  "No labs / question format": 27,
+  "Retake / fail": 19,
+  "Result delay": 15,
+  "Flag and review": 6,
+  "Long questions": 6,
+  "Score reported": 6,
+  "Time discipline": 6,
+  "Online proctoring": 3,
+  "Test centre": 1
+ },
+ "logistics_mentions": {
+  "No labs / question format": 115,
+  "Retake / fail": 49,
+  "Result delay": 21,
+  "Time discipline": 20,
+  "Flag and review": 12,
+  "Long questions": 9,
+  "Online proctoring": 8,
+  "Score reported": 8,
+  "Test centre": 1
+ },
+ "duration_buckets": {
+  "<=2 weeks": 19,
+  "3-6 weeks": 7,
+  "2-3 months": 6,
+  "4+ months": 6
+ },
+ "scores": {
+  "count": 5,
+  "median": 844,
+  "mean": 804,
+  "min": 655,
+  "max": 877,
+  "below_pass": 1,
+  "below_pass_values": [
+   655
+  ],
+  "near_miss_last_20": 0,
+  "at_or_above_pass": 4,
+  "distribution": {
+   "<700": 1,
+   "700-739": 0,
+   "740-779": 0,
+   "780-819": 1,
+   "820-859": 2,
+   "860-899": 1,
+   "900-1000": 0
+  },
+  "pass_bins": {
+   "under 700": 1,
+   "700-779": 0,
+   "780-819": 1,
+   "820-859": 2,
+   "860-899": 1,
+   "900-1000": 0
+  },
+  "excluded_conflicts": 0,
+  "excluded_conflicts_ids": [],
+  "excluded_prior_attempts": 1,
+  "excluded_prior_attempt_ids": [
+   "1vt31hn"
+  ],
+  "percentiles": {
+   "p10": 655,
+   "p90": 877
+  }
+ },
+ "score_by_post": {
+  "1xv4kxg": 844,
+  "1p1sflx": 655,
+  "1orpt2j": 877,
+  "1nu5uwo": 854,
+  "1l2275e": 790
+ },
+ "outcomes_title": {
+  "pass": 23,
+  "other": 46,
+  "fail": 3
+ },
+ "top_posts": [
+  {
+   "id": "1xv4kxg",
+   "score": 123,
+   "comments": 14,
+   "title": "Certified AWS CloudOps Engineer (SOA-C03)!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xv4kxg/",
+   "created": "2026-11-13"
+  },
+  {
+   "id": "1rw6p4v",
+   "score": 60,
+   "comments": 18,
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) today",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rw6p4v/",
+   "created": "2026-03-17"
+  },
+  {
+   "id": "1uat7dy",
+   "score": 53,
+   "comments": 21,
+   "title": "Passed CloudOps - 6/12 on the Golden Path.",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uat7dy/",
+   "created": "2026-06-20"
+  },
+  {
+   "id": "1y8zvv1",
+   "score": 46,
+   "comments": 15,
+   "title": "Passed AWS CloudOps SOA-C03 exam",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8zvv1/",
+   "created": "2026-11-30"
+  },
+  {
+   "id": "1r108am",
+   "score": 44,
+   "comments": 6,
+   "title": "Passed AWS CloudOps Engineer Associate (SOA-C03)",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1r108am/",
+   "created": "2026-02-10"
+  },
+  {
+   "id": "1nwxpxp",
+   "score": 40,
+   "comments": 9,
+   "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/",
+   "created": "2025-10-03"
+  },
+  {
+   "id": "1l7eoq6",
+   "score": 37,
+   "comments": 13,
+   "title": "Passed Sysops Administrator",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "created": "2025-06-09"
+  },
+  {
+   "id": "1orpt2j",
+   "score": 37,
+   "comments": 8,
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "created": "2025-11-08"
+  },
+  {
+   "id": "1m9bh2b",
+   "score": 37,
+   "comments": 8,
+   "title": "Passed: SOA-C02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1m9bh2b/",
+   "created": "2025-07-25"
+  },
+  {
+   "id": "1vt31hn",
+   "score": 37,
+   "comments": 6,
+   "title": "Failed AWS SysOps Twice, but Cleared AWS DevOps Pro on the First Attempt!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt31hn/",
+   "created": "2026-08-19"
+  }
+ ],
+ "recent": {
+  "raw_posts_dec1_17": 206,
+  "selected_posts_dec1_17": 0,
+  "selected_ids": [],
+  "posts": []
+ },
+ "logistics_extra": {
+  "ran_out_of_time": 3,
+  "stopped_or_terminated_exam": 0,
+  "both_td_and_maarek": 29,
+  "test_centre_mentions": 1,
+  "online_proctoring_mentions": 2
+ },
+ "versions": {
+  "threads_mentioning_c03": 54,
+  "threads_mentioning_c02_or_sysops": 45,
+  "threads_mentioning_both": 29,
+  "selected_pre_oct_2025": 26,
+  "selected_post_oct_2025": 46
+ },
+ "invalidation": {
+  "threads": 0,
+  "online_or_remote": 0,
+  "test_centre_or_in_person": 0,
+  "appeal_mentioned": 0,
+  "titles": []
+ },
+ "quotes": {
+  "diff1": {
+   "id": "1xv4kxg",
+   "title": "Certified AWS CloudOps Engineer (SOA-C03)!",
+   "score": 123,
+   "comments": 14,
+   "created": "2026-11-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xv4kxg/",
+   "text": "Honestly, this one is wayyy harder than SAA and DVA."
+  },
+  "diff2": {
+   "id": "1nwxpxp",
+   "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough",
+   "score": 40,
+   "comments": 9,
+   "created": "2025-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/",
+   "text": "This is a very challenging Associate-level exam and it has emphasis on scenario-based questions."
+  },
+  "diff3": {
+   "id": "1nwxpxp",
+   "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough",
+   "score": 40,
+   "comments": 9,
+   "created": "2025-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/",
+   "text": "You won't just be asked what a service does, you'll be asked which specific configuration, metric, or automation tool should be used to solve a real-world operational problem."
+  },
+  "diff4": {
+   "id": "1o9hosc",
+   "title": "Just took the AWS CloudOps Admin - Associate",
+   "score": 19,
+   "comments": 15,
+   "created": "2025-10-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o9hosc/",
+   "text": "I have never felt more defeated taking the exam."
+  },
+  "diff5": {
+   "id": "1o9hosc",
+   "title": "Just took the AWS CloudOps Admin - Associate",
+   "score": 19,
+   "comments": 15,
+   "created": "2025-10-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o9hosc/",
+   "text": "This requires true enterprise/practical experience."
+  },
+  "diff6": {
+   "id": "1y8zvv1",
+   "title": "Passed AWS CloudOps SOA-C03 exam",
+   "score": 46,
+   "comments": 15,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8zvv1/",
+   "text": "Passed the CloudOps exam and it was suprising easier than I was expecting."
+  },
+  "diff7": {
+   "id": "1y8zvv1",
+   "title": "Passed AWS CloudOps SOA-C03 exam",
+   "score": 46,
+   "comments": 15,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8zvv1/",
+   "text": "If you have done AWS SAA certification, then this exam will be easier."
+  },
+  "diff8": {
+   "id": "1m6bnnx",
+   "title": "Passed SOA-C02!",
+   "score": 18,
+   "comments": 5,
+   "created": "2025-07-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1m6bnnx/",
+   "text": "This one felt like a really tough one and I really thought I failed it walking out."
+  },
+  "antidump": {
+   "id": "1mo5ja2",
+   "title": "Sys Ops - It's not sinking in",
+   "score": 4,
+   "comments": 11,
+   "created": "2025-08-12",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mo5ja2/",
+   "text": "Do NOT use skillcertpro or any exam dumps - you risk being banned / exam revoked"
+  },
+  "proctor_smooth": {
+   "id": "1wqzrit",
+   "title": "Passed SOA-C03 (my 8th) today!",
+   "score": 27,
+   "comments": 5,
+   "created": "2026-09-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wqzrit/",
+   "text": "gets smoother each time."
+  },
+  "td_pace": {
+   "id": "1p064cn",
+   "title": "I failed the AWS CloudOps Engineer",
+   "score": 7,
+   "comments": 8,
+   "created": "2025-11-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1p064cn/",
+   "text": "about 2\u20133 tests per day."
+  },
+  "nolabs": {
+   "id": "1ncudf1",
+   "title": "AWS Certified CloudOps Engineer - Associate (SOA-C03) - Resources",
+   "score": 9,
+   "comments": 8,
+   "created": "2025-09-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ncudf1/",
+   "text": "So - no hands on labs for the exam - only multiple choice style questions."
+  },
+  "price": {
+   "id": "1oo05fs",
+   "title": "Exam Update: AWS CloudOps Engineer Associate (SOA-C03)",
+   "score": 3,
+   "comments": 12,
+   "created": "2025-11-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oo05fs/",
+   "text": "Exam Price: $150 USD"
+  },
+  "duration": {
+   "id": "1oo05fs",
+   "title": "Exam Update: AWS CloudOps Engineer Associate (SOA-C03)",
+   "score": 3,
+   "comments": 12,
+   "created": "2025-11-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oo05fs/",
+   "text": "Duration: 130 minutes"
+  },
+  "passmark": {
+   "id": "1oo05fs",
+   "title": "Exam Update: AWS CloudOps Engineer Associate (SOA-C03)",
+   "score": 3,
+   "comments": 12,
+   "created": "2025-11-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oo05fs/",
+   "text": "Passing Score: 720 / 1000"
+  },
+  "rename": {
+   "id": "1n92dc0",
+   "title": "\"AWS Certified SysOps Administrator - Associate\" going to be renamed as \"AWS Certified CloudOps Engineer - Associate\"",
+   "score": 27,
+   "comments": 5,
+   "created": "2025-09-05",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1n92dc0/",
+   "text": "September 30, 2025: First day to take AWS Certified CloudOps Engineer - Associate (SOA-C03) exam"
+  },
+  "nolabs2": {
+   "id": "1n1brrg",
+   "title": "SOA-C02",
+   "score": 3,
+   "comments": 4,
+   "created": "2025-08-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1n1brrg/",
+   "text": "The format is 65 multiple-choice/multiple-response questions only, so no need to stress about console/CLI tasks or time management for labs."
+  },
+  "proctor1": {
+   "id": "1wqzrit",
+   "title": "Passed SOA-C03 (my 8th) today!",
+   "score": 27,
+   "comments": 5,
+   "created": "2026-09-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wqzrit/",
+   "text": "As usual, it was online proctored and the process gets smoother each time."
+  },
+  "result1": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "Got the result email around 7 PM \u2014 877/1000."
+  },
+  "result2": {
+   "id": "1rw6p4v",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) today",
+   "score": 60,
+   "comments": 18,
+   "created": "2026-03-17",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rw6p4v/",
+   "text": "I took the exam literally just 6 hours ago, and I'm still surprised and nervous as well."
+  },
+  "time1": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "On exam day, I took my first pass through the exam quickly to identify the more complex scenarios, then took my time to answer each of the easier questions after I completed that first pass."
+  },
+  "time2": {
+   "id": "1s60m9s",
+   "title": "Passed SOA-C03 (CloudOps)",
+   "score": 32,
+   "comments": 3,
+   "created": "2026-03-28",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1s60m9s/",
+   "text": "Felt somewhat difficult but I finished it with exactly 60 minutes left, which was surprising because for SAA I almost ran out of time."
+  },
+  "time3": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Unthankfully they let the time continue to run on the exam during that time."
+  },
+  "time4": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Kicked me out of my exam with 13 questions left."
+  },
+  "time5": {
+   "id": "1uanrrb",
+   "title": "Passed CloudOps SOA-C03 (just barely)",
+   "score": 32,
+   "comments": 10,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uanrrb/",
+   "text": "I knew it was going to be close, especially because I didn\u2019t have time to review anything since my laptop started dying on my last few questions from not plugging in my laptop beforehand (facepalm), but a pass is a pass so I\u2019ll take it."
+  },
+  "time6": {
+   "id": "1n1brrg",
+   "title": "SOA-C02",
+   "score": 3,
+   "comments": 4,
+   "created": "2025-08-27",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1n1brrg/",
+   "text": "For time management, you can focus more on pacing yourself through the 65 questions."
+  },
+  "triage": {
+   "id": "1nwxpxp",
+   "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough",
+   "score": 40,
+   "comments": 9,
+   "created": "2025-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/",
+   "text": "For example, if an EC2 instance is unreachable, the first step is usually CloudWatch Status Checks (System and Instance), then Security Groups/NACLs, then VPC Routing Tables/Gateways."
+  },
+  "ssm": {
+   "id": "1nwxpxp",
+   "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough",
+   "score": 40,
+   "comments": 9,
+   "created": "2025-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/",
+   "text": "AWS Systems Manager (SSM) Mastery: Know the difference between SSM Document types (Automation, Command), when to use Patch Manager vs. a custom script, and the use case for Session Manager (secure access without Bastion hosts/SSH keys)."
+  },
+  "scp": {
+   "id": "1nwxpxp",
+   "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough",
+   "score": 40,
+   "comments": 9,
+   "created": "2025-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nwxpxp/",
+   "text": "Security Boundaries: Be crystal clear on the difference and function of Service Control Policies (SCPs) (Organizations-level, deny list only), IAM Policies (user/role level), and Resource-based policies (S3 bucket, SQS queue)."
+  },
+  "recall1": {
+   "id": "1wqzrit",
+   "title": "Passed SOA-C03 (my 8th) today!",
+   "score": 27,
+   "comments": 5,
+   "created": "2026-09-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wqzrit/",
+   "text": "I was expecting a lot of questions on networking, CIDR, and monitoring."
+  },
+  "recall2": {
+   "id": "1wqzrit",
+   "title": "Passed SOA-C03 (my 8th) today!",
+   "score": 27,
+   "comments": 5,
+   "created": "2026-09-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wqzrit/",
+   "text": "Curiously enough, I didn't get many and I think I came across the word \"CIDR\" in only one or two questions."
+  },
+  "recall3": {
+   "id": "1wqzrit",
+   "title": "Passed SOA-C03 (my 8th) today!",
+   "score": 27,
+   "comments": 5,
+   "created": "2026-09-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wqzrit/",
+   "text": "CloudFormation, VPC, IAM - yes."
+  },
+  "recall4": {
+   "id": "1w7d55n",
+   "title": "Just went through SOA-C03",
+   "score": 9,
+   "comments": 6,
+   "created": "2026-09-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1w7d55n/",
+   "text": "In this attempt I had : Give or take : 15-16 questions about observability purely."
+  },
+  "recall5": {
+   "id": "1m6bnnx",
+   "title": "Passed SOA-C02!",
+   "score": 18,
+   "comments": 5,
+   "created": "2025-07-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1m6bnnx/",
+   "text": "Best hint I can give is to really focus on common solution patterns in your studies and understand what products can't do."
+  },
+  "recall6": {
+   "id": "1wna0kd",
+   "title": "Passed AWS Certified CloudOps Engineer Associate (SOA-C03) \u2013 My 6th AWS Certification!",
+   "score": 20,
+   "comments": 13,
+   "created": "2026-09-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wna0kd/",
+   "text": "Monitoring and troubleshooting: CloudWatch metrics, logs and alarms, CloudWatch Agent, CloudTrail, EventBridge, and identifying the right monitoring/remediation approach."
+  },
+  "td1": {
+   "id": "1r108am",
+   "title": "Passed AWS CloudOps Engineer Associate (SOA-C03)",
+   "score": 44,
+   "comments": 6,
+   "created": "2026-02-10",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1r108am/",
+   "text": "Prep was Stephane Maarek (skipped overlapping SAA/DVA content) plus Tutorials Dojo practice exams."
+  },
+  "td2": {
+   "id": "1uanrrb",
+   "title": "Passed CloudOps SOA-C03 (just barely)",
+   "score": 32,
+   "comments": 10,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uanrrb/",
+   "text": "TD exams were definitely much harder and trickier than the actual exam, but still be sure to really understand the answers you got wrong."
+  },
+  "td3": {
+   "id": "1nu5uwo",
+   "title": "Passed SOA-C02 on the very last day - my impressions and some constructive criticism",
+   "score": 18,
+   "comments": 16,
+   "created": "2025-09-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nu5uwo/",
+   "text": "I think TD is excellent for SAA and DVA but I was a bit disappointed with the SOA question sets."
+  },
+  "maarek1": {
+   "id": "1rw6p4v",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) today",
+   "score": 60,
+   "comments": 18,
+   "created": "2026-03-17",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rw6p4v/",
+   "text": "In the last two weeks, I spent about 2 hours a day learning Marak's course on Udemy and then practicing with Davis's course."
+  },
+  "maarek2": {
+   "id": "1uanrrb",
+   "title": "Passed CloudOps SOA-C03 (just barely)",
+   "score": 32,
+   "comments": 10,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uanrrb/",
+   "text": "I studied Stephane Maarek\u2019s course on Udemy and then drilled Tutorial Dojos exams."
+  },
+  "cantrill": {
+   "id": "1owypfp",
+   "title": "SOA-CO3 IS IN THE BAG!!!",
+   "score": 18,
+   "comments": 5,
+   "created": "2025-11-14",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1owypfp/",
+   "text": "For study materials, I used Cantrill\u2019s SysOps Administrator Course (I availed this before all the drama) and TD CloudOps Engineer Practice Exams."
+  },
+  "neal1": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "Also, I personally felt that Neal Davis\u2019 practice exams were closer in difficulty to the real exam, while Tutorial Dojo\u2019s were slightly harder."
+  },
+  "neal2": {
+   "id": "1qspxgy",
+   "title": "[Passed] AWS Certified CloudOps Engineer \u2013 Associate (SOA\u2011C03) \u2013 My first time experience - Just 12 days",
+   "score": 21,
+   "comments": 5,
+   "created": "2026-02-01",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qspxgy/",
+   "text": "Took all 5 of Neal Davis\u2019s practice exams on Udemy"
+  },
+  "docs": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "Read AWS docs for the services you keep missing."
+  },
+  "labs1": {
+   "id": "1uat7dy",
+   "title": "Passed CloudOps - 6/12 on the Golden Path.",
+   "score": 53,
+   "comments": 21,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uat7dy/",
+   "text": "I also do a lot of hands-on labs, for whatever I need to make sure I really know."
+  },
+  "labs2": {
+   "id": "1o9hosc",
+   "title": "Just took the AWS CloudOps Admin - Associate",
+   "score": 19,
+   "comments": 15,
+   "created": "2025-10-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o9hosc/",
+   "text": "Some of this stuff you cant even replicate with labs."
+  },
+  "labs3": {
+   "id": "1o9hosc",
+   "title": "Just took the AWS CloudOps Admin - Associate",
+   "score": 19,
+   "comments": 15,
+   "created": "2025-10-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o9hosc/",
+   "text": "Studying can get you part way, but hands on will get you to the finish line IMO."
+  },
+  "ai1": {
+   "id": "1uanrrb",
+   "title": "Passed CloudOps SOA-C03 (just barely)",
+   "score": 32,
+   "comments": 10,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uanrrb/",
+   "text": "I put all of my incorrect questions and any concepts I was struggling with into ChatGPT, which helped me to solidify the topics more."
+  },
+  "ai2": {
+   "id": "1te8izv",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03)",
+   "score": 31,
+   "comments": 11,
+   "created": "2026-05-15",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1te8izv/",
+   "text": "I made a note using Claude Code."
+  },
+  "ai3": {
+   "id": "1te8izv",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03)",
+   "score": 31,
+   "comments": 11,
+   "created": "2026-05-15",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1te8izv/",
+   "text": "Claude really made the notes a bit more descriptive but it really helped the day before exam as I skimmed through the notes for an overall revision."
+  },
+  "skillbuilder": {
+   "id": "1xv4kxg",
+   "title": "Certified AWS CloudOps Engineer (SOA-C03)!",
+   "score": 123,
+   "comments": 14,
+   "created": "2026-11-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xv4kxg/",
+   "text": "Luckily the review section of the exam prep plan is free so I still get to study, without official AWS practice questions though."
+  },
+  "review1": {
+   "id": "1wna0kd",
+   "title": "Passed AWS Certified CloudOps Engineer Associate (SOA-C03) \u2013 My 6th AWS Certification!",
+   "score": 20,
+   "comments": 13,
+   "created": "2026-09-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wna0kd/",
+   "text": "What helped me most was reading their explanations and understanding why the other choices were wrong, rather than memorizing the answers."
+  },
+  "review2": {
+   "id": "1uat7dy",
+   "title": "Passed CloudOps - 6/12 on the Golden Path.",
+   "score": 53,
+   "comments": 21,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uat7dy/",
+   "text": "Whenever I'm doing a mock exam, I read all the alternatives thoroughly and make sure I explain out loud why each one is wrong or right."
+  },
+  "review3": {
+   "id": "1te8izv",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03)",
+   "score": 31,
+   "comments": 11,
+   "created": "2026-05-15",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1te8izv/",
+   "text": "Review mode really helps understand the answer choices even if you scored right on the question."
+  },
+  "review4": {
+   "id": "1m41ny6",
+   "title": "AWS SysOps Admin - Is TutorialDojo practice exams enough to prep for exam",
+   "score": 10,
+   "comments": 15,
+   "created": "2025-07-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1m41ny6/",
+   "text": "Takes me at least 3 hours - for the answers i get wrong, i read the explanations and then the AWS docs."
+  },
+  "fail1": {
+   "id": "1p064cn",
+   "title": "I failed the AWS CloudOps Engineer",
+   "score": 7,
+   "comments": 8,
+   "created": "2025-11-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1p064cn/",
+   "text": "I failed the CloudOps Engineer exam and I\u2019m not sure how to move forward now."
+  },
+  "fail2": {
+   "id": "1p064cn",
+   "title": "I failed the AWS CloudOps Engineer",
+   "score": 7,
+   "comments": 8,
+   "created": "2025-11-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1p064cn/",
+   "text": "I started a CloudOps course on Udemy and, after finishing it, I spent two weeks doing Tutorials Dojo practice exams, about 2\u20133 tests per day."
+  },
+  "fail3": {
+   "id": "1p1sflx",
+   "title": "AWS SOA3 CloudOps Engineer",
+   "score": 7,
+   "comments": 3,
+   "created": "2025-11-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1p1sflx/",
+   "text": "I took this exam last month and scored 655, which was not enough to pass."
+  },
+  "fail4": {
+   "id": "1p1sflx",
+   "title": "AWS SOA3 CloudOps Engineer",
+   "score": 7,
+   "comments": 3,
+   "created": "2025-11-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1p1sflx/",
+   "text": "I currently hold the AWS SAA and AWS DVA, so I understand the core concepts of AWS very well, I think."
+  },
+  "fail5": {
+   "id": "1p1sflx",
+   "title": "AWS SOA3 CloudOps Engineer",
+   "score": 7,
+   "comments": 3,
+   "created": "2025-11-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1p1sflx/",
+   "text": "I know the exam places a strong emphasis on scalability, CDN, and networking, so I am a bit worried"
+  },
+  "fail6": {
+   "id": "1wllsbm",
+   "title": "Failed SOA-C03",
+   "score": 10,
+   "comments": 10,
+   "created": "2026-09-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wllsbm/",
+   "text": "As the title shows - I failed SOA-C03 this week (just barely, I think!)."
+  },
+  "fail7": {
+   "id": "1opib1d",
+   "title": "Tips on passing CloudOps Exam?",
+   "score": 0,
+   "comments": 8,
+   "created": "2025-11-05",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1opib1d/",
+   "text": "Got my results back today for the CloudOps exam and failed with a score of 70%."
+  },
+  "fail8": {
+   "id": "1opib1d",
+   "title": "Tips on passing CloudOps Exam?",
+   "score": 0,
+   "comments": 8,
+   "created": "2025-11-05",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1opib1d/",
+   "text": "I studied for two solid weeks and learnt a tonne of new stuff and felt confident, I was sure I passed the second time today."
+  },
+  "fail9": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Looking up a couple of the questions afterwards I immediately knew of 3 I should not have changed my answer on."
+  },
+  "fail10": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Simple stuff like CNAME vs Alias in Route53, what stuff is default replicated in S3."
+  },
+  "fail11": {
+   "id": "1vt31hn",
+   "title": "Failed AWS SysOps Twice, but Cleared AWS DevOps Pro on the First Attempt!",
+   "score": 37,
+   "comments": 6,
+   "created": "2026-08-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt31hn/",
+   "text": "Scored 640/1000 and failed."
+  },
+  "weeks1": {
+   "id": "1qspxgy",
+   "title": "[Passed] AWS Certified CloudOps Engineer \u2013 Associate (SOA\u2011C03) \u2013 My first time experience - Just 12 days",
+   "score": 21,
+   "comments": 5,
+   "created": "2026-02-01",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qspxgy/",
+   "text": "I just passed the AWS Certified CloudOps Engineer \u2013 Associate (SOA\u2011C03) today and figured I\u2019d share my experience, since I only studied for 12 days and this is my first certification from AWS."
+  },
+  "weeks2": {
+   "id": "1y8zvv1",
+   "title": "Passed AWS CloudOps SOA-C03 exam",
+   "score": 46,
+   "comments": 15,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8zvv1/",
+   "text": "In total, it took me less than a week of prep."
+  },
+  "weeks3": {
+   "id": "1te8izv",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03)",
+   "score": 31,
+   "comments": 11,
+   "created": "2026-05-15",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1te8izv/",
+   "text": "For preparation, I had only about 10 days for the CloudOps."
+  },
+  "weeks4": {
+   "id": "1m9bh2b",
+   "title": "Passed: SOA-C02",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-07-25",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1m9bh2b/",
+   "text": "I've been studying for about 4 weeks, but I work with AWS on a daily basis and have done for the last few years, just never was concerned about getting certified previously."
+  },
+  "weeks5": {
+   "id": "1uanrrb",
+   "title": "Passed CloudOps SOA-C03 (just barely)",
+   "score": 32,
+   "comments": 10,
+   "created": "2026-06-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1uanrrb/",
+   "text": "Took me about 3 weeks total of consistent studying for 3-4 hours after work."
+  },
+  "months1": {
+   "id": "1xv4kxg",
+   "title": "Certified AWS CloudOps Engineer (SOA-C03)!",
+   "score": 123,
+   "comments": 14,
+   "created": "2026-11-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xv4kxg/",
+   "text": "Finally achieved the og aws associate triad after months of grinding."
+  },
+  "months2": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Also been doing nothing but this for months in preparation for WGU credit transfer."
+  },
+  "months3": {
+   "id": "1wwrsje",
+   "title": "Achieved: AWS Certified CloudOps Engineer - Associate (SOA-C03)",
+   "score": 5,
+   "comments": 2,
+   "created": "2026-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wwrsje/",
+   "text": "I did study for about 5 months, but the questions were much more involved then I had originally anticipated."
+  },
+  "pair1": {
+   "id": "1rw6p4v",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) today",
+   "score": 60,
+   "comments": 18,
+   "created": "2026-03-17",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rw6p4v/",
+   "text": "I didn't get a high score on two of the practice exams yesterday (61% and 69%), so to be honest, I was quite scared before the exam today."
+  },
+  "pair2": {
+   "id": "1r108am",
+   "title": "Passed AWS CloudOps Engineer Associate (SOA-C03)",
+   "score": 44,
+   "comments": 6,
+   "created": "2026-02-10",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1r108am/",
+   "text": "First attempts were 58%, 62%, 68%, 62%, 72%, 62%, and 88% on the randomized test."
+  },
+  "pair3": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "Scored between 70\u201390% on each set."
+  },
+  "pair4": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "Scored consistently above 80%."
+  },
+  "pair5": {
+   "id": "1qspxgy",
+   "title": "[Passed] AWS Certified CloudOps Engineer \u2013 Associate (SOA\u2011C03) \u2013 My first time experience - Just 12 days",
+   "score": 21,
+   "comments": 5,
+   "created": "2026-02-01",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qspxgy/",
+   "text": "The last two days of my prep was just solving the practice tests and I was consistently scoring between 69-82% gradually increasing in each test."
+  },
+  "pair6": {
+   "id": "1wna0kd",
+   "title": "Passed AWS Certified CloudOps Engineer Associate (SOA-C03) \u2013 My 6th AWS Certification!",
+   "score": 20,
+   "comments": 13,
+   "created": "2026-09-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wna0kd/",
+   "text": "My first attempts on some review sets were only around 60\u201367%, but after reviewing the explanations and understanding why the other choices were wrong, my later timed scores were mostly around 75\u201389%."
+  },
+  "pair7": {
+   "id": "1nu5uwo",
+   "title": "Passed SOA-C02 on the very last day - my impressions and some constructive criticism",
+   "score": 18,
+   "comments": 16,
+   "created": "2025-09-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nu5uwo/",
+   "text": "For reference, these were my TD results on the first attempt: 75% 78% 83% 96% 83% and 61% on the bonus set."
+  },
+  "pair8": {
+   "id": "1te8izv",
+   "title": "Passed CloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03)",
+   "score": 31,
+   "comments": 11,
+   "created": "2026-05-15",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1te8izv/",
+   "text": "I attempted 4 exams and scored around 52%, 57%, 62% and 67%."
+  },
+  "pair9": {
+   "id": "1lttzst",
+   "title": "Pass AWS sysops admin associate!!",
+   "score": 1,
+   "comments": 0,
+   "created": "2025-07-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lttzst/",
+   "text": "I was consistently scoring around 60\u201370%, so I honestly didn\u2019t think I would pass."
+  },
+  "pair10": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Took a Dojo exam and got 70% then took another and got 67%."
+  },
+  "pair11": {
+   "id": "1l7eoq6",
+   "title": "Passed Sysops Administrator",
+   "score": 37,
+   "comments": 13,
+   "created": "2025-06-09",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l7eoq6/",
+   "text": "Studied wrong stuff and took again got 96%."
+  },
+  "two_weeks_sched": {
+   "id": "1orpt2j",
+   "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience",
+   "score": 37,
+   "comments": 8,
+   "created": "2025-11-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1orpt2j/",
+   "text": "Two weeks after that, I scheduled the SOA-C03 (CloudOps Engineer Associate) \u2014 and here we are!"
+  }
+ },
+ "practice_pairs": [
+  {
+   "id": "1rw6p4v",
+   "practice": "Neal Davis 61% and 69% on last two tests",
+   "outcome": "Pass, 2 weeks",
+   "score": "not stated",
+   "quotes": [
+    "pair1"
+   ]
+  },
+  {
+   "id": "1r108am",
+   "practice": "TD first attempts 58\u201388%",
+   "outcome": "Pass",
+   "score": "not stated",
+   "quotes": [
+    "pair2"
+   ]
+  },
+  {
+   "id": "1orpt2j",
+   "practice": "TD 70\u201390%; Neal Davis 80%+",
+   "outcome": "Pass",
+   "score": "877",
+   "quotes": [
+    "pair3",
+    "pair4"
+   ]
+  },
+  {
+   "id": "1qspxgy",
+   "practice": "Neal Davis 69\u201382%",
+   "outcome": "Pass, 12 days",
+   "score": "not stated",
+   "quotes": [
+    "pair5"
+   ]
+  },
+  {
+   "id": "1wna0kd",
+   "practice": "TD 60\u201367% first; 75\u201389% timed later",
+   "outcome": "Pass",
+   "score": "not stated",
+   "quotes": [
+    "pair6"
+   ]
+  },
+  {
+   "id": "1nu5uwo",
+   "practice": "TD 75\u201396%; bonus set 61%",
+   "outcome": "Pass (SOA-C02 legacy)",
+   "score": "854",
+   "quotes": [
+    "pair7"
+   ]
+  },
+  {
+   "id": "1te8izv",
+   "practice": "TD 52\u201367% in review mode",
+   "outcome": "Pass, 10 days",
+   "score": "not stated",
+   "quotes": [
+    "pair8"
+   ]
+  },
+  {
+   "id": "1lttzst",
+   "practice": "Maarek 60\u201370%",
+   "outcome": "Pass (SysOps legacy)",
+   "score": "not stated",
+   "quotes": [
+    "pair9"
+   ]
+  },
+  {
+   "id": "1l7eoq6",
+   "practice": "TD 70%, then 67%; retake 96%",
+   "outcome": "Pass (SysOps legacy)",
+   "score": "not stated",
+   "quotes": [
+    "pair10",
+    "pair11"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "<=2 weeks",
+   "detail": "12-day pass; first AWS certification",
+   "id": "1qspxgy",
+   "score": "not stated",
+   "quotes": [
+    "weeks1"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "Under a week with 4 years of AWS experience",
+   "id": "1y8zvv1",
+   "score": "not stated",
+   "quotes": [
+    "weeks2"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "10 days while working as a DevOps engineer",
+   "id": "1te8izv",
+   "score": "not stated",
+   "quotes": [
+    "weeks3"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "Two weeks using Maarek and Neal Davis",
+   "id": "1rw6p4v",
+   "score": "not stated",
+   "quotes": [
+    "maarek1"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "Scheduled two weeks after DVA after SAA and DVA study",
+   "id": "1orpt2j",
+   "score": "877",
+   "quotes": [
+    "two_weeks_sched"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "3 weeks after work, about 3-4 hours a day",
+   "id": "1uanrrb",
+   "score": "not stated",
+   "quotes": [
+    "weeks5"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "4 weeks while working with AWS daily",
+   "id": "1m9bh2b",
+   "score": "not stated",
+   "quotes": [
+    "weeks4"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "Months of grinding before the associate triad",
+   "id": "1xv4kxg",
+   "score": "844",
+   "quotes": [
+    "months1"
+   ]
+  },
+  {
+   "window": "4+ months",
+   "detail": "5 months of study",
+   "id": "1wwrsje",
+   "score": "not stated",
+   "quotes": [
+    "months3"
+   ]
+  }
+ ]
+}

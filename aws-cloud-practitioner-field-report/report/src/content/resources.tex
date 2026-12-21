@@ -1,0 +1,150 @@
+\clearpage
+\section{Study resources}
+
+\subsection{Most people use the same core stack}
+
+Figure~\ref{fig:res} counts how many of the 203 reports name each resource. One course gives coverage, one practice bank gives feedback, and many reports combine the two: 70 mention both Tutorials Dojo and Stephane Maarek.
+
+\begin{manualfigure}[type={Chart}, title={Ten most-named resources per 203 exam reports}, label=fig:res,
+ caption={Posts naming each of the ten most-named resources (of 203 reports). Green: the three most-named options; amber: the next two; blue: the rest of the top ten. Smaller categories (Neal Davis 13, Jason Dion 7, Whizlabs or other platforms 7) are given in the text. One report can name several resources; word matching is approximate.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=7pt, bar shift=0pt, width=0.84\linewidth, height=7.0cm,
+  enlarge y limits=0.06, xmin=0, xmax=190,
+  xlabel={reports naming the resource}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, xmajorgrids=true, grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,10},
+  yticklabels={{Practice exams (any)}, {Stephane Maarek (Udemy)}, {Tutorials Dojo (TD)},
+    {AWS Skill Builder / official}, {Hands-on labs / own projects}, {AI assistant},
+    {YouTube / freeCodeCamp}, {Whitepapers / docs / FAQs}, {Anki / flashcards}, {Books / study guides}}]
+\addplot[fill=ChartGreen,draw=ChartGreen!80!black] coordinates {
+ (168,1) (126,2) (99,3)};
+\addplot[fill=ChartAmber!70,draw=ChartAmber] coordinates {
+ (69,4) (60,5)};
+\addplot[fill=ChartBlue!35,draw=ChartBlue] coordinates {
+ (58,6) (54,7) (33,8) (20,9) (16,10)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Resource verdicts from the posts},label=tab:res]
+\begin{tabularx}{\linewidth}{@{}l r X@{}}
+\toprule
+Resource & Reports & What the reports say\\\midrule
+Practice exams (any) & 168 & The main feedback loop. Most used are Maarek's included exams, Tutorials Dojo and AWS Skill Builder.\\
+Stephane Maarek (Udemy) & 126 & Full video course with practice exams. Common backbone for a one-month or shorter plan.\\
+Tutorials Dojo (TD) & 99 & Detailed explanations and review mode. Several reports call the mocks close to the real exam.\\
+AWS Skill Builder / official & 69 & Free or low-cost official learning path, labs and practice questions. Useful for structure; often paired with a paid bank.\\
+Hands-on labs / own projects & 60 & Helps services click, especially for people without a cloud job. Small labs beat touring every console.\\
+AI assistant & 58 & Used to generate notes, explain wrong answers and quiz on demand. Verify anything that looks outdated.\\
+YouTube / freeCodeCamp & 54 & Free courses and revision videos. Common as a first pass or last-week refresher.\\
+Whitepapers / docs / FAQs & 33 & Useful for the service that keeps tripping you up; rarely the first resource.\\
+Anki / flashcards & 20 & Spaced repetition for look-alike services; best after a first pass through the material.\\
+Books / study guides & 16 & Small share. Good for structured revision and tables.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+Smaller shares: Neal Davis or Digital Cloud Training (13), Jason Dion (7), and Whizlabs or other platforms (7). One pass skipped videos entirely and generated Claude notes for each domain; another used Claude to turn video transcripts into summaries and scenario questions. AI use is a real thread in the sample, not a fringe one.
+
+\subsection{The review habit that works}
+
+The strongest habit in high-score posts is not more tests. It is a written review of every wrong answer, and often every lucky guess.
+
+\begin{clarifybox}
+``I reviewed every wrong answer, and also any answer I got right by guessing.''\\
+\hfill --- pass, 1000/1000, four weeks of study
+\end{clarifybox}
+
+\begin{clarifybox}
+``Out of all of the resources I definitely think the tutorial dojo review mode helped the most.''\\
+\hfill --- pass, 41 points
+\end{clarifybox}
+
+\begin{tipbox}
+For each wrong answer, write one line: the keyword in the question, the service that wins, and the property that removes each wrong option. One pass described reversing the order: use practice exams first, then review notes only for the gaps they expose. Another said the mock exams are ``where you really learn how AWS asks questions and how to eliminate wrong answers.''
+\end{tipbox}
+
+\subsection{How long people study}
+
+Reported timelines fall into four overlapping groups. Figure~\ref{fig:windows} shows the counts and representative reports. One post can mention more than one window.
+
+\begin{manualfigure}[type={Diagram}, title={Reported study windows across 203 exam reports}, label={fig:windows},
+ caption={How many reports mention each study window, with representative passes from Table~\ref{tab:timeline}. One report can match more than one window.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}[
+  stage/.style={draw=Rule,rounded corners=2mm,minimum height=37mm,text width=0.19\linewidth,
+    align=center,font=\sffamily\scriptsize,inner sep=2.5mm},
+  every node/.style={font=\sffamily}]
+\node[stage,draw=ChartRose,fill=ChartRose!8] (a) at (0,0)
+  {\textbf{\small 2 weeks or less}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}81}\\[1pt] reports\\[4pt]751 in two days\\ 963 in 3--4 days};
+\node[stage,draw=ChartRose,fill=ChartRose!8,right=3mm of a] (b)
+  {\textbf{\small 3--6 weeks}\\[3pt]{\sffamily\bfseries\Large\color{ChartRose}27}\\[1pt] reports\\[4pt]912 in 3--4 weeks\\ 1000 in four weeks};
+\node[stage,draw=ChartAmber,fill=ChartAmber!8,right=3mm of b] (c)
+  {\textbf{\small 2--3 months}\\[3pt]{\sffamily\bfseries\Large\color{ChartAmber}21}\\[1pt] reports\\[4pt]longer runway\\ mixed with work};
+\node[stage,draw=ChartBlue,fill=ChartBlue!8,right=3mm of c] (d)
+  {\textbf{\small 4+ months}\\[3pt]{\sffamily\bfseries\Large\color{ChartBlue}12}\\[1pt] reports\\[4pt]844 after months\\ of putting it off};
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]a.east) -- ([yshift=6mm]b.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]b.east) -- ([yshift=6mm]c.west);
+\draw[-{Stealth[length=2mm]},draw=MutedInk,line width=\FigureStroke] ([yshift=6mm]c.east) -- ([yshift=6mm]d.west);
+\end{tikzpicture}
+\end{manualfigure}
+
+\begin{manualtable}[caption={Representative reports behind the study windows},label=tab:timeline]
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Window & Representative report & Score\\\midrule
+2 weeks or less & Two days, 12--14 hours, Claude Code and one official pre-test & 751\\
+2 weeks or less & Five days of Claude-generated notes; no videos & not stated\\
+2 weeks or less & One week, 24 hours, despite failing almost all mocks & not stated\\
+3--6 weeks & 3--4 weeks from zero cloud experience & 912\\
+3--6 weeks & Four weeks alongside a full-time engineering job & 1000\\
+3--6 weeks & Six weeks, 62 hours tracked & 821\\
+4+ months & Put off a voucher for a year, then weekend study from September & 844\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{Practice scores and real results}
+
+The link between practice scores and the real result is weak. Table~\ref{tab:cal} shows the reported pairs. Do not book because a mock score looks safe; book when you can explain why every wrong option is wrong.
+
+\begin{manualtable}[caption={Reported practice scores and real outcomes},label={tab:cal}]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Practice reported & Outcome & Score\\\midrule
+52--62\% a few days out & Pass, studied over a week & 729\\
+Mock scores 68--85\% & Pass, 3 weeks (about 45 hours) & 858\\
+Two practice exams 50\% and 60\%; official sample about 60\% & Pass in about 30 minutes & 712\\
+TD 60\% upwards, later 70ish; Maarek 70ish to 90\%+ on repetition & Pass on first try & 967\\
+Failed almost all mocks (3x Maarek, 1x TD) & Pass after one week and 24 study hours & not stated\\
+About 700--800 practice questions & Pass, 3--4 days & 963\\
+Maarek and Tutorials Dojo; reviewed wrong and guessed answers & Pass, 4 weeks & 1000\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+The 967 scorer moved from 60\% upwards on Tutorials Dojo to 70ish before the final push. The 712 scorer finished in 30 minutes after two 50--60\% mocks. The 1000 scorer read the explanation for every question they were not 100\% sure about. The shared factor is review, not a particular score threshold.
+\end{notebox}
+
+\section{Why people fail}
+
+Of the 203 detailed reports, 140 claim a pass in the title, 5 claim a fail and 58 make neither claim; 37 posts state a numeric score. 44 reports mention retaking or failing. The failure posts name four recurring causes.
+
+\begin{enumerate}
+\item \textbf{Underestimating a foundational exam.} One author who failed the first attempt wrote: ``At first, I underestimated the exam because I thought it was one of the easiest certifications in cloud computing.'' The same author later passed after changing their approach.
+\item \textbf{Volume without a target.} A two-time failer wrote: ``I've gone over the material and I've even been using flash cards but it's like drinking from a firehose there's too much information to retain and the questions feel too vague for me to put a finger on any one correct answer.'' Flashcards alone did not fix the gap.
+\item \textbf{A weak first course or no practice feedback.} The 650 scorer had completed a free YouTube course and then walked in without enough scored practice. The score was just below the 700 line; the retake plan was one resource plus focused practice.
+\item \textbf{A thin practice bank.} One pass admitted doing very few mocks because of academic exams and called it a mistake. Even a pass can feel like a near miss: one 703 scorer wrote that getting 75\%+ on practice still produced a bare pass.
+\end{enumerate}
+
+\begin{clarifybox}
+``After putting in so much effort, seeing that I failed was really painful.''\\
+\hfill --- fail report, 32 points
+\end{clarifybox}
+
+\begin{tipbox}
+Only one of the 37 scores is below 700, and it is 650. That is a small gap, not a missing foundation. Rebuild the weak domains with targeted review and one more timed set rather than starting a different course from scratch.
+\end{tipbox}

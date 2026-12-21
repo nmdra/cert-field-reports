@@ -1,0 +1,51 @@
+{
+ "resources": {
+  "Practice exams (generic)": "practice\\s*(?:exam|test|question|set|paper)s?|\\bmock\\s*(?:exam|test)s?|\\bpast\\s*papers?\\b|question\\s*bank",
+  "Tutorials Dojo (TD)": "tutorials?\\s*dojo|jon\\s*bonso|\\bTD\\b",
+  "Stephane Maarek (Udemy)": "maarek|st[e\u00e9]phane|\\budemy\\b",
+  "Adrian Cantrill": "cantrill",
+  "Neal Davis / Digital Cloud Training": "neal\\s*davis|digital\\s*cloud\\s*training",
+  "AWS Skill Builder / official": "skill\\s*builder|skillbuilder|aws\\s*training|exam\\s*readiness|aws\\s*learning|official\\s*practice",
+  "YouTube / freeCodeCamp / videos": "youtube|free\\s*code\\s*camp|freecodecamp|andrew\\s*brown|exampro",
+  "AI assistant": "chat\\s*gpt|chatgpt|\\bclaude\\b|\\bgemini\\b|\\bcopilot\\b|notebook\\s*lm|perplexity",
+  "Anki / flashcards": "\\banki\\b|flash\\s*cards?|flashcards?",
+  "Whitepapers / docs / FAQs": "white\\s*paper|whitepaper|\\bfaqs?\\b|aws\\s*docs|documentation",
+  "Hands-on labs / own projects": "hands[-\\s]?on|\\blabs?\\b|free\\s*tier|own\\s*project|sandbox|playground",
+  "Books / study guides": "\\bbooks?\\b|study\\s*guide|sybex",
+  "Whizlabs / other platforms": "whiz\\s*labs|whizlabs|acloud\\s*guru|pluralsight|cloud\\s*guru|cloudguru|certforge|skill\\s*cert\\s*pro|cbt\\s*nuggets"
+ },
+ "topics": {
+  "CloudWatch metrics / alarms": "cloud\\s*watch|cloudwatch|metric\\s*math|alarm|dashboard|detailed\\s+monitoring",
+  "CloudTrail / Config / logging": "cloud\\s*trail|cloudtrail|\\bconfig\\b|log\\s*group|log\\s*insights|\\bx[-\\s]?ray\\b|centrali[sz]ed\\s+logging",
+  "Systems Manager / automation": "systems\\s*manager|\\bssm\\b|parameter\\s*store|run\\s*command|patch\\s*manager|automation\\s+document",
+  "EventBridge / SNS / SQS": "event\\s*bridge|\\bsns\\b|\\bsqs\\b|dead[-\\s]?letter|fan[-\\s]?out",
+  "Lambda / event-driven automation": "lambda|event[-\\s]?driven|automation\\s+runbook",
+  "CloudFormation / CDK": "cloud\\s*formation|cloudformation|\\bcdk\\b|stack\\s*set|drift",
+  "Terraform / third-party IaC": "terraform|hashicorp|\\bpulumi\\b|ansible",
+  "EC2 / ASG / EBS performance": "\\bec2\\b|auto\\s*scaling|launch\\s*template|\\bebs\\b|instance\\s*store|placement\\s*group|spot\\s*instance",
+  "ELB / Route 53 / DNS": "load\\s*balanc|\\belb\\b|\\balb\\b|\\bnlb\\b|route\\s*53|health\\s*check|\\bdns\\b|cname|alias\\s*record",
+  "RDS / DynamoDB / ElastiCache": "\\brds\\b|aurora|dynamo\\s*db|dynamodb|elasticache|read\\s*replica|multi[-\\s]?az",
+  "S3 / storage performance": "\\bs3\\b|lifecycle|object\\s*lock|replication|transfer\\s*acceleration|\\befs\\b|\\bfsx\\b|storage\\s*gateway",
+  "Backup / DR / RTO RPO": "disaster\\s*recovery|\\bbackup\\b|\\brpo\\b|\\brto\\b|pilot\\s*light|warm\\s*standby|aws\\s*backup|restore",
+  "VPC / networking": "\\bvpc\\b|subnet|nat\\s*gateway|internet\\s*gateway|transit\\s*gateway|peering|endpoint",
+  "Network troubleshooting / Flow Logs": "vpc\\s*flow\\s*logs|flow\\s*logs|reachability\\s*analyzer|traffic\\s*mirroring|network\\s*troubleshoot|packet\\s*capture",
+  "Security groups / NACL / WAF": "security\\s*group|\\bnacl\\b|network\\s*acl|\\bwaf\\b|shield|stateful|stateless",
+  "IAM / Organizations / SCP": "\\biam\\b|organizations|\\bscps?\\b|control\\s*tower|permission\\s*set|cross[-\\s]?account|service\\s*control",
+  "KMS / ACM / Secrets Manager": "\\bkms\\b|\\bacm\\b|certificate\\s+manager|secrets\\s*manager|encrypt|key\\s*policy|grant",
+  "Security Hub / GuardDuty / Inspector": "security\\s*hub|guard\\s*duty|guardduty|inspector|macie|detective|audit\\s*manager",
+  "Cost optimization / budgets": "cost\\s*explorer|budgets?|savings\\s*plan|reserved\\s+instance|cost[-\\s]?optimi[sz]|cost[-\\s]?effective|billing",
+  "Hybrid / DX / VPN": "direct\\s*connect|site[-\\s]?to[-\\s]?site|\\bvpn\\b|storage\\s*gateway|hybrid|on[-\\s]?prem",
+  "Containers / ECS / EKS": "\\becs\\b|\\beks\\b|fargate|container|kubernetes|kubectl"
+ },
+ "logistics": {
+  "Time discipline": "65\\s*questions|130\\s*min|time\\s*(limit|management)|ran\\s*out\\s*of\\s*time|out\\s+of\\s+time|minutes?\\s+left",
+  "Long questions": "long\\s*question|wordy|verbose|paragraph|scenario[-\\s]?based",
+  "Flag and review": "\\bflag(ged)?\\b|mark\\s*for\\s*review|review\\s*(at\\s*the\\s*)?end|come\\s*back",
+  "Online proctoring": "onvue|online\\s*(exam|proctor)|pearson|proctor|webcam|at\\s+home|online\\s+proctored",
+  "Test centre": "test\\s*cent(er|re)|testing\\s*cent(er|re)|in[-\\s]?person",
+  "Result delay": "results?\\s*(in|after|took)\\s*\\d|\\d+\\s*hour|credly|result\\s*email|results?\\s*released",
+  "Retake / fail": "\\bfail(ed|ure)?\\b|retake|second\\s*attempt|twice",
+  "No labs / question format": "\\blabs?\\b|hands[-\\s]?on\\s+lab|multiple[-\\s]?choice|multiple\\s+response|65\\s*questions",
+  "Score reported": "\\b(?:720|7[0-9]\\d|8[0-9]\\d|9[0-9]\\d|1000)\\s*/\\s*1000|out\\s+of\\s+1000|\\bscored?\\s*(?:a\\s+|an\\s+)?\\d{3}\\b"
+ }
+}

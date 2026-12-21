@@ -1,0 +1,96 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A 30-day plan built from the reports of people who passed in a short time.},
+ contents={4\quad The four weeks\\ 5\quad Decision triggers\\ 6\quad Exam-day checklist}}
+
+\section{The four weeks}\label{sec:plan}
+
+This plan assumes roughly 15--20 hours a week, an exam booked at the end of week 4, and no earlier AWS certification. If you use AWS at work every day, join weeks 1 and 2 into one.
+
+\begin{manualtable}[caption={30-day plan},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Week & Work\\\midrule
+1 & Course pass at 2x speed: sections 1--6, plus S3, IAM and VPC. Take each section quiz right after the section. At the end of the week, take one cold practice test, then book the exam date.\\
+2 & Finish the course: EC2 and ASG, RDS and Aurora, Route 53, SQS and SNS, Lambda, containers, security, cost. Start the practice bank. Two sets in review mode, no timer. Write one line for every wrong answer.\\
+3 & Two timed sets, plus targeted revision. Rebuild the weak areas: one VPC design, one storage decision table, one IAM policy exercise. Re-answer last week's misses after a few days.\\
+4 & Two timed sets early in the week. One full pass over your own notes. In the last three days, revise only. Take no new material. The day before the exam: sleep, check the system or plan the route, and do not cram.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily shape}
+
+\begin{itemize}
+\item 60--90 minutes of learning or note review.
+\item 40--60 minutes of practice questions, then 20 minutes of written review.
+\item One hands-on task each week that forces a decision: private S3 access, ALB across two zones, RDS failover, or SQS with a dead-letter queue.
+\end{itemize}
+
+\begin{notebox}
+Do not copy notes word for word from the videos. Make one-page decision tables for each service family instead. The two default resources in this sample are practice exams (478 reports) and Tutorials Dojo (447), followed by Maarek's course (414); 321 reports mention both TD and Maarek.
+\end{notebox}
+
+\subsection{Shorter and longer timelines}
+
+All four study windows appear in the reports: 180 mention two weeks or less, 108 mention three to six weeks, 149 mention two to three months, and 84 mention four months or more (Table~\ref{tab:timeline}). One report can name more than one window, so the groups overlap.
+
+\begin{itemize}
+\item \textbf{Two to three months.} Run the four weeks, then use the extra time for a second pass over wrong answers and two more timed sets. 149 reports mention this window.
+\item \textbf{Three to six weeks.} Keep the weekly shape, but replace the full course pass with the high-yield sections: storage, cost, networking, compute and databases. 108 reports mention this window.
+\item \textbf{Two weeks or less.} Use one course and one practice bank. Do not start a long course; 60 reports mention Adrian Cantrill's course, which the reports describe as deep and long. 180 reports mention this window.
+\end{itemize}
+
+\clearpage
+\section{Decision triggers}
+
+Most exam questions reduce to one keyword in the question and one service property. Table~\ref{tab:trig} is the short list from the recall posts and from the most discussed services.
+
+\begin{manualtable}[caption={Question keyword to service decision},label=tab:trig]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+Least operational overhead & A managed service first: Aurora, Fargate, DynamoDB, SQS, Athena\\
+Cheapest, rare access, long term & S3 lifecycle to Glacier tiers or Deep Archive\\
+Millisecond response at any scale & DynamoDB, not RDS\\
+Private access to S3 or DynamoDB from a VPC & Gateway endpoint (a private path to the service, with no internet route); interface endpoint for others\\
+Shared Linux file system, many clients & EFS. For Windows or SMB, use FSx\\
+High volume, ordered, decoupled & SQS FIFO. Use Kinesis for streams and replay\\
+One message to many subscribers & SNS to SQS queues\\
+Private, steady link to on-premises & Direct Connect, with VPN as backup or fast start\\
+Policy for many accounts & Organizations and SCPs, with Control Tower for the landing zone\\
+Your own key with rotation & KMS customer managed key. CloudHSM for dedicated hardware\\
+Read scaling without endpoint change & Aurora read replicas. Multi-AZ is for availability, not scale\\
+Hybrid DNS, latency or location routing & Route 53 routing policies, with health checks for failover\\
+Audit API calls and resource state & CloudTrail for calls, Config for state, CloudWatch for metrics\\
+Low RTO for disaster recovery & Multi-site, then warm standby, then pilot light, then backup and restore. RTO is the recovery time objective: the time allowed to restore service\\
+Streaming data with replay & Kinesis data streams, not SQS\\
+Long-running workflows with retries & Step Functions\\
+Fault-tolerant batch work & Spot Instances; on-demand for a steady baseline\\
+Global static content with low latency & CloudFront in front of S3\\
+Replicate objects to another Region & S3 Cross-Region Replication\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Book when you can explain why every wrong option is wrong, not when a practice score feels safe. The practice-pair table (Table~\ref{tab:cal}) includes 996 and 911 scorers who started below 90\% on TD, and a 7-day pass with a TD maximum of 66\%.
+\end{notebox}
+
+\clearpage
+\section{Exam-day checklist}
+
+\begin{enumerate}
+\item Ask for the 30-minute ESL extension if English is not your first language. One author wrote: ``I also took the extra 30 mins available for non-native English speakers (which helped a lot).''
+\item Prefer a test centre if you can reach one. Read Section~\ref{sec:inval} before you choose online proctoring.
+\item Arrive or check in 30 minutes early. For OnVUE, run the system test the day before.
+\item Clear the desk and the room. No paper, phone or second screen. Keep your hands visible.
+\item Plan the clock. Finish the first pass early. Flag, do not stall.
+\item Read the last sentence of the question first, then the options, then the full text.
+\item For multiple-response questions, count the required answers before you read. Two answers means options to remove.
+\item Do not change an answer on feeling alone. Change it only when you find a broken requirement.
+\item Submit when the review pass ends. Doubt after the exam is normal; one author who thought they had failed scored 810.
+\end{enumerate}
+
+\begin{impbox}
+If the opening questions feel hard, do not panic; 14 reports mention running out of time. Answer what you can, flag the rest, and keep moving.
+\end{impbox}

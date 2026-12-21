@@ -1,0 +1,49 @@
+{
+ "resources": {
+  "Practice exams (generic)": "practice\\s*(?:exam|test|question|set|paper)s?|\\bmock\\s*(?:exam|test)s?|\\bpast\\s*papers?\\b|question\\s*bank",
+  "Tutorials Dojo (TD)": "tutorials?\\s*dojo|jon\\s*bonso|\\bTD\\b",
+  "Stephane Maarek (Udemy)": "maarek|st[e\u00e9]phane|\\budemy\\b",
+  "AWS Skill Builder / official": "skill\\s*builder|aws\\s*training|exam\\s*readiness|aws\\s*learning|official\\s*practice",
+  "YouTube / freeCodeCamp / videos": "youtube|free\\s*code\\s*camp|freecodecamp|\\bvideo\\s*course\\b",
+  "Neal Davis / Digital Cloud Training": "neal\\s*davis|digital\\s*cloud\\s*training",
+  "Jason Dion": "jason\\s*dion|\\bdion\\b",
+  "AI assistant": "chat\\s*gpt|chatgpt|\\bclaude\\b|\\bgemini\\b|\\bcopilot\\b|notebook\\s*lm|perplexity",
+  "Anki / flashcards": "\\banki\\b|flash\\s*cards?|flashcards?",
+  "Whitepapers / docs / FAQs": "white\\s*paper|whitepaper|\\bfaqs?\\b|aws\\s*docs|documentation",
+  "Hands-on labs / own projects": "hands[-\\s]?on|\\blabs?\\b|free\\s*tier|own\\s*project|sandbox|playground",
+  "Books / study guides": "\\bbooks?\\b|study\\s*guide|sybex",
+  "Whizlabs / other platforms": "whiz\\s*labs|whizlabs|kode\\s*kloud|kodekloud|cloud\\s*academy|pluralsight|acloud\\s*guru"
+ },
+ "topics": {
+  "Cloud benefits / economics": "econom(?:y|ies)\\s+of\\s+scale|elasticity|agility|pay[-\\s]?as[-\\s]?you[-\\s]?go|variable\\s+cost|capital\\s+expense|operational\\s+expense|value\\s+proposition",
+  "Global infrastructure": "region|availability\\s*zone|edge\\s*location|global\\s+infrastructure|local\\s*zone",
+  "Well-Architected Framework": "well[-\\s]?architected|\\bpillar",
+  "CAF / migration strategies": "cloud\\s+adoption\\s+framework|\\bcaf\\b|\\b6\\s*r\\b|six\\s+rs|rehost|replatform|repurchase|refactor|retire|retain",
+  "Shared responsibility": "shared\\s+responsibility",
+  "IAM / MFA / roles": "\\biam\\b|\\bmfa\\b|multi[-\\s]?factor|access\\s+key|least\\s+privilege|user\\s+group|identity\\s+and\\s+access",
+  "Security / compliance services": "guard\\s*duty|guardduty|\\bwaf\\b|shield|macie|inspector|security\\s*hub|artifact|compliance|cognito",
+  "Encryption / KMS / ACM": "\\bkms\\b|encrypt|certificate\\s+manager|\\bacm\\b|customer\\s+managed\\s+key",
+  "Compute (EC2 / Lambda / containers)": "\\bec2\\b|lambda|\\becs\\b|\\beks\\b|fargate|container|auto\\s*scaling",
+  "Storage (S3 / EBS / EFS / Glacier)": "\\bs3\\b|\\bebs\\b|\\befs\\b|glacier|storage\\s*gateway|object\\s*storage",
+  "Databases (RDS / DynamoDB / Redshift)": "\\brds\\b|aurora|dynamo\\s*db|dynamodb|redshift|elasticache|rds\\b",
+  "Networking (VPC / CDN / DNS)": "\\bvpc\\b|cloud\\s*front|route\\s*53|direct\\s*connect|site[-\\s]?to[-\\s]?site|\\bvpn\\b|elastic\\s+load\\s+balanc|subnet|nat\\s*gateway",
+  "Billing / pricing / cost tools": "cost\\s*explorer|budgets?|billing|pricing|savings\\s*plan|reserved\\s+instance|spot\\s+instance|data\\s*transfer|cost[-\\s]?effective|free\\s*tier",
+  "Support plans": "support\\s*plan|\\bbusiness\\s+support\\b|\\bdeveloper\\s+support\\b|enterprise\\s+support|\\bbasic\\s+support\\b|technical\\s+account\\s+manager",
+  "Migration / DMS / Snowball": "\\bdms\\b|data\\s*sync|datasync|snowball|migration\\s*hub|\\bmgn\\b|application\\s+migration",
+  "Analytics / Glue / Athena": "athena|glue|lake\\s*formation|kinesis|quicksight|\\bemr\\b",
+  "AI / ML services": "bedrock|sagemaker|comprehend|rekognition|textract|transcribe|polly|lex|generative\\s*ai",
+  "Management / governance": "cloud\\s*watch|cloudwatch|cloud\\s*trail|cloudtrail|\\bconfig\\b|organizations|\\bscps?\\b|control\\s*tower|systems\\s*manager|trusted\\s*advisor",
+  "Application integration": "\\bsqs\\b|\\bsns\\b|event\\s*bridge|step\\s*functions|\\bapi\\s*gateway\\b",
+  "Serverless / containers": "lambda|api\\s*gateway|step\\s*functions|fargate|\\becs\\b|\\beks\\b|container"
+ },
+ "logistics": {
+  "Time discipline": "65\\s*questions|90\\s*min|time\\s*(limit|management)|ran\\s*out\\s*of\\s*time|out\\s+of\\s+time",
+  "Long questions": "long\\s*question|wordy|verbose|paragraph",
+  "Flag and review": "\\bflag(ged)?\\b|mark\\s*for\\s*review|review\\s*(at\\s*the\\s*)?end|come\\s*back",
+  "Online proctoring": "onvue|online\\s*(exam|proctor)|pearson|proctor|webcam|at\\s+home",
+  "Test centre": "test\\s*cent(er|re)|testing\\s*cent(er|re)|in[-\\s]?person",
+  "Result delay": "results?\\s*(in|after|took)\\s*\\d|\\d+\\s*hour|credly|result\\s*email",
+  "Retake / fail": "\\bfail(ed|ure)?\\b|retake|second\\s*attempt|third\\s*attempt",
+  "Score reported": "\\b(?:700|7[0-9]\\d|8[0-9]\\d|9[0-9]\\d|1000)\\s*/\\s*1000|out\\s+of\\s+1000|\\bscored?\\s*(?:a\\s+|an\\s+)?\\d{3}\\b"
+ }
+}

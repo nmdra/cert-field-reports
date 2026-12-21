@@ -43,5 +43,59 @@ jobs:
           assert pathlib.Path("terraform-associate-004-field-report.pdf").exists()
           print("Terraform report data OK")
           PY
+      - name: Validate AWS report data and quotes
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+
+          def norm(s):
+              s = re.sub(r"[*_`#>]", "", s)
+              s = s.replace("\\~", "~")
+              for a, b in [("’", "'"), ("‘", "'"), ("“", '"'), ("”", '"'), ("–", "-"), ("—", "-")]:
+                  s = s.replace(a, b)
+              return re.sub(r"\s+", " ", s).strip().lower()
+
+          projects = {
+              "aws-cloud-practitioner-field-report": {"pdf": "CLF-C02-field-report.pdf", "posts": 203, "comments": 2620, "scores": 37},
+              "aws-cloudops-engineer-field-report": {"pdf": "SOA-C03-field-report.pdf", "posts": 72, "comments": 612, "scores": 5},
+              "aws-solutions-architect-associate-field-report": {"pdf": "SAA-C03-field-report.pdf", "posts": 680, "comments": 6468, "scores": 143},
+          }
+          for project, expect in projects.items():
+              root = pathlib.Path(project)
+              data = root / "data"
+              for name in ["summary.json", "strong_posts.json", "comments.json", "quotes.json"]:
+                  json.loads((data / name).read_text())
+              for name in ["tables.json", "exclusions.json", "selection_stats.json"]:
+                  if (data / name).exists():
+                      json.loads((data / name).read_text())
+              summary = json.loads((data / "summary.json").read_text())
+              strong = {p["id"]: p for p in json.loads((data / "strong_posts.json").read_text())}
+              comments = json.loads((data / "comments.json").read_text())
+              assert summary["posts"] == expect["posts"], (project, summary["posts"])
+              assert summary["comments"] == expect["comments"], (project, summary["comments"])
+              assert summary["scores"]["count"] == expect["scores"], (project, summary["scores"]["count"])
+              assert summary["threads_with_comments"] <= summary["posts"]
+              assert summary["outcomes_title"]["pass"] + summary["outcomes_title"]["fail"] + summary["outcomes_title"]["other"] == summary["posts"]
+              assert (root / expect["pdf"]).exists(), expect["pdf"]
+
+              verified = skipped = 0
+              for key, quote in summary.get("quotes", {}).items():
+                  post = strong.get(quote["id"])
+                  if post is None:
+                      # One SAA-C03 follow-up post is outside the selected sample; raw_posts.json is gitignored.
+                      skipped += 1
+                      continue
+                  corpus = (post.get("title") or "") + "\n" + (post.get("selftext") or "")
+                  for c in comments.get(quote["id"], [])[:50]:
+                      corpus += "\n" + (c.get("body") or "")
+                  assert norm(quote["text"]) in norm(corpus), (project, key, quote["id"])
+                  verified += 1
+              assert len(summary.get("quotes", {})) > 0
+              for section in ["practice_pairs", "timeline_examples"]:
+                  for item in summary.get(section, []):
+                      for qkey in item.get("quotes", []):
+                          assert qkey in summary["quotes"], (project, section, qkey)
+              print(f"{project}: OK ({verified} quotes verified, {skipped} raw-only skipped)")
+          PY
       - name: Check no generated files drifted
         run: git diff --exit-code

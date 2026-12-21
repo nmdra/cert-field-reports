@@ -1,0 +1,92 @@
+\ManualPart{number={2}, title={Your Month},
+ deck={A 30-day plan built from the reports of people who passed in a short time.},
+ contents={6\quad The four weeks\\ 7\quad Decision triggers\\ 8\quad Exam-day checklist}}
+
+\section{The four weeks}\label{sec:plan}
+
+This plan assumes roughly 15--20 hours a week and an exam booked at the end of week 4. If you already hold SAA or DVA, compress the overlap: several SOA-C03 passers skipped the SAA and DVA sections they already knew and spent the time on operations practice.
+
+\begin{manualtable}[caption={30-day plan},label=tab:plan]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Week & Work\\\midrule
+1 & Map the five SOA-C03 domains. Cover monitoring and logging first: CloudWatch metrics, logs, alarms and agent; CloudTrail; AWS Config; EventBridge. Take section quizzes. One cold practice set at the end of the week, then book the exam date.\\
+2 & Reliability and business continuity, then deployment and automation: backup, snapshots, multi-AZ, RTO/RPO; CloudFormation, change sets and rollback; Systems Manager Automation, Command, Patch Manager and Session Manager; Lambda remediation. Two practice sets in review mode. Write one line for every wrong answer and every lucky guess.\\
+3 & Security and networking: IAM policies and roles, resource policies, Organizations and SCPs, KMS, Secrets Manager, ACM; VPC, subnets, route tables, security groups, NACLs, endpoints, Route 53 and CloudFront. Two timed sets. Rebuild weak areas with small hands-on tasks or CLI drills.\\
+4 & Two timed sets early in the week. One full pass over your own notes. In the last three days, revise only. Take no new material. The day before the exam: sleep, check the system or plan the route, and do not cram.\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{The daily shape}
+
+\begin{itemize}
+\item 60--90 minutes of learning or note review.
+\item 40--60 minutes of practice questions, then 20 minutes of written review.
+\item Two or three small hands-on tasks each week to make an operational decision concrete: a CloudWatch alarm with an EventBridge target, a Systems Manager command or patch baseline, a CloudFormation change set, a least-privilege IAM policy, or a VPC with public and private subnets.
+\end{itemize}
+
+\begin{notebox}
+Do not copy notes word for word from the videos. Make one-page decision tables for each service family instead. The core stack in this sample is practice exams (51 reports), Tutorials Dojo (44) and Maarek's course (41); 29 reports mention both Tutorials Dojo and Maarek. The exam has no labs, so study labs are for understanding, not for exam-day console speed.
+\end{notebox}
+
+\subsection{Shorter and longer timelines}
+
+All four study windows appear in the reports: 19 mention two weeks or less, 7 mention three to six weeks, 6 mention two to three months and 6 mention four months or more (Table~\ref{tab:timeline}). One report can name more than one window, so the groups overlap.
+
+\begin{itemize}
+\item \textbf{Two to three months.} Run the four weeks, then use the extra time for a second pass over wrong answers and two more timed sets. 6 reports mention this window.
+\item \textbf{Three to six weeks.} Keep the weekly shape, but replace the full course pass with the highest-yield operations sections: monitoring, remediation, automation, security boundaries and networking. 7 reports mention this window.
+\item \textbf{Two weeks or less.} Use one course and one practice bank. Do not start a long course. 19 reports mention this window; one pass used a 12-day plan and all five Neal Davis practice exams, and another passed in 10 days after scoring 52--67\% in review mode.
+\end{itemize}
+
+\clearpage
+\section{Decision triggers}
+
+Most SOA-C03 questions reduce to a symptom or requirement and an operational tool. Table~\ref{tab:trig} is the short list from the recall posts and the most discussed topics.
+
+\begin{manualtable}[caption={Question keyword to service decision},label={tab:trig}]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Question says & Think\\\midrule
+An EC2 instance is unreachable & First check CloudWatch status checks (System and Instance), then security groups/NACLs, then VPC route tables and gateways\\
+Patch compliance or run a command across a fleet & AWS Systems Manager Patch Manager and Command; Automation for multi-step runbooks\\
+Secure shell access without a bastion host or SSH keys & AWS Systems Manager Session Manager\\
+An alarm or event should trigger a workflow or remediation & CloudWatch alarm or EventBridge rule to SNS, Lambda or SSM Automation\\
+Audit API calls vs resource configuration history vs metrics & CloudTrail vs AWS Config vs CloudWatch\\
+Permission boundary across many accounts & AWS Organizations and Service Control Policies (SCPs); IAM policies and resource policies apply at other scopes\\
+Centrally manage accounts, logging and guardrails & AWS Organizations, Control Tower, organization trail and Config aggregator\\
+Backup and disaster recovery & AWS Backup, EBS snapshots, cross-Region copy, multi-AZ; compare RTO and RPO\\
+Containers with less server management & ECS or EKS on Fargate; EC2-backed nodes only when you need host control\\
+Infrastructure as code with preview and rollback & CloudFormation change sets, stack policies and rollback triggers; use AWS Config for drift\\
+Secret rotation vs encryption keys vs TLS certificates & Secrets Manager vs KMS vs ACM\\
+Stateful vs stateless packet filtering & Security groups (stateful) vs network ACLs (stateless); VPC Flow Logs for traffic evidence\\
+DNS failover and global content delivery & Route 53 routing and health checks; CloudFront for edge delivery\\
+Reduce steady-state compute cost & Savings Plans or Reserved Instances for steady use; Spot for interruptible work\\
+Event-driven remediation & EventBridge rules with Lambda or SSM Automation targets\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Book when you can explain why every wrong option is wrong, not when a practice percentage feels safe. The practice-pair table (Table~\ref{tab:cal}) includes a 52--67\% scorer who passed in 10 days and a 75--96\% TD scorer who passed SOA-C02 with 854. The scaled-score sample is only five people.
+\end{notebox}
+
+\clearpage
+\section{Exam-day checklist}
+
+\begin{enumerate}
+\item Ask for the 30-minute ESL extension when you book if English is not your first language. The exam is 130 minutes for 65 questions.
+\item Expect no labs. Do not plan for console tasks; spend the time on multiple-choice scenario and troubleshooting practice.
+\item Check the power lead and your connection before an online exam. One candidate's laptop started dying in the final questions; another was kicked out with 13 questions left.
+\item Clear the room and keep your hands visible. Only 3 reports mention online proctoring and 1 mentions a test centre, so the sample cannot pick a delivery mode for you.
+\item Triage the first pass. A 877 scorer answered the easier questions first after a quick scan for complex scenarios; another finished with 60 minutes left.
+\item Read the symptom first: what is failing, what metric changed, what boundary applies, and what the question says must happen.
+\item Do not change an answer on feeling alone. One legacy SysOps pass immediately knew of three answers they should not have changed because they second-guessed simple facts.
+\item Avoid exam dumps. A moderator warning in the sample: ``Do NOT use skillcertpro or any exam dumps - you risk being banned / exam revoked''.
+\item Submit when the review pass ends. 15 reports mention result timing or delays; one result email arrived around 7 PM, and one pass posted six hours after the exam while still waiting.
+\end{enumerate}
+
+\begin{impbox}
+If the opening questions feel hard, do not panic. 3 reports mention running out of time, while 6 mention time discipline and 6 mention flagging or review. Answer what you can, flag the rest, and keep moving.
+\end{impbox}

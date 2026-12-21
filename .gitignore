@@ -1,5 +1,4 @@
 # Non-report sibling projects in this workspace
-/aws-*-field-report/
 /.ruff_cache/
 
 # Raw crawl caches (large and reproducible with scripts/crawl_posts.py)

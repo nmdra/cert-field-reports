@@ -1,0 +1,722 @@
+[
+ {
+  "author": "Holy_Shifter",
+  "created_utc": 1796016303,
+  "id": "1y8zvv1",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 15,
+  "score": 46,
+  "selftext": "Passed the CloudOps exam and it was suprising easier than I was expecting. Tbf, I have around 4 yrs of AWS experience, have multiple AWS certification including Professional so I believe that was a big help.\n\nIf you have done AWS SAA certification, then this exam will be easier. The questions weren't too tough or super long, at least for me. \n\nIn terms of resource, I just speed read through St\u00e9phane Maarek's (The \ud83d\udc10) course in a day and went through 3 of his practice set. In total, it took me less than a week of prep.\n\nMy experience and previous certification helped me a lot so if you don't have much experience or certification, definitely go through his materials.",
+  "title": "Passed AWS CloudOps SOA-C03 exam"
+ },
+ {
+  "author": "Coop9398",
+  "created_utc": 1795363712,
+  "id": "1y2suoq",
+  "link_flair_text": null,
+  "num_comments": 4,
+  "score": 34,
+  "selftext": "Passed! I\u2019m officially AWS Certified CloudOps Engineer! \ud83c\udf89\n\nI've been working toward this certification and am glad to have it behind me.\n\nFor preparation, I used a combination of Udemy and CertForge practice questions. I relied on Udemy practice tests for repetitive practice and reinforcing concepts, while using CertForge to challenge myself with more difficult questions that required deeper critical thinking and problem-solving.\n\nBoth were valuable parts of my preparation.\n\nLooking forward to putting what I've learned into practice and continuing to grow my AWS skill set.\n\nOn to the next one!\n\n  \n",
+  "title": "AWS Certified CloudOps Engineer Achieved!"
+ },
+ {
+  "author": "ministeringinlove",
+  "created_utc": 1795195314,
+  "id": "1y198ed",
+  "link_flair_text": "Question",
+  "num_comments": 2,
+  "score": 1,
+  "selftext": "Work events are forcing me to pivot away from NetOps and I decided to enter the AWS world through the CloudOps Eng Associate cert to start. \n\nI\u2019m trying to manage studying around my 10 hour work days and trying to be a present husband/dad. My pretest after two months of reading through the skill builder plan was 624. I\u2019m focusing on going through the domain sections where I struggled the most now. Does anyone have any helpful guidance so I can use my time in the best possible way?\n\nThanks ahead of time for any tips. ",
+  "title": "SOA-C03 help"
+ },
+ {
+  "author": "haowenchan",
+  "created_utc": 1794566335,
+  "id": "1xv4kxg",
+  "link_flair_text": null,
+  "num_comments": 14,
+  "score": 123,
+  "selftext": "Finally achieved the og aws associate triad after months of grinding. \n\nHonestly, this one is wayyy harder than SAA and DVA. To add icing on the cake, my skillbuilder subscription provided by my institution expired while I was studying \ud83d\ude2d\ud83d\ude2d Luckily the review section of the exam prep plan is free so I still get to study, without official AWS practice questions though. In substitute of practice questions, I made my own open sourced practice exams for my own prepararion. At the end I managed to pass with 844/1000!\n\nBut still, the exams I had taken have a lot of overlap to what had been taught in lectures, knowledge/foundations brought over by other certifications and daily workflows, so the exam flow came naturally to me and things just clicked.\n\nDue to positive feedback from my AIB-C01 practice website, here it is for SOA-C03: https://zghanw.github.io/aws-cloudops-engineer-associate/. Hope it helps! \n\nWhat's next? I will probably sit for security specialty exam next but I'm gonna focus more on aws projects as AWS Emulator had just been announced and I'm super excited to get my hands dirty with it.",
+  "title": "Certified AWS CloudOps Engineer (SOA-C03)!"
+ },
+ {
+  "author": "alesz1912",
+  "created_utc": 1793555491,
+  "id": "1xl9jfi",
+  "link_flair_text": "Tip",
+  "num_comments": 4,
+  "score": 1,
+  "selftext": "I recently took AWS SAA 2 months ago, directly after CCP.\n\nSAA had a LOT of content, but eventually pulled it off after 1 month of focused studied after CCP, once you learned the services you had to go through how to combine them in the best way for the answer requirements.\n\n  \nI'm now preparing for CloudOps, finished the course on Udemy. But now doing practice exams, I feel there is soo much operation depth I am missing here. \n\nSpecific API calls that maybe arent obvious (many are), some EC2 states or how services behave under certain conditions, actions that are or not possible (for example, copying EBS snapshots across regions with encryption, and so on, specific headers in CloudFront or ELBs, along topics that I felt Stephane didnt touch in the slides at all (did ctrl +F to search in some cases and nope, no results at all).\n\n  \nI have some Hands On experience on my own projects, around 6 months, but it has been mostly through IaC. Should I dedicate more time to time on the console and playing with CFN and services manually? I feel like literally anything could come up in the exam. Maybe move it and go through core services in labs?\n\n  \n",
+  "title": "CloudOps, how to cover in depth services gaps?"
+ },
+ {
+  "author": "Coop9398",
+  "created_utc": 1791045863,
+  "id": "1wwrsje",
+  "link_flair_text": null,
+  "num_comments": 2,
+  "score": 5,
+  "selftext": "Recently pass the SOA-C03 CloudOps Engineer Associate exam!\n\nI had previously taken the Solutions Architect, and Certified Practitioner exams, but this exam prepared me for what I would consider real world operational challenges in my day to day work as a Cloud Operations Engineer. I did study for about 5 months, but the questions were much more involved then I had originally anticipated.\n\nI used [https://www.certforge.dev/](https://www.certforge.dev/) to practice on a daily basis, and keep a running total of my accuracy, daily streak, and topics I needed to focus on more. This is my 11th IT certification, and I would say this tool is very unique, and helped me immensely in my road to certification. A daily mix of this tool, plus Udemy practice tests seemed to do the job.\n\nThanks to all who helped me with guidance on my journey to certification.\n\nhttps://preview.redd.it/pjoczo6z6ath1.png?width=417&format=png&auto=webp&s=9e4634644c5ceea4439f2c61323615d4d1f7adf0\n\n",
+  "title": "Achieved: AWS Certified CloudOps Engineer - Associate (SOA-C03)"
+ },
+ {
+  "author": "dakala",
+  "created_utc": 1790452090,
+  "id": "1wqzrit",
+  "link_flair_text": null,
+  "num_comments": 5,
+  "score": 27,
+  "selftext": "Rejoice with me folks! My 8th AWS certification was achieved in AWS Certified CloudOps Engineer - Associate (SOA-C03) in the early hours of this morning. The results were released after 5 hrs. As usual, it was online proctored and the process gets smoother each time.  \n  \nUsually, my preparation's with Udemy (Stephane Maarek) + SkillBuilder. Much earlier, I tried SkillCert Pro tests for the first two exams but then stopped. However, for the last two exams, I've added Tutorials Dojo to the combo and I'll definitely continue with that approach.  \n  \nI was expecting a lot of questions on networking, CIDR, and monitoring. Curiously enough, I didn't get many and I think I came across the word \"CIDR\" in only one or two questions. CloudFormation, VPC, IAM - yes. Regarding the length of the scenarios, it was a fair mixture.   \n  \nOn to the next one - SAP-C02. I need to hurry up before Nov 17 when it gets replaced by the updated SAP-C03 exam. Moreover, my goal is to get to 10 certifications by Dec 31st this year.  Wish me luck :-)",
+  "title": "Passed SOA-C03 (my 8th) today!"
+ },
+ {
+  "author": "arrampicataspace",
+  "created_utc": 1790328354,
+  "id": "1wprqfh",
+  "link_flair_text": null,
+  "num_comments": 2,
+  "score": 3,
+  "selftext": "In the first week of September, I took the AWS Certified CloudOps Engineer - Associate exam and passed it with a score just above the minimum passing threshold. However, I had no prior AWS knowledge until around June, when I took a basic AWS course, although it was not specifically related to this exam.\n\nTo prepare, I used the practice tests available on Udemy by Neal Davis. The questions I found there were not exactly the same as the ones I encountered in the actual exam, but they were quite similar. I went through all the questions in the course, and I also took the first three practice tests twice, mainly to see whether I could remember and retain the concepts. In my opinion, the explanations provided for the answers are the most important part of these courses.\n\nNow I need to pass the AWS Certified Solutions Architect - Associate exam. I think it might be easier than CloudOps, but of course I will still have to study for it. I believe I\u2019ll prepare mainly by practicing with questions again, as I think this is the fastest way to get the certification.",
+  "title": "My experience with AWS CloudOps Associate Exam and what follows"
+ },
+ {
+  "author": "Lumiere-020",
+  "created_utc": 1790084912,
+  "id": "1wna0kd",
+  "link_flair_text": null,
+  "num_comments": 13,
+  "score": 20,
+  "selftext": "Just passed the **AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03)** today! This is now my **6th AWS certification**.\n\nFor anyone currently preparing for SOA-C03, I wanted to share some of the topics I encountered. Obviously I can't share actual exam questions, but the exam was very much aligned with the concepts I reviewed during preparation.\n\nI mainly used **Tutorials Dojo practice exams** and the **AWS Skill Builder Official Practice Question Set**. Tutorials Dojo was especially useful for identifying my weak areas. My first attempts on some review sets were only around **60\u201367%**, but after reviewing the explanations and understanding why the other choices were wrong, my later timed scores were mostly around **75\u201389%**.\n\n**Topics I would recommend reviewing well:**\n\n* **Monitoring and troubleshooting:** CloudWatch metrics, logs and alarms, CloudWatch Agent, CloudTrail, EventBridge, and identifying the right monitoring/remediation approach.\n* **Reliability and business continuity:** AWS Backup, snapshots, backup/restore scenarios, RTO/RPO, Multi-AZ, Auto Scaling, load balancer health checks, and highly available architectures.\n* **Deployment and automation:** CloudFormation, Systems Manager, automation/remediation, provisioning resources, deployment troubleshooting, and understanding which AWS service requires the least operational overhead.\n* **Security:** IAM policies and permissions, KMS, Secrets Manager, security/compliance services, and choosing the appropriate AWS security service for a scenario.\n* **Networking:** Security Groups vs NACLs, route tables, NAT/IGW, VPC connectivity, Route 53, DNS, CloudFront, and troubleshooting connectivity issues.\n\nA lot of the questions were scenario-based. What helped me most was looking for keywords such as **MOST cost-effective**, **LEAST operational overhead**, **automatically**, **highly available**, **RPO/RTO**, and **without downtime**. Usually there are two answers that look technically possible, so understanding the requirement is more important than simply memorizing AWS services.\n\nMy biggest lesson from preparing for this exam was to **review why the wrong answers are wrong**. I initially struggled particularly with Deployment, Reliability, and some networking scenarios, but going through the explanations repeatedly helped a lot.\n\nAlso, don't rush the actual exam. I had a habit of finishing practice exams extremely quickly, and slowing down to properly identify the requirement helped reduce avoidable mistakes.",
+  "title": "Passed AWS Certified CloudOps Engineer Associate (SOA-C03) \u2013 My 6th AWS Certification!"
+ },
+ {
+  "author": "Recent_Fox4339",
+  "created_utc": 1789985777,
+  "id": "1wm8r3e",
+  "link_flair_text": "Question",
+  "num_comments": 8,
+  "score": 9,
+  "selftext": "So I am doing TD practice tests for CloudOps cert and wondering how reliable they are? I used these tests for Cloud Practitioner, AI Practitioner and Solutions Architect in combination with Maarek's courses and never had any issues.\n\nI've been doing the exams and questioning a few things so maybe you could help me understand the reasoning here.\n\nFor example, this question insists that metric-math aggregation requires detailed monitoring. \n\nBasic monitoring already supplies CPU metrics at five-minute intervals and metric math can operate on available metrics (aggregation is possible) and it's free. \n\nSince it is asking for cost-effective solution (minimal additional cost), detailed-monitoring incurs an additional cost so between the two - I ruled it out. \n\nDetailed monitoring supplies the metrics at 1-minute intervals, does it make it the 'easiest' solution? Or there is something that I am missing here?\n\nMaybe a better question is - why basic monitoring is not a suitable solution? \n\n\n\n",
+  "title": "Are TutorialDojo CloudOps 2026 practice test reliable and up-to-date?"
+ },
+ {
+  "author": "caydog16",
+  "created_utc": 1789922170,
+  "id": "1wllsbm",
+  "link_flair_text": null,
+  "num_comments": 10,
+  "score": 10,
+  "selftext": "Hello everyone! \n\nAs the title shows - I failed SOA-C03 this week (just barely, I think!). Just looking for advice, as it does show my weak areas but felt like I was so close to passing - I don\u2019t know exactly where to study. Just kinda cover that whole domain again? \n\nAny advice or motivation is appreciated.\n\nThanks \ud83d\ude0a ",
+  "title": "Failed SOA-C03"
+ },
+ {
+  "author": "Holiday_Theme_1588",
+  "created_utc": 1788547711,
+  "id": "1w7d55n",
+  "link_flair_text": null,
+  "num_comments": 6,
+  "score": 9,
+  "selftext": "I just went through this certification in the past 3 hrs. So still in the aggressive refresh cycle to see whether I scored or not \ud83d\ude02 \n\nI have had the sense of an exam that is definitely easier than the reputation it has. Perhaps this is more due to the question bank that I had. But aside from 3-4 questions that seemed like curveballs the rest went on smoothly. \n\nIn this attempt I had : \n\nGive or take : \n\n15-16 questions about observability purely. With easy distractors. Like SQS to publish notifications which is not something that SQS does. \n\n20 Questions about ECS Load Balancer and general application connectivity which were again facing really basic components like which ELB to choose for port 3389 (RDP) \n\n10 Questions about Route53 and the different routing policies. \n\n15 Questions about AWS Organizations and Organizational level deployment and Org Sec. \n\n5 questions of not really recognizable theme. \n\n  \nAt this stage I am just wondering is the reputation of this exam warranted , or did I just get easier qbank overall ? ",
+  "title": "Just went through SOA-C03"
+ },
+ {
+  "author": "Spiritual_Bee_637",
+  "created_utc": 1787867104,
+  "id": "1w07jn1",
+  "link_flair_text": "Question",
+  "num_comments": 2,
+  "score": 0,
+  "selftext": "Hi everyone, how are you?\n\nI\u2019m planning to take the AWS CloudOps Engineer exam, but I don\u2019t want to spend too much time studying CloudFormation, since I\u2019ve never really used it for anything.\n\nI have a good level of knowledge and have been working with AWS for 5 years, so I believe I can rush through the exam with just one week of studying.\n\nHowever, I\u2019d like to know how much not studying CloudFormation could impact me on the exam.",
+  "title": "Cloudformation for Cert CLoudOps"
+ },
+ {
+  "author": "Dev_oooops",
+  "created_utc": 1787182814,
+  "id": "1vt31hn",
+  "link_flair_text": null,
+  "num_comments": 6,
+  "score": 37,
+  "selftext": "Hi everyone,\n\nI finally cleared the AWS Certified DevOps Engineer Professional (DOP-C02) with a score of **788/1000**!\n\nFirst off, a huge shoutout to u/IreliaOnly for taking the time to clear up my doubts. I reached out to a bunch of people on Reddit, and they were the only one who responded. Really appreciate the support!\n\n**The Backstory: Two SysOps Failures in 2025**\n\n* **Attempt 1 (June 2025):** Prepared using Stephane Maarek\u2019s SysOps course and practice tests. Unfortunately, I took the test while dealing with a terrible fever, coughing, sneezing, and a massive headache. Scored **640/1000** and failed.\n* **Attempt 2 (August 2025):** Fully recovered and healthy this time. I switched it up with Neal Davis\u2019s course and practice tests, patched my weak areas, and felt confident during the exam. Scored **677/1000** and failed again.\n\nFailing while at 100% health really crushed my confidence. The self doubt hit hard, and I started questioning if I was cut out for these certs.\n\n**The Turnaround: Prepping for DevOps Pro**\n\nAt the start of this year (January), my company hosted internal bootcamps. I joined the AWS DevOps track, which gave me solid, practical hands-on experience and reignited my motivation.\n\nHere is the exact roadmap I used starting in May:\n\n* **Core Course:** Zeal Vora\u2019s Udemy DevOps course (fantastic for in depth, hands-on understanding).\n* **Practice Exams:** Completed the practice tests from Zeal Vora, Stephane Maarek, Neal Davis, and finally Tutorials Dojo.\n* **Concept Deep Dives:** Whenever I hit a confusing topic in the practice tests, I used AI tools (Gemini / ChatGPT) to break down specific architectural scenarios until the concept clicked.\n\nI originally scheduled the exam for July, but caught a fever again and postponed it to August 17th.\n\n**Exam Day Experience & A Big Warning**\n\nI made a major time-management mistake: **I flagged way too many questions.**\n\nWith only 30 minutes left, I had a mountain of flagged questions left to review. I panicked, started skimming just the final lines of questions, and had to make rushed educated guesses.\n\n**Tip:** Do NOT over flag questions. Commit to an answer and move on, or you will run out of time on these lengthy scenario questions.\n\nWalking out, I felt defeated. Between the time crunch and my past failures, I had already mentally accepted that I failed. I went home, slept, and didn\u2019t even bother checking the portal until the next morning.\n\nWhen I opened the AWS Certification portal and saw **PASS (788)**, I was completely stunned.\n\nMore than the badge, this pass gave me my confidence back. We tend to underestimate our potential after a setback. If you recently failed an exam, take your time\u2014whether you need a week, a month, or a year. Focus on the core concepts, get hands-on, and you *will* clear it!",
+  "title": "Failed AWS SysOps Twice, but Cleared AWS DevOps Pro on the First Attempt!"
+ },
+ {
+  "author": "Creative_Farmer2663",
+  "created_utc": 1786650778,
+  "id": "1vnle12",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 3,
+  "selftext": "Hello everyone \n\nI recently passed the AWS Cloud Practitioner, and my manager wants me to pursue the AWS Certified CloudOps Engineer \u2013 Associate next by October since I recently joined a Cloud Operations Engineering team.\n\nI\u2019m still pretty new to cloud engineering, although I\u2019m starting to get more AWS exposure through my job.  \nFor anyone who has taken the CloudOps/SysOps exam, what would you recommend for someone making this jump? What courses, labs, practice exams, or AWS services should I focus on most?\n\nAlso, how long did you study before you felt ready for the exam?\n\nThanks in advance ",
+  "title": "Tips on The AWS Certified CloudOps Engineer after only taking the cloud practitioner"
+ },
+ {
+  "author": "roadster198",
+  "created_utc": 1785858602,
+  "id": "1vfe73m",
+  "link_flair_text": null,
+  "num_comments": 2,
+  "score": 6,
+  "selftext": "I'm looking at the AWS skillbuilder course for cloud ops as I notice there are a good few labs listed on the **AWS CloudOps Engineer Learning Plan**. I'm a good few hours into Stephanes course however I think I'm needing hands on but don't want any unwanted expenses. Reading a few posts about this exam it seems hands on is very much recommended. \n\nHas anyone used this 85 hour course and could recommend it?\n\nThanks",
+  "title": "AWS Skillbuilder sub worth it for cloud ops course with labs"
+ },
+ {
+  "author": "VelkiaHI",
+  "created_utc": 1781951354,
+  "id": "1uat7dy",
+  "link_flair_text": null,
+  "num_comments": 21,
+  "score": 53,
+  "selftext": "At the beginning of the week, I made a post about being approved on DVA. Today, I was approved on CloudOps, but the experience was not as smooth as last time.\n\nI was way too overconfident on this one and went in without studying. I had to sweat a bit during the exam, but in the end, I passed.\n\nA quick reminder of my goal: I want to challenge myself to stay disciplined during the entire year, with no time wasted, not even for a single day, prove that I'm able to learn all the concepts, and land an entry/mid-level Cloud Engineer or SRE position.\n\nAs for the way I study, I normally don't recommend watching videos unless it's for a very specific topic. I do a lot of mock exams, and I study 8\u201312 hours per day. Whenever I'm doing a mock exam, I read all the alternatives thoroughly and make sure I explain out loud why each one is wrong or right. I also do a lot of hands-on labs, for whatever I need to make sure I really know.\n\nI also use an app for concentration music. It works very well for me!\n\nSee you all on my next approval, DEA!",
+  "title": "Passed CloudOps - 6/12 on the Golden Path."
+ },
+ {
+  "author": "hekochin",
+  "created_utc": 1781931934,
+  "id": "1uanrrb",
+  "link_flair_text": null,
+  "num_comments": 10,
+  "score": 32,
+  "selftext": "Passed the soa-c03 today, albeit just by the skin of my teeth! I knew it was going to be close, especially because I didn\u2019t have time to review anything since my laptop started dying on my last few questions from not plugging in my laptop beforehand (facepalm), but a pass is a pass so I\u2019ll take it.\n\nI studied Stephane Maarek\u2019s course on Udemy and then drilled Tutorial Dojos exams. TD exams were definitely much harder and trickier than the actual exam, but still be sure to really understand the answers you got wrong. I put all of my incorrect questions and any concepts I was struggling with into ChatGPT, which helped me to solidify the topics more. Took me about 3 weeks total of consistent studying for 3-4 hours after work. I also did take the saa-c03 about a month ago, which really helped build a solid foundation for this exam.",
+  "title": "Passed CloudOps SOA-C03 (just barely)"
+ },
+ {
+  "author": "Holiday_Theme_1588",
+  "created_utc": 1780933292,
+  "id": "1u0bk8w",
+  "link_flair_text": null,
+  "num_comments": 17,
+  "score": 2,
+  "selftext": "My org asked me to pass the SOA-C03 to be able to deliver Cloud Operations on AWS (I'm an AAI) the thing is that I have no idea where to start. \n\nCurrently my cert roster includes CCP,SAA,AIP,DVA and SAP. Usually I go with Cantrill but that content still say in production.\n\nAny idea - I am confident after reading the exam guide but due to the relatively short timeframe (2 weeks) any tip is welcomed especially since I wanna avoid piitfalls.\n\nThanks a bunch",
+  "title": "Need to pass SOA-C03"
+ },
+ {
+  "author": "Boring-Dirt-4038",
+  "created_utc": 1780304756,
+  "id": "1ttmjyl",
+  "link_flair_text": null,
+  "num_comments": 2,
+  "score": 2,
+  "selftext": "Hi everyone,\n\nI've been working on a free AWS Certified CloudOps Engineer Associate (SOA-C03) study resource and would love some feedback from people who are preparing for the exam or have already passed it.\n\nNote: Me too preparing for the exam.\n\nThe site is organized domain-by-domain and includes:\n\n\u2705 Interactive lessons  \n\u2705 Exam-focused notes  \n\u2705 Service decision patterns  \n\u2705 Key exam tips and traps  \n\u2705 Practice questions  \n\u2705 Coverage of all SOA-C03 domains\n\nThe goal was to create something more structured than scattered notes and easier to navigate than hundreds of documentation pages. The blueprint is designed specifically for CloudOps exam preparation and operational AWS knowledge.\n\nI'm looking for honest feedback:\n\n* What topics are missing?\n* Which sections need more depth?\n* Are the practice questions useful?\n* What would make this more valuable for exam preparation?\n\nAny suggestions, criticism, or feature ideas are welcome.\n\nThanks!",
+  "title": "AWS CloudOps Engineer (SOA-C03) Interactive Study Blueprint \u2013 Looking for Feedback"
+ },
+ {
+  "author": "gianpy0",
+  "created_utc": 1779380548,
+  "id": "1tjpmh0",
+  "link_flair_text": null,
+  "num_comments": 8,
+  "score": 4,
+  "selftext": "Hi, there's little information about the exam. How many questions are there? on one side I read 50, on other sides I read 65. \n\nHow much time do you have to answer them? How much time do you have for the labs? My understanding is that the exam lasts 130 minutes, which you need to answer 50 questions plus 3 labs. If I finish the questions first, do I have more time to complete the labs, or is there a set time limit for each lab? Thanks.\n\n",
+  "title": "Labs on AWS CloudOps Engineer Associate SOA-C03 Exam"
+ },
+ {
+  "author": "Scrubchronic",
+  "created_utc": 1779314588,
+  "id": "1tj0m39",
+  "link_flair_text": null,
+  "num_comments": 1,
+  "score": 1,
+  "selftext": "Hey guys, I am looking at taking the SOA-C03 and would be using CBT Nugget's 20hr course since I already have a subscription. Does anyone have any experience using the CBT nuggets course and is it any good? What other study materials should I use in addition and how long did it take others to pass? Background is Cloud Practitioner and a CCNA.",
+  "title": "SOA-C03 Prep Advice"
+ },
+ {
+  "author": "404NoRegrets",
+  "created_utc": 1778877651,
+  "id": "1te8izv",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 11,
+  "score": 31,
+  "selftext": "Passed theCloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03) exam about two weeks ago. So wanted to share my experience on those two exams. I mainly prepared for the CloudOps exam. And then after passing it, I attempted the Solution Architect without any prep. For preparation, I had only about 10 days for the CloudOps. I have 2+ years of experience as DevOps Engineer with AWS being used on a day to day basis.  \n  \n**Preparation:**\n\nSo I went through the video materials of Stephane Maarek's CloudOps course. I used 2x speed to really speed up the videos. Obviously, I couldn't remember all the details of all the topics, so I made a note using Claude Code. Claude really made the notes a bit more descriptive but it really helped the day before exam as I skimmed through the notes for an overall revision.\n\nNotes: [https://github.com/FahimMunawar/AWS-CloudOps-Stephen-Maarek-Notes](https://github.com/FahimMunawar/AWS-CloudOps-Stephen-Maarek-Notes)\n\n**Practice Exams:** \n\nI went for Tutorial Dojo CloudOps Practice exams. They provide a total of 6 Practice Exams. I must say they really humbled me. I attempted 4 exams and scored around 52%, 57%, 62% and 67%. Attempted all of the in the review mode. Review mode really helps understand the answer choices even if you scored right on the question. Highly suggested to go through review mode.\n\n**Solutions Architect - (SAA-C03):**\n\nI had a voucher so just went for the exam 2 days later and surprisingly I scored on it better then the CloudOps one lol.\n\nCloudOps Exam really tested my knowledge as a DevOps or Cloud engineer. Some questions went deep in the topic. CloudOps felt like the more difficult exam for me atleast. Anyone on as DevOps or Cloud Engineer, CloudOps can really be a good platform if you are thinking of AWS professionals. \n\n**Lastly, Thank you to this sub, it really helped me a lot with the resources, experiences and even a small comment turning out to be useful knowledge. gratefull to you all.**\n\n**Next stop Data Engineer Associate DEA-CO3!**",
+  "title": "Passed CloudOps Engineer Associate (SOA-CO3) & Solutions Architect - (SAA-C03)"
+ },
+ {
+  "author": "Kinda-Physicist-682",
+  "created_utc": 1777580961,
+  "id": "1t081ra",
+  "link_flair_text": null,
+  "num_comments": 8,
+  "score": 3,
+  "selftext": "https://preview.redd.it/8l7vw6i40eyg1.jpg?width=812&format=pjpg&auto=webp&s=5ec1583bb4ec30f6c029a3c8c276c178770993fb\n\nTake a break from certs exam and focus on building projects and job hunting\n\nMaterial used for exam prep: Neal Davis's Udemy class, practice exam; Staphane Maarek's practice exam; Tutorialsdojo's practice exam.",
+  "title": "Finally SOA-C03 Pass"
+ },
+ {
+  "author": "VelvetViolet8",
+  "created_utc": 1774933385,
+  "id": "1s8e5dj",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 3,
+  "score": 4,
+  "selftext": "Hello everyone,\n\nI\u2019ve been preparing for the AWS SysOps Administrator Associate (SOA-C03) exam.\n\nCompleted St\u00e9phane Maarek course\nPracticed with Tutorial Dojo & Neal Davis\nScoring 70%+ consistently\n\nI scheduled my exam in 4 days.\n\nBut yesterday I took the official Skill Builder (BenchPrep) test (20 Qs) and scored 50%, which made me panic.\n\nRecent TD scores:\nRandomized Test \u2013 81.54% (Mar 30)\nTimed Set 1 \u2013 72.31% (Mar 18)\nTimed Set 4 \u2013 60% (Mar 9)\nBonus Set 6 \u2013 74.07% (Mar 3)\n\nNow I\u2019m unsure about my readiness \ud83d\ude13\n\nIs Skill Builder tougher than TD?\nShould I reschedule or revise and go ahead?\nHow close are these scores to the real exam difficulty?\n\nWould really appreciate your advice \ud83d\ude4f",
+  "title": "Scoring 70%+ in TD but 50% in Skill Builder \u2014 Am I ready for SOA-C03? \ud83d\ude25"
+ },
+ {
+  "author": "just-porno-only",
+  "created_utc": 1774705168,
+  "id": "1s60m9s",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 3,
+  "score": 32,
+  "selftext": "Felt somewhat difficult but I finished it with exactly 60 minutes left, which was surprising because for SAA I almost ran out of time. Wondering how useful and recognized this cert is though. Most recruiters still look for the older \"SysOps\" and may not even know what \"CloudOps\" is. Anyway, we'll see. ",
+  "title": "Passed SOA-C03 (CloudOps)"
+ },
+ {
+  "author": "Magician_Head",
+  "created_utc": 1773754498,
+  "id": "1rw6p4v",
+  "link_flair_text": null,
+  "num_comments": 18,
+  "score": 60,
+  "selftext": "Hi! I just got an email telling me that I passed the CloudOps Engineer Associate exam an hour ago.\n\nI took the exam literally just 6 hours ago, and I'm still surprised and nervous as well.\n\nIn the last two weeks, I spent about 2 hours a day learning Marak's course on Udemy and then practicing with Davis's course.\n\nI didn't get a high score on two of the practice exams yesterday (61% and 69%), so to be honest, I was quite scared before the exam today. And then, when I got the email earlier, I was yelling like a madman, lol!",
+  "title": "Passed CloudOps Engineer Associate (SOA-CO3) today"
+ },
+ {
+  "author": "queen_saam",
+  "created_utc": 1773080485,
+  "id": "1rp860m",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 1,
+  "score": 3,
+  "selftext": "I just pass the SAA-C03 exam and I\u2019m looking forward my second associate level certification. I\u2019m considering the AWS CloudOps Engineer. Any advice on going from SAA-C03 to SOA-C03? Any tips, advices or notes on preparing for the exam? \n\nAlso, which of the AWS Associate certifications do you find most useful? Aside SAA-C03.",
+  "title": "Advice on SOA-C03"
+ },
+ {
+  "author": "n_iced",
+  "created_utc": 1771089520,
+  "id": "1r4q82y",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 5,
+  "selftext": "[https://www.reddit.com/r/AWSCertifications/comments/1r0096n/taking\\_the\\_cloudops\\_engineer\\_soac03\\_exam\\_in\\_less/?utm\\_source=share&utm\\_medium=web3x&utm\\_name=web3xcss&utm\\_term=1&utm\\_content=share\\_button](https://www.reddit.com/r/AWSCertifications/comments/1r0096n/taking_the_cloudops_engineer_soac03_exam_in_less/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)\n\nAbove is my previous post documenting my approach. Found the exam much tougher than I thought it was, and I got a lot of questions pertaining to AWS Organisations and Content Delivery. Mugged my way through this every night after work, and glad that the effort paid off. Might tackle the Developer cert next, but currently excited to see what I can build with my current knowledge! ",
+  "title": "Passed CloudOps Engineer (SOA-C03) on Valentines day"
+ },
+ {
+  "author": "Organic-King2614",
+  "created_utc": 1770728803,
+  "id": "1r108am",
+  "link_flair_text": null,
+  "num_comments": 6,
+  "score": 44,
+  "selftext": "This felt like the easiest for me between SAA and DVA (got'em both) and the exam is much closer to real ops work.\n\nPrep was Stephane Maarek (skipped overlapping SAA/DVA content) plus Tutorials Dojo practice exams. First attempts were 58%, 62%, 68%, 62%, 72%, 62%, and 88% on the randomized test.\n\nThe exam was actually fun and very practical. I have been working with AWS weekly for over a year and This is my 5th AWS certification. I work a lot with Terraform, and already have the hashicorp associate cert, I will probably go for AWS DevOps Engineer Professional next.",
+  "title": "Passed AWS CloudOps Engineer Associate (SOA-C03)"
+ },
+ {
+  "author": "n_iced",
+  "created_utc": 1770631070,
+  "id": "1r0096n",
+  "link_flair_text": null,
+  "num_comments": 14,
+  "score": 10,
+  "selftext": "Hi everyone. Creating this post as a future resource (and for personal accountability) to those who are taking the CloudOps Engineer (SOA-C03) in the near future as most of the resources pertaining to this exam only show the SysOps Administrator (SOA-C02) which I think is outdated. \n\nUse this post as a reference as to how I studied, the approach that I had and to decide whether or not it is worth taking the exam for yourself. \n\n  \n**Personal background**\n\n* Graduating with a degree soon (Software Engineering).\n* SAA-C03 certified, attained it 4 months ago. Already had AWS experience before that.\n* Looking to break into Cloud roles as my first FT job.\n* Garnered experience in Full-stack dev, MEAN stack, Flask, react, mobile development. Heavily using **Azure** (yes the windows cloud) in my current internship. \n\nI intended to pursue CloudOps Engineer as a means to validate my knowledge to potential employers that I know how to operate Cloud resources and workloads, or at least have an idea in it, as I've stated I want to break into cloud (particularly using AWS) as my first FT job. I don't expect to get a job purely out of a certification, but definitely more as an edge to those who aren't certified. When I saw that there was a promo, I went for it, and challenged myself.\n\n  \n**Where I am in my current preparation**\n\nI booked the exam on Jan 14th, 2026 and scheduled to sit for it exactly a month after, so I'll be taking the exam on Feb 14th, 2026. Why only 1 month of preparation? That's because of the promo date where I get 25% off of the exam cost if I do it before Feb 15th. Additionally, I receive a free retake. \n\nI realised that without my knowledge from the SAA-C03 exam, I probably would have needed much more time in preparation for this exam, if not I'll still be trying to understand what the individual services do. This time, I decided not to go through another video course from Stephane but purchased Jon Bonso's Tutorial's Dojo course. \n\n*Timestamp (Jan 17 - Feb 4)*\n\nThese are my marks from my first attempt at each Section-based set. These were done at a slow/steady pace, between Jan 17 to Feb 4.\n\n* Section-based - Monitoring, Logging, Analysis, Remediation, and Performance Optimization: 66.67%\n* Section-based - Reliability and Business Continuity: 50%\n* Section-based - Deployment, Provisioning, and Automation: 60%\n* Section-based - Security and Compliance: 48.15%\n* Section-based - Networking and Content Delivery: 50%\n\nObviously these were terrible and I was shaking off the rust. I mostly passed them all after doing another run on each section. I then moved on to Review Mode sets.\n\n*Timestamp (Feb 7 - Feb 9)*  \nThese are my marks from my first attempt at each Review Mode set. I completed all these between 2-3 days, as I got more serious and intentional. Each set spent 2-3 hours alone.\n\n* Review Mode set 1: 56.92%\n* Review Mode set 2: 55.38%\n* Review Mode set 3: 72.31% (pass on first try)\n* Review Mode set 4: 76.92% (pass on first try)\n* Review Mode set 5: 70.77% \n\nI will now redo all these sets and continue to research the areas which I struggle at the most.  I have been using ChatGPT/Claude as my revision buddies mostly, like how I did my SAA-C03. \n\nI have less than a week to prepare, excited to update y'all how it goes! ",
+  "title": "Taking the CloudOps Engineer (SOA-C03) exam in less than a week"
+ },
+ {
+  "author": "Crafty-Ad9116",
+  "created_utc": 1769924361,
+  "id": "1qspxgy",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 5,
+  "score": 21,
+  "selftext": "Hey everyone,\n\nI just passed the **AWS Certified CloudOps Engineer \u2013 Associate (SOA\u2011C03)** today and figured I\u2019d share my experience, since I only studied for **12 days** and this is my **first certification** from AWS. I was told that the sysops/cloudops is the difficult to crack amongst the associate certifications.  \n  \n**Background**\n\n* \\~1 year of AWS experience, mainly around containerization and infrastructure networking.\n* Comfortable with core services but not a hardcore exam grinder\n\n**Study timeline**\n\n* Total prep: **12 days**\n* Most days were a mix of video + practice questions\n* I scheduled the exam right away so I had a hard deadline and just pushed through\n\n**Resources I used**\n\n* **Course**\n   * Followed **Stephane Maarek\u2019s CloudOps/Associate course on Udemy** pretty much end\u2011to\u2011end.\n   * Didn't much practice hands-on stuff since I didn't have time.\n* **Practice exams**\n   * Took **all 5 of Neal Davis\u2019s practice exams on Udemy**\n   * These were super useful for getting used to the style and spotting weak areas.\n   * This is a must from my end.\n* **What I didn\u2019t use**\n   * A lot of people recommended **Tutorials Dojo** practice exams, but I honestly didn\u2019t have time in a 12\u2011day window, so I skipped them\n\n  \nIt was just rinse and repeat process when you get used with the practice tests. The last two days of my prep was just solving the practice tests and I was consistently scoring between 69-82% gradually increasing in each test. If you have a good knowledge on the components and services, you should be good to ace this. Just practice the mock tests and you will get the hang of it.",
+  "title": "[Passed] AWS Certified CloudOps Engineer \u2013 Associate (SOA\u2011C03) \u2013 My first time experience - Just 12 days"
+ },
+ {
+  "author": "Flimsy-Lab3487",
+  "created_utc": 1766892543,
+  "id": "1pxgyox",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 17,
+  "score": 2,
+  "selftext": "I appeared for the exam yesterday (Saturday) and it\u2019s been more than 12 hours now, I haven\u2019t heard back from AWS.\n\nI prepared for this exam with Stephane Marek - CO3 course and purchased his Practice Exams. I scored 86%, 78%, and 74% subsequently on them. \n\nHowever, during my attempt, it was shocking to figure out that none of the MCQs that I went through were repeated during my actual exam - this generally hasn\u2019t been the case when I appeared in my previous exams. (Not sure if they are updated to the latest standard or not).\n\nAnyhow, I am waiting on my result and overthinking a lot. Could you please guys suggest that by when I will get the official notification on PASS/FAIL at least? ",
+  "title": "Awaiting CloudOps Engineer Associate Results"
+ },
+ {
+  "author": "hosua",
+  "created_utc": 1766045089,
+  "id": "1pplf7f",
+  "link_flair_text": null,
+  "num_comments": 7,
+  "score": 3,
+  "selftext": "Hey everyone,\n\nI was just wondering if anyone on here has used Cantrill's SOA-C02 course for the SOA-C03 yet and if they consider it still worth going through. I've personally had good results with his courses and TD exams for the SAA-C03 and DVA-C02 so far. Unfortunately, it looks like the SOA-C03 came out recently and has some new material which from I've read seems to be mostly AI/ML related? \n\nI probably will use it anyway since I already have it, but I would love to hear some opinions and some recommendations to fill in those gaps from anyone who has taken the the SOA-C03",
+  "title": "Adrian Cantrill's SysOps Administrator SOA-C02 course for the SOA-C03"
+ },
+ {
+  "author": "overthecl0ud",
+  "created_utc": 1765583285,
+  "id": "1pl6wu8",
+  "link_flair_text": null,
+  "num_comments": 5,
+  "score": 7,
+  "selftext": "Hi everyone, \n\nI am preparing to take the CloudOps Exam (SOA-CO3) now that they renamed it. Previously I had SysOps and it's expired now, therefore wanted to take CloudOps. Now I wanted to ask if anyone who has taken previously the sysops exam and has taken the cloudops, how much does it change in content in terms of questions or topics, and if you prepared for cloudops exam using tutorial dojos practice exam, how useful did you find them considering that the exam is pretty recent and I see many questions from old sysops practice exams there?\n\nWould appreciate every comment/feedback from you!\n\nKind Regards",
+  "title": "CloudOps Certificate"
+ },
+ {
+  "author": "Tricky_Signature1763",
+  "created_utc": 1763608456,
+  "id": "1p1sflx",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 7,
+  "selftext": "Hey everyone, \n\nI took this exam last month and scored 655, which was not enough to pass. For background, I currently hold the AWS SAA and AWS DVA, so I understand the core concepts of AWS very well, I think. I am a Cloud Computing student pursuing a degree in Cloud and Network Engineering with a focus on AWS. This is my last term I can obtain this certification; otherwise, I will have to pay for it myself. \n\n  \nI have completed a handful of projects in AWS, but I do not use it heavily in my current work environment. Do you know if this is attainable? I used St\u00e9phane Maarek's Udemy course for my first attempt and tried Neil Davis' course leading up to this try, but ultimately, I don't feel like either course really does a good job of explaining the exam well. I know the exam places a strong emphasis on scalability, CDN, and networking, so I am a bit worried and just wanted to see if you all have any other tips. I have an exam in 2 days on 11/22. Should I reschedule? ",
+  "title": "AWS SOA3 CloudOps Engineer"
+ },
+ {
+  "author": "Aggressive-Swing-931",
+  "created_utc": 1763452508,
+  "id": "1p064cn",
+  "link_flair_text": null,
+  "num_comments": 8,
+  "score": 7,
+  "selftext": "I failed the CloudOps Engineer exam and I\u2019m not sure how to move forward now. I started a CloudOps course on Udemy and, after finishing it, I spent two weeks doing Tutorials Dojo practice exams, about 2\u20133 tests per day.\nWould it be better to pay for an AWS Skill Builder subscription and focus on the labs, or should I keep studying using the Tutorials Dojo exams in review mode?",
+  "title": "I failed the AWS CloudOps Engineer"
+ },
+ {
+  "author": "deeowemez",
+  "created_utc": 1763132294,
+  "id": "1owypfp",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 5,
+  "score": 18,
+  "selftext": "Received the email tonight and I couldn\u2019t be more happier! :D\u00a0\n\nThis is my second cert after Cloud Practitioner. I was planning to go for Solutions Architect with ETC Rewards, but after getting clowned by AWS, I figured I\u2019d just head straight for the CloudOps Engineer cert instead. \n\nFor study materials, I used Cantrill\u2019s SysOps Administrator Course (I availed this before all the drama) and TD CloudOps Engineer Practice Exams. I\u2019ve been lurking in the sub lately to see what materials people were using for the updated SysOps Admin Exam. So far, the only mention I\u2019ve seen is SkillCertPro for practice exams. As many would agree, sticking to non-dump resources is the safer approach, and TD\u2019s practice exams were enough for me. Good luck to everyone planning on taking the exam!\n\nhttps://preview.redd.it/rfbo8kcdl81g1.png?width=2600&format=png&auto=webp&s=16a177e8706e7bbebd35b674bfd3ab295eb7a60b\n\n",
+  "title": "SOA-CO3 IS IN THE BAG!!!"
+ },
+ {
+  "author": "Expensive_Test8661",
+  "created_utc": 1762609567,
+  "id": "1orpt2j",
+  "link_flair_text": null,
+  "num_comments": 8,
+  "score": 37,
+  "selftext": "Hey everyone,\n\nI just passed the AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) exam today (Nov 8) with a score of 877, and I wanted to share my experience in case it helps others who are preparing.\n\n# About Me\n\nI\u2019m a junior software engineer who started working with AWS about 5 months ago. I\u2019ve mostly been using the core services \u2014 EC2, S3, RDS, IAM, and some CloudWatch/CloudFormation basics.\n\nI decided to start my AWS certification journey earlier this year to strengthen my fundamentals:\n\n* Passed SAA-C03 (Solutions Architect Associate) after around 2 months of study \u2013 scored 848.\n* Then passed DVA-C02 (Developer Associate) about a month later \u2013 scored 851.\n* Two weeks after that, I scheduled the SOA-C03 (CloudOps Engineer Associate) \u2014 and here we are!\n\n# Study Plan for SOA-C03\n\nSince I had already completed Stephane Maarek\u2019s SAA and DVA courses (and did all the hands-on labs), I didn\u2019t want to spend another full course worth of time on videos again \u2014 plus I still retained most of the knowledge. So this time, I took a more focused approach:\n\nWeek 1:\n\n* Focused entirely on Tutorial Dojo (Jon Bonso) SOA-C03 practice exams.\n* Scored between 70\u201390% on each set.\n* Reviewed every mistake carefully and read the AWS official docs for services I wasn\u2019t confident about.\n\nWeek 2:\n\n* Moved on to Neal Davis\u2019 CloudOps practice exams on Udemy.\n* Scored consistently above 80%.\n* Reviewed all mistakes and did a few quick hands-on experiments in the AWS console (mainly CloudWatch, Systems Manager, and Config).\n\nThat\u2019s it \u2014 no video courses this time, just practice \u2192 review \u2192 docs \u2192 quick labs (for some services).\n\nAlso, I personally felt that Neal Davis\u2019 practice exams were closer in difficulty to the real exam, while Tutorial Dojo\u2019s were slightly harder.\n\n# Exam Day\n\nTook the exam at 5 AM today (remote proctor). Got the result email around 7 PM \u2014 877/1000.\n\nThe exam felt very fair if you\u2019ve done some hands-on labs and gone through both Tutorial Dojo and Neal Davis practice sets.\n\nTo be honest, I actually found DVA-C02 to be the hardest of the three Associate-level exams. It dives deep into service-specific features that you really have to memorize in detail \u2014 general AWS concepts alone won\u2019t save you there.\n\nIn contrast, SOA-C03 feels much more practical and operations-focused. A solid grasp of core AWS concepts (like IAM, monitoring, automation, and cost optimization) goes a long way here.\n\n# My Tips\n\n* Use the Tutorial Dojo + Neal Davis practice exam combo.\n* Read AWS docs for the services you keep missing.\n* If you already passed SAA/DVA, expect a lot of overlap, especially around IAM, Lambda, CloudFormation, and networking basics.\n\n\n\nOverall, this was a fun and manageable exam \u2014 definitely more \u201creal-world ops\u201d focused than DVA or SAA.\n\nAs a non-native English speaker, I did find it a bit challenging to read some of the long, wordy questions \u2014 it takes extra effort to stay focused and catch all the details. Because of that, I think I\u2019ll stop at the Associate level for now. The Professional-level exams look really text-heavy.\n\nStill, I\u2019m super happy with the journey so far \u2014 from SAA \u2192 DVA \u2192 CloudOps!",
+  "title": "Passed AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03) \u2013 My Experience"
+ },
+ {
+  "author": "Thick-Mud-1037",
+  "created_utc": 1762425409,
+  "id": "1opvjv7",
+  "link_flair_text": "Tip",
+  "num_comments": 6,
+  "score": 4,
+  "selftext": "Hey everyone,\n\nI\u2019m currently preparing for the AWS CloudOps certification. I have some experience with AWS, but not a lot. My manager recommended this certification because the work I\u2019ve been doing aligns closely with its topics.\n\nIf you have any tips, study recommendations, or resources that helped you, I\u2019d really appreciate it. I\u2019ve already picked up St\u00e9phane Maarek\u2019s course on Udemy.\n\nThanks in advance!",
+  "title": "Preparing for AWS CloudOps SOA-CO3 2025"
+ },
+ {
+  "author": "External-Eye7025",
+  "created_utc": 1762383822,
+  "id": "1opib1d",
+  "link_flair_text": "Tip",
+  "num_comments": 8,
+  "score": 0,
+  "selftext": "Got my results back today for the CloudOps exam and failed with a score of 70%. \n\nI sat the SysOps Admin exam a month before with a failure score of 70%. I used CloudGuru for the content and paid Udemy and SkillsCertPro mocks to prepare for the second attempt. \n\nI studied for two solid weeks and learnt a tonne of new stuff and felt confident, I was sure I passed the second time today. But I failed\u2026 with the exact same score?! \n\nFeeling very deflated. Any advice is welcome :-( ",
+  "title": "Tips on passing CloudOps Exam?"
+ },
+ {
+  "author": "mathilda-scott",
+  "created_utc": 1762237231,
+  "id": "1oo05fs",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 12,
+  "score": 3,
+  "selftext": "Hey folks,\n\nLooks like AWS just gave the SysOps exam a major facelift - it\u2019s now officially called **AWS CloudOps Engineer Associate (SOA-C03)** instead of AWS Certified SysOps Administrator - Associate (SOA-C02).\n\nHere\u2019s what\u2019s new \ud83d\udc47\n\n**New Exam Details:**\n\n* **Exam Name:** AWS CloudOps Engineer Associate\n* **Exam Code:** SOA-C03\n* **Exam Price:** $150 USD\n* **Duration:** 130 minutes\n* **Questions:** 65\n* **Passing Score:** 720 / 1000\n\n**Updated Syllabus (2025):**\n\n* Monitoring, Logging, Analysis, Remediation & Performance Optimization - 22%\n* Reliability & Business Continuity - 22%\n* Deployment, Provisioning & Automation - 22%\n* Security & Compliance - 16%\n* Networking & Content Delivery - 18%\n\n**Major changes:**\n\n* The exam title now emphasizes **CloudOps**, hinting at broader operational responsibilities beyond SysOps.\n* **Cost Optimization** was removed, and **Performance Optimization** has been added under the monitoring domain.\n* Weightings have been rebalanced - especially around reliability and automation.\n\nOverall, it feels like AWS is shifting focus toward **modern cloud operations**, automation, and performance-driven monitoring - basically aligning more with real-world DevOps + CloudOps roles.\n\n*Has anyone seen or taken the new SOA-C03 yet? Curious how different it feels from the old SysOps exam (SOA-C02) in terms of question style and difficulty.*",
+  "title": "Exam Update: AWS CloudOps Engineer Associate (SOA-C03)"
+ },
+ {
+  "author": "used4",
+  "created_utc": 1761744708,
+  "id": "1oj4m61",
+  "link_flair_text": "Question",
+  "num_comments": 4,
+  "score": 4,
+  "selftext": "I passed the SAA-C03 last month, and my next goal was to get the SysOps Administrator Associate. But I recently found out the exam has changed to the CloudOps Engineer Associate. Are they significantly different? I compared the course outlines from Stephane Maarek\u2019s Udemy courses, and they look pretty similar to me. Also, I have some SysOps Admin Associate practice dumps \u2014 can I still use them now that the exam name has changed?",
+  "title": "How different are the SysOps Admin \u2013 Associate and CloudOps Engineer \u2013 Associate certs?"
+ },
+ {
+  "author": "S4LTYSgt",
+  "created_utc": 1760746975,
+  "id": "1o9hosc",
+  "link_flair_text": "AWS Certified SysOps Associate",
+  "num_comments": 15,
+  "score": 19,
+  "selftext": "I have never felt more defeated taking the exam. I passed Cloud/AI Practitioner & AWS SAA. I spent about 1 month review after taking the SAA and I never dealt with wording like this before. This requires true enterprise/practical experience. Some of this stuff you cant even replicate with labs. I have over 1 year of experience mostly with S3 & EC2. I want to take the SysOps to convince my employer to let me join the Cloud Ops team or get more hands on with those work streams but I feel like no amount of lab time could have prepared me for the trickiness of this exam. ",
+  "title": "Just took the AWS CloudOps Admin - Associate"
+ },
+ {
+  "author": "garlic_777",
+  "created_utc": 1759494404,
+  "id": "1nwxpxp",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 9,
+  "score": 40,
+  "selftext": "Attempted the new SOA-C03 exam this morning. Its a pass and yet to receive the score. This is a very challenging Associate-level exam and it has emphasis on scenario-based questions. You won't just be asked what a service does, you'll be asked which specific configuration, metric, or automation tool should be used to solve a real-world operational problem.\n\nMy company offered me a training for this course and also cross referenced key services with AWS documentation and did handle of practice tests.\n\nKey Focus Area based on my exam experience.\n\n* Troubleshooting Triage: Questions will require you to apply an order of operations. For example, if an EC2 instance is unreachable, the first step is usually CloudWatch Status Checks (System and Instance), then Security Groups/NACLs, then VPC Routing Tables/Gateways.\n* AWS Systems Manager (SSM) Mastery: Know the difference between SSM Document types (Automation, Command), when to use Patch Manager vs. a custom script, and the use case for Session Manager (secure access without Bastion hosts/SSH keys).\n* Cost and Performance Optimization: Know when to use different EBS types (gp3 vs io2), S3 storage classes (Intelligent-Tiering, Glacier), and how to leverage services like Compute Optimizer and Trusted Advisor.\n* Security Boundaries: Be crystal clear on the difference and function of Service Control Policies (SCPs) (Organizations-level, deny list only), IAM Policies (user/role level), and Resource-based policies (S3 bucket, SQS queue).\n\nKey takeaways.\n\n* Hands-On: Spend at least 30 minutes a week in the Console/CLI using the Key Services. \n* Practice Tests: The final week is non-negotiable. Use practice tests to simulate the exam pressure and identify your weak spots. Aim for 80%+ on the mock exams.\n* Prioritize Scenarios: The SOA-C03 is known for long questions. Practice reading the full scenario and identifying the key constraints (cost, security, performance) before selecting an answer.\n\nManage the 130 minutes effectively across the 65 scenario-heavy questions (\u22482 minutes/question). Many can run out of time for this exam.\n\n* First 1 hour quickly answer every question you know instantly. For any question requiring deep thought, make an educated guess, Flag for Review, and move on immediately. Do not spend more than 90 seconds here.\n* Next 45 mins, focus solely on your flagged questions. Read the full scenario for keywords (cost, security, performance), eliminate two wrong options, and choose the most AWS-compliant answer. Un-flag as you go.\n* Final 20 minutes review the few remaining flagged questions and confirm all multiple-response questions are correctly answered. Never leave a question blank, as there is no penalty for guessing, maximizing your chance of a passing score.",
+  "title": "Cleared AWS CloudOps Engineer associate SOA-C03 exam & Its tough"
+ },
+ {
+  "author": "madrasi2021",
+  "created_utc": 1759305684,
+  "id": "1nv2aq1",
+  "link_flair_text": null,
+  "num_comments": 0,
+  "score": 22,
+  "selftext": "Quick note to say I updated the SOA-C03 resources guide at \n\n[https://www.reddit.com/r/AWSCertifications/comments/1ncudf1/aws\\_certified\\_cloudops\\_engineer\\_associate\\_soac03/](https://www.reddit.com/r/AWSCertifications/comments/1ncudf1/aws_certified_cloudops_engineer_associate_soac03/)\n\nThis now includes \n\n\\* Andrew Brown's SOA-C03 free YouTube video course on FreeCodeCamp's channel and a link to his [exampro.co/soa-c03](http://exampro.co/soa-c03) site\n\n\\* Link to QA Learning's SOA-C03 course \n\n\\* some updated links and I also noted Tutorialsdojo have update their practice exam description to say their tests are updated for SOA-C03 \n\nThere are no updates I found for Stephane's courses or other popular Udemy courses. \n\nCAVEAT : the exam is still new and some of these courses / practice exams may still not cover the entire curriculum at depth. Please always read the exam guide and the differences from prior exams. I have linked all these in the resources guide above. ",
+  "title": "SOA-C03 resources guide updated"
+ },
+ {
+  "author": "Pacific_Blue",
+  "created_utc": 1759213760,
+  "id": "1nu5uwo",
+  "link_flair_text": null,
+  "num_comments": 16,
+  "score": 18,
+  "selftext": "Hello!\n\nI had limited time to prepare because of the deadline to take SOA-C02 but I managed to pass with 854! This is my 3rd and last AWS certification this year. I'm going to focus on learning other things + personal projects for a while.\n\nI used Stephane's Udemy course to prepare. His courses are the best honestly, I'm a big fan of his work. There were some topics that came up in the exam that weren't in the course though: KMS keys grants, DSSE-KMS (this one came up in DVA-C02) and CloudFront managed cache policies.\n\nI also bought Cantrill's course but I didn't use it. I feel his courses are outdated and they are not enough to pass the exams. I really wish he updated them, because I truly enjoyed doing his labs and mini projects.\n\nFor practice exams I did Tutorials Dojo. I think TD is excellent for SAA and DVA but I was a bit disappointed with the SOA question sets. Don't get me wrong, I think they are a top notch resource and I couldn't have passed the exam without them. But the questions seemed a bit \"lazy\". Most of TD questions for this exam were about an scenario and then you had to choose the appropriate AWS service to implement and that's it. In the real exam,they give you an scenario and the possible answers go a bit deeper into implementation details, they aren't as straightforward as just choosing between RDS and ElastiCache.\n\nFor reference, these were my TD results on the first attempt: 75% 78% 83% 96% 83% and 61% on the bonus set. I reviewed the materials and a week later re attempted the bonus set and got 88%. I would say that the real exam was closer to the bonus set in terms of difficulty. The first 5 practice exams were way too easy.\n\nBy contrast, I thought that the SAA and DVA practice exams were much better crafted. I don't know if they are going to revamp SOA practice exams now that it has been renamed to CloudOps.\n\nSo that is it. Not sure why I'm writing this post because this exam is no longer relevant but I did a post like this when I passed the other exams so I had to do it for this one too.",
+  "title": "Passed SOA-C02 on the very last day - my impressions and some constructive criticism"
+ },
+ {
+  "author": "shanu753",
+  "created_utc": 1759182292,
+  "id": "1ntv221",
+  "link_flair_text": "AWS Certified Solutions Architect Professional",
+  "num_comments": 4,
+  "score": 5,
+  "selftext": "I decided to take a shot at the SysOps Associate exam on its final day before retirement\u2014and passed! No prep this time around, just wanted to make sure I didn\u2019t miss the chance to hold both SysOps and the new CloudOps cert (since passing DevOps Pro lets you keep SysOps)\n\nI passed SA, Developer and SysOps Associate exams in the past, but I let all of them expire as I didn\u2019t focus much on certifications for the past 3 years. \n\n\u2022\tSA Associate \u2013 Oct 2019.    \n\u2022\tDeveloper Associate \u2013 Dec 2020. \n\u2022\tSysOps Associate \u2013 Jan 2022   \n\u2022\tRecently passed SA Pro \u2705 - My post about [SA Pro exam](https://www.reddit.com/r/AWSCertifications/s/1d7R0QgYjG)",
+  "title": "Passed SysOps Associate on the very last day"
+ },
+ {
+  "author": "meplusone",
+  "created_utc": 1759064788,
+  "id": "1nsnviq",
+  "link_flair_text": null,
+  "num_comments": 6,
+  "score": 5,
+  "selftext": "I recently remembered I had an associate-level voucher on XVouchers which expires soon. I didn't know exactly how much time I had. But lo and behold, it turns out it expires in two weeks. So I booked my exam on the expiry date, but now need  some guidance on how best to be successful.  \n\nI am a Platform Engineer / Cloud Infra Specialist, so I do have a fair bit of experience with AWS services and how to string a decent solution together. But as we know, practical experience doesn't always mean you'll be successful with certification exams.\n\nAny advice here would be well appreciated! \ud83d\ude4f",
+  "title": "Writing CloudOps Ass. (SOA-C03) in 2 weeks. Best advice / cram guide?"
+ },
+ {
+  "author": "A_serious_poster",
+  "created_utc": 1758595627,
+  "id": "1no63vp",
+  "link_flair_text": "Question",
+  "num_comments": 1,
+  "score": 3,
+  "selftext": "Hi All,\n\nI was put into the cloud team at my job (new team, just me and someone we hired with experience) and I was told to get the SOA-C02 exam. I failed it on the first try and I just won't be ready to take it again in time before it ends, so I'll aim to do SOA-C03\n\nI used Maerks course for the C02 and some practice exams from TD but it just wasn't enough for me.\n\nI have 0 cloud experience outside of some Azure work I did in my previous position. They put me into this position knowing I had very little experience but I feel like I was thrown into the deep end to get this cert.\n\nDo you have any suggestions for me to get better prepared?",
+  "title": "How to pass the SOA-C03?"
+ },
+ {
+  "author": "Aggressive_Bus_1946",
+  "created_utc": 1757942873,
+  "id": "1nhlugf",
+  "link_flair_text": null,
+  "num_comments": 0,
+  "score": 3,
+  "selftext": "With the release of the updated exam SOA-C03 coming end of September, how are you guys studying for it? I believe they have added new material such as Kub/Containers. I have both CPP and SAA and used Adrian Cantril for the latter. Is his course or any other course for SysOps associate still relevant? If so do you guys know of any course that is being updated with the new content required? \n\nDon\u2019t post on Reddit and not too familiar with it so if I have broken any rules or repeat post then sorry! ",
+  "title": "SysOps > CloudOps SOA-C03"
+ },
+ {
+  "author": "EspanholCarioca",
+  "created_utc": 1757628887,
+  "id": "1nem97g",
+  "link_flair_text": null,
+  "num_comments": 9,
+  "score": 2,
+  "selftext": "Hey everyone,\n\nI\u2019m planning to take the **AWS Certified CloudOps Engineer - Associate certification (SOA-C03)** exam and I\u2019m trying to figure out the best way to train for it. I asked in Cantrill\u2019s community but haven\u2019t had much luck getting an answer yet.\n\nFor those of you who have recently passed or are currently preparing, what resources did you find the most helpful?\n\n* Any specific courses (Cantrill, Stephane Maarek, Neal Davis, etc.) that cover SOA-C03 well?\n* How useful are the AWS official practice exams for this version?\n* Any tips on hands-on labs or practice tests that focus on the new exam domains?\n\nThanks in advance for pointing me in the right direction!",
+  "title": "Training resources for SOA-C03?"
+ },
+ {
+  "author": "madrasi2021",
+  "created_utc": 1757450194,
+  "id": "1ncudf1",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 8,
+  "score": 9,
+  "selftext": "## List of recommended resources for AWS Certified CloudOps Engineer - Associate exam\n\nLast Updated : 9-Sep-25\n\nAWS Certified SysOps Administrator Associate exam has been versioned up from SOA-C02 to SOA-C03 and in that process the name has been updated to AWS Certified CloudOps Engineer - Associate. \n\nThe last day to take the AWS Certified SysOps Administrator \u2013 Associate (SOA-C02) will be September 29, 2025\n\n[AWS blog with details about all the changes](https://aws.amazon.com/blogs/training-and-certification/exam-update-and-new-name-for-operations-certification/)\n\nI created an [AI Generated Summary of differences between the old and new exam](https://www.reddit.com/r/AWSCertifications/comments/1nctchu/sysops_soac02_vs_cloudops_soac03_ai_generated/) but do note this is not yet validated fully for accuracy. \n\n# Usual advise \n\nMy usual resources guide recommend \n* 1 good video course (from any of Stephane Maarek, Adrian Cantrill, Neil Davis, Andrew Brown)\n* Do one decent set of practice exams from one provider (usually all of above folks plus my favourite Tutorialsdojo) \n* Take and Pass exam!\n\n## Important NOTE! In this case none of the third party course / exam providers seem to have updated their courses to cover all the differences (yet). So we may have to look for additional resources while we wait for updates. Only AWS's own skillbuilder has the latest SOA-C03 related material \n\n\n# Exam Details\n\nThe exam code is SOA-C03\n\n[AWS Certification page with all the details](https://aws.amazon.com/certification/certified-cloudops-engineer-associate/)\n\n# List of Resources \n\n# 0. Exam Guide\n\nAlways read the [Exam Guide](https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/certification/approved/pdfs/docs-cloudops-associate/AWS-Certified-CloudOps-Engineer-Associate_Exam-Guide.pdf)  as it tells you whats in / out of scope (especially the appendix lists all important services)\n\n# 1. Video Courses\n\n**From AWS's own training service (Skillbuilder) :**\n\nThe new skillbuilder is a mix of free and subscription tier content and is the ONLY one updated so far for the exam (which is sort of obvious given AWS created these!).\n\nYou can click on \"Outline\" and see which parts of the courses are free and which one's are subscription tier. \n\n[AWS CloudOps Engineer Curriculum Overview](https://skillbuilder.aws/learn/6S13G6FCZA/aws-cloudops-engineer-curriculum-overview/U6HXMFG5R8) - Free 10 minute introduction to the curriculum. I suggest you start here. \n\n[Exam Prep Course](https://skillbuilder.aws/learning-plan/S427S3T7B5/exam-prep-plan-aws-certified-cloudops-engineer--associate-soac03--english/D46WYPBKRS) - this has a mix of \"Domain\" specific content which is free and other practice questions, simulearn etc which are paid for. You can scroll down all the way to see all the different domains it covers.  ExamPrep courses just show you what is in scope and the key areas you need to learn. This is a good outline than a deep dive into teaching the entire curriculum. \n\n[AWS CloudOps Engineer Learning Plan (includes labs)](https://skillbuilder.aws/learning-plan/BZJS8KQ916/aws-cloudops-engineer-learning-plan-includes-labs/8ZFKBMAMFH) - This is a subscription tier course that looks very comprehensive but I don't have access to say how good it is. The course timing says 85 hours (!!) but it has a lot of labs that are included. If you really want to take this, there is a [3 month 50% discount option till end of September](https://www.reddit.com/r/AWSCertifications/comments/1mhllri/aws_skillbuilder_subscription_discount/)\n\n# All the courses listed below are ALL based on the previous SOA-C02 exam guidelines. \n\nPlease keep these in mind and I will update the resource guide as the revisions come through. \n\nPlease also note that it is very common to see Udemy courses titles just be updated easily - you need to look at the author notes / change logs to see if they have really updated the course content to include the newly added areas. \n\n\n**YouTube based FREE video course**\n\nAndrew Brown is an AWS community hero who runs his own training site called [exampro.co](http://exampro.co) but offers most of the material for free on FreeCodeCamp's YouTube channel.\n\n[2024 refresh of the SOA course on FreeCodeCamp](https://youtu.be/QN574SUEP2I?si=A6TXTVK2js52jnCx)\n\nAndrew also has additional (free / paid) content on [his site](https://exampro.co) to check out.\n\nNote : Andrew has not yet updated any of his content for the new exam. \n\n\nAdrian Cantrill's courses :\n\nAdrian Cantrill is an independent content creator and has his own site from where you can obtain courses. His courses go above and beyond what the exam needs. The additional coverage means these courses are longer and not as cheap as other courses that cover just the exam material but if you are interested in deep dives, you can consider his courses. \n\nLink : [https://learn.cantrill.io/](https://learn.cantrill.io/)\n\nNote : Adrian doesn't seem to have updated any of his courses recently and specifically the course he has covers the older SOA-C02 exam. \n\nUdemy Courses :\n\nUdemy is a marketplace for courses created by independent authors.\n\nTwo of the well known authors are mentioned below but please note that Udemy's pricing model can be a bit weird. One day it may show 150 USD for a course and another day 15 USD. This price it high and discount it heavily model catches out most people - so NEVER pay more than USD 20 for anything on Udemy.\n\nJust wait for a day or so and prices may change. Opening Udemy in another incognito browser etc usually yields a different price or follow the authors on social media for codes that shrink the cost.\n\nStephane Maarek :\n\nGo via his site : [https://courses.datacumulus.com/](https://courses.datacumulus.com/) for links to his courses with the best available coupon at that time. Open links in \"Incognito / InPrivate\" or equivalent mode to see the best price.\n\nNote : Stephane has not yet updated any of his courses for the new exam. \n\n[Neil Davis / Digital Cloud Training SOA Course on Udemy](https://www.udemy.com/course/aws-certified-sysops-administrator-associate-training/)\n\nNote : Neil has not yet updated any of his courses for the new exam. \n\nEither one of these Udemy courses is sufficient. You still need to combine it with practice exams but you do not need more than 1 video course.\n\n**Other sites :**\n\nQA Learning (previously called Cloud Academy)\n\n[QA Learning SOA Course](https://platform.qa.com/learning-paths/aws-sysops-administrator-associate-soa-c02-certification-preparation-for-aws-2876/)\n\n\n# 2. Practice Exams\n\nNote : There are some people sharing YouTube videos where people go through practice questions and try to answer them - many of these are based on online dumps and while you may think the explanation is good - the source is tainted badly and I would suggest you ignore these unless the author is well known and its clear they did not base it on dumps.\n\nThe links below are either official or well regarded sources.\n\n[Official Practice Question Set: AWS Certified CloudOps Engineer - Associate (SOA-C03 - English)](https://skillbuilder.aws/learn/P9D6ZEQPZD/official-practice-question-set-aws-certified--cloudops-engineer--associate-soac03--english/GSPTRV2VHG) - \nAWS skillbuilder has one free official exam with just 20 free questions. Usually I don't recommend these but given its a new exam, try this one as its free anyway. \n\n\n[Official Pretest: AWS Certified CloudOps Engineer - Associate (SOA-C03 - English)](https://skillbuilder.aws/learn/MSQ77TVTZK/official-pretest-aws-certified--cloudops-engineer--associate-soac03--english/9UZZ6GYDKF) - This is the full test but is under the subscription tier. \n\n\n# All the resources below are still pointing to the old exam. \n\n[exampro.co](http://exampro.co)\n\nHas 1 free practice exam you can sign up to.\n\n[Paid Official Practice exams from Skillbuilder]()\n\n[Tutorialsdojo.com](http://Tutorialsdojo.com)\n\nHighly recommended independent resource for practice exam questions. I have passed many exams with \"TD\" as they get abbreviated here - they are also an AWS Authorized Training Partner lending more credibility.\n\nUdemy\n\nStephane Maarek : again go via his site : [https://courses.datacumulus.com/](https://courses.datacumulus.com/)\n\n[Neal Davis / Digital Cloud SOA practice exams](https://www.udemy.com/course/aws-certified-sysops-administrator-associate-aws-practice-exams/)\n\n# Not Recommended sites :\n\nSites that are sadly NOT recommended anymore - Avoid A Cloud Guru / Pluralsight as their courses are not considered the best anymore. They used to be leaders but somehow have fallen behind and their subscription model doesnt work in a world with cheap one time purchase courses. If you get free access to ACG via work - then definitely use it for the free labs / sandbox platform but don't rely too much on the course and their practice exams.\n\nIf you want a sandbox to experiment - then ACG offers one but so do Whizlabs and Tutorialsdojo.\n\n# FAQ\n\n1. Do I need ALL this material?\n\nUsually No. Just one of each is fine.  Example : 1 Udemy Course + tutorialsdojo.\nGiven courses and practice exams have not yet been updated - you may want to include the Skillbuilder courses in addition. \n\n2. Do I really need to do hands on work?\n\nYes - it is recommended that you get some hands on work at the Associate level for the CloudOps course but there are no Labs on the exam and hence you can get away with just learning the curriculum. \n\n3. Where can I find vouchers for the exam?\n\nPlease see [2025 discounts](https://www.reddit.com/r/AWSCertifications/comments/1hlhj0k/2025_aws_vouchers_exam_discounts_coupons_other/) post.\n\n\n4. Are there Hands On Labs as part of the exam.\n\nNot anymore. There used to be a labs section of this exam but due to various reasons it was removed and there is no indication if it would ever come back.  So - no hands on labs for the exam - only multiple choice style questions.\n\n5. Can I pass with just free resources as I cannot afford the resources?\n\nIts hard but possible. I recommend that you at least spend on decent practice exams.\n\n6. I skipped CCP / CLF - is that okay?\n\nYes - its okay to have skipped the foundational level - almost all the courses above teach you from scratch.\n\n7. Can someone who is new to IT do this exam?\n\nYes - Many people start from scratch and get to the Associate level. Just make sure you are investing the time required.\n\n8. Is it worth it?\n\nPlenty of threads on this subreddit covering this.  You have to make up your own mind if its worth it to you or not.\n\n9. Do I need to do coding / shell scripting etc?\n\nWhile there is no coding involved in the course - knowing how to use the AWS CLI / being able to do some basic scripting would be very helpful anyway.  You can also use free AI tools / assistants to help you with pieces you struggle with. CloudOps people are expected to know their way around the command line and be able to get involved in hands on work.\n\n10. Can I use ChatGPT / Amazon Q etc to learn?\n\nMany of these Generative AI tools can still give you incorrect answers. So do not rely on them fully. If it helps you to quickly get the concept, use them but make sure to double check the results against official docs.\n\n11. Are there books to learn from instead of videos?\n\nBooks get out of date too quickly and I do not recommend learning from them. However there is an official Sybex Guide to the exam and some ebooks from other sources but none are recommended.\n\n12. Can I buy Tutorialsdojo via Udemy?\n\nWhile you can get Tutorialdojo courses from Udemy, we recommend you go directly as their website has a review mode to review question by question rather than take full exams. Other differences are also covered on their [FAQ](https://portal.tutorialsdojo.com/faqs/) (expand the question on different exam modes to see a table)\n\n13. Does passing SysOps renew the Cloud Practitioner Exam?\n\nYes. Passing ANY associate level exam renews the Cloud Practitioner Exam.\n\n14. Does passing DevOps Professional exam renew the SOA exam?\n\nYes. Passing the DevOps Professional exam renews any **unexpired** SysOps certificate and this is the recommended route if you are already certified. Expired certs do not get renewed by a higher certificate. If you want the CloudOps certificate you need to take the new exam though. \n\nGood Luck folks!",
+  "title": "AWS Certified CloudOps Engineer - Associate (SOA-C03) - Resources"
+ },
+ {
+  "author": "madrasi2021",
+  "created_utc": 1757447928,
+  "id": "1nctchu",
+  "link_flair_text": "AWS Certified CloudOps Engineer - Associate",
+  "num_comments": 2,
+  "score": 7,
+  "selftext": "**Context :** AWS Certified SysOps Administrator - Associate exam (Exam Code SOA-C02) has been versioned up and is now called AWS Certified CloudOps Engineer - Associate (Exam Code SOA-C03).\n\nThe exam guide for SOA-C03 just got published today and I uploaded both the SOA-C02 and this new SOA-C03 exam guide into one of the AI tools and got it to do a comparison and give me a table of differences. \n\nI will go through the individual changes cited and validate this but its just a copy/pasta for now - so use it for what its worth.\n\n# AI Generated Summary of Key Changes: SOA-C02 vs. SOA-C03\n\nThe transition from SOA-C02 to SOA-C03 reflects a significant evolution in the role of an AWS operations professional. The new AWS Certified CloudOps Engineer - Associate certification places a greater emphasis on modern practices like **containerization**, **Infrastructure as Code (IaC)**, and **event-driven automation**.\n\nKey updates include the consolidation of six domains into five, with \"Cost and Performance Optimization\" from SOA-C02 being integrated into a broader \"Monitoring, Logging, Analysis, Remediation, and Performance Optimization\" domain in SOA-C03. The recommended knowledge for candidates has been expanded to explicitly include familiarity with scripting, containers, and CI/CD concepts.\n\nSeveral new services have been added to the scope, most notably container services like **Amazon ECR** and **Amazon EKS**, and IaC tools like the **AWS CDK**. Conversely, some services have been removed, and the controversial exam labs present in the original SOA-C02 have been temporarily removed.\n\n# Detailed Comparison Table\n\n|Category|SOA-C02 (SysOps Administrator)|SOA-C03 (CloudOps Engineer)|Change|\n|:-|:-|:-|:-|\n|**Exam Name & Focus**|Intended for system administrators in a cloud operations role.|Intended for CloudOps engineers.|Updated|\n|**Exam Format**|Originally included multiple-choice questions and exam labs. Labs were temporarily removed as of March 28, 2023.|Consists of multiple-choice and multiple-response questions only.|Updated|\n|**Exam Domains**|Six domains: Monitoring, Logging, and Remediation (20%); Reliability and Business Continuity (16%); Deployment, Provisioning, and Automation (18%); Security and Compliance (16%); Networking and Content Delivery (18%); Cost and Performance Optimization (12%).|Five domains: Monitoring, Logging, Analysis, Remediation, and Performance Optimization (22%); Reliability and Business Continuity (22%); Deployment, Provisioning, and Automation (22%); Security and Compliance (16%); Networking and Content Delivery (18%).|Updated|\n|**Candidate Knowledge**|Recommended experience as a system administrator.|Recommended familiarity with at least one scripting language, containerization basics, and CI/CD concepts.|Updated|\n|**Monitoring & Logging**|Tasked with collecting logs using the CloudWatch agent.|Skills expanded to include collecting metrics and logs from Amazon ECS and EKS clusters.|Updated|\n|**Deployment & Provisioning**|Focused on creating and managing resources with AWS CloudFormation.|Adds the AWS Cloud Development Kit (AWS CDK) for creating and managing resource stacks. Also adds using third-party tools like Terraform and Git.|Added|\n|**Networking & Content Delivery**|Included configuring S3 static website hosting.|Configuration of S3 static website hosting is no longer in scope. Adds analysis of CloudWatch network monitoring services.|Removed/Added|\n|**Security & Compliance**|Tasked with validating region/service selections based on compliance.|Content was added to specifically \"Enforce compliance requirements (for example, Region and service selections)\".|Updated|\n|**In-Scope: Analytics**|Amazon OpenSearch Service.|Adds Amazon Athena and Amazon Data Firehose.|Added|\n|**In-Scope: Application Integration**|Amazon EventBridge, SNS, SQS.|Adds AWS Step Functions.|Added|\n|**In-Scope: Containers**|Container services like Amazon ECR and ECS were explicitly out-of-scope.|Amazon ECR, ECS, and EKS are now in scope.|Added|\n|**In-Scope: Management & Governance**|Included a list of core management tools.|Adds AWS CDK, Amazon Managed Grafana, AWS Managed Service for Prometheus, and VPC IP Address Manager (IPAM).|Added|\n|**Out-of-Scope: Migration & Transfer**|AWS Schema Conversion Tool (AWS SCT) was out-of-scope.|Adds AWS Application Discovery Service, AWS Application Migration Service, AWS Migration Hub, and AWS Transfer Family to the out-of-scope list.|Added|",
+  "title": "SysOps SOA-C02  vs CloudOps SOA-C03 (AI Generated Summary)"
+ },
+ {
+  "author": "Few-Engineering-4135",
+  "created_utc": 1757316358,
+  "id": "1nbh9gm",
+  "link_flair_text": "AWS Certified SysOps Associate",
+  "num_comments": 2,
+  "score": 3,
+  "selftext": "Tomorrow the AWS SysOps Administrator - Associate (SOA-C02) officially changes to the new CloudOps Engineer - Associate (SOA-C03).\n\nIf you\u2019ve been prepping for **SysOps**, now\u2019s the time to book your exam before the switch. After that, it\u2019s all **CloudOps** going forward. \n\n* **Last day to take SysOps (SOA-C02):** Sept 29, 2025\n* **Registration for CloudOps (SOA-C03):** Opens Sept 9, 2025\n* **What\u2019s new?** Containers in scope, more on multi-account/Region architectures, automation, and IaC.\n\nFrom tomorrow onwards, it\u2019s **CloudOps** with containers, multi-account/multi-Region, and more automation in scope. Hurry up and schedule if you\u2019re aiming for the old exam! ",
+  "title": "AWS SysOps Exam Update- Remainder and Heads up everyone!"
+ },
+ {
+  "author": "Civil_Actuator8943",
+  "created_utc": 1757070727,
+  "id": "1n92dc0",
+  "link_flair_text": null,
+  "num_comments": 5,
+  "score": 27,
+  "selftext": "From September 9 it is. \n\n* September 29, 2025:\u00a0Last day to take AWS Certified SysOps Administrator - Associate (SOA-C02) exam\n* September 30, 2025:\u00a0First day to take AWS Certified CloudOps Engineer - Associate (SOA-C03) exam\n\nThe exam itself isn\u2019t changing much right now \u2014 it\u2019s more of a rebrand to align with \u201cCloudOps\u201d terminology. But if you\u2019re scheduling or updating your resume, keep the new name in mind.\n\n**Source**: [https://aws.amazon.com/certification/coming-soon/](https://aws.amazon.com/certification/coming-soon/)\n\nAnyone else feel like AWS cert names keep getting more confusing?",
+  "title": "\"AWS Certified SysOps Administrator - Associate\" going to be renamed as \"AWS Certified CloudOps Engineer - Associate\""
+ },
+ {
+  "author": "Maximum_Freedom_7093",
+  "created_utc": 1756810127,
+  "id": "1n6g7jt",
+  "link_flair_text": null,
+  "num_comments": 1,
+  "score": 7,
+  "selftext": "I saw that the **AWS Certified SysOps Administrator \u2013 Associate (SOA-C02)** is being renamed to **AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03)**.\n\nDoes anyone know if this is just a name change, or will the exam questions and content be updated as well?   Change is scheduled on 9th Sep   \nAny insights would be appreciated!",
+  "title": "AWS Certified CloudOps Engineer - Associate (SOA-C03) \u2013 new name of exam"
+ },
+ {
+  "author": "Pacific_Blue",
+  "created_utc": 1756750526,
+  "id": "1n5w9pj",
+  "link_flair_text": null,
+  "num_comments": 7,
+  "score": 8,
+  "selftext": "Hello,\n\nI passed SAA and DVA earlier this year and now I am preparing to take the SysOps exam soon. I have almost finished Stephane's course on Udemy and the topics covered don't seem that different from SAA. \n\nI always hear people saying that SOA is the hardest of all the associate level exams, but so far it doesn't really seem so? By contrast, DVA covered in detail tons of topics that are barely mentioned in SAA (X-ray, EB, API Gateway, CI/CD tools, etc, etc), but SOA seems to have a ton of overlap with SAA so far, except that less services are covered.\n\nI haven't started TD exams yet though, that might change my impression.\n\nSo is it really as difficult as they say? Any tips for the exam?\n\nThank you!",
+  "title": "Is SOA-C02 really that hard?"
+ },
+ {
+  "author": "independant_786",
+  "created_utc": 1756738158,
+  "id": "1n5qqb5",
+  "link_flair_text": "AWS Certified SysOps Associate",
+  "num_comments": 9,
+  "score": 6,
+  "selftext": "Background - 4+ years AWS employee working in a Semi-Tech Role. Did SAA 4 years ago. I have to do another Associate cert and chose the next easiest non-tech cert, SysOps.  \n  \nQuestion - Hello all, I have booked the SysOps exam on its final day of 9/29. I am currently doing Udemy SM and have bought TD for testing. I have exactly 18 days of testing. My question to you is,   \n1/ How would you plan your testing strategy if you were me?  \n2/ Which top topics to focus for the exam? \n\nThanks so much!",
+  "title": "SysOps Exam on its final day of existence - 9/29 - Testing Strategy Question"
+ },
+ {
+  "author": "LongjumpingLet6149",
+  "created_utc": 1756284682,
+  "id": "1n1brrg",
+  "link_flair_text": null,
+  "num_comments": 4,
+  "score": 3,
+  "selftext": "Dear members, I am looking forward to preparing for the **SOA-C02** exam. I understand that the last date to take the exam is September 29th. I wanted to ask the folks who have already passed the exam, does this exam also include hands-on lab? Official documentation says multiple-choice questions, but GPT still insists \"\u2705 Current state (SOA-C02, as of 2025):\n\n* The **SOA-C02 exam does include labs**.\n* Format is **65 questions (multiple choice/multiple response) + 1\u20133 hands-on labs**.\n* Labs are interactive \u2014 you actually log into a sandboxed AWS console/CLI and perform tasks.\"\n\nI read the official guide, which states, \"NOTE: As of March 28, 2023, the AWS Certified SysOps Administrator -Associate exam will not include exam labs until further notice. This removal of exam labs is temporary while we evaluate the exam labs and make improvements to provide an optimal candidate experience. With this change, the exam will consist of 50 scored and 15 unscored multiple-choice questions and multiple-response questions, with an exam time of 130 minutes\"\n\nAm a bit confused if I should also be practising time management for these labs as well. \n\nAlso, if someone is on the same boat to clear SOA-C02, should we directly jump to SOA-C03? I am unsure, as the practice questions might not have the updated content regarding containers. \n\nTIA",
+  "title": "SOA-C02"
+ },
+ {
+  "author": "bobbingtons",
+  "created_utc": 1754996274,
+  "id": "1mo5ja2",
+  "link_flair_text": null,
+  "num_comments": 11,
+  "score": 4,
+  "selftext": "I completed my Cloud Practitioner and passed some time ago and now I'm training for the Sys Ops exam....and I'm finding it difficult. I'm not sure what's wrong, but it's just not sinking in. Maybe it's because it's really broad as a topic/topics; there's so much to think about. \n\nWhilst I have access to Control Tower at work I don't work with AWS at all. I don't even cover networking in my current Infrastructure role. Maybe this is part of the problem, I dunno. But I'm feeling very stupid when I am practising with tests.\n\nI've followed Neal Davis' training for both CP and this course but I feel overwhelmed. I'm not doubting Neal as a trainer at all, but I found his style too dry. Equally, I could be just trying to find something to \"blame\" when the problem is clearly me. \n\nGenerally, I've never been good with academia; the CP exam was my first pass in over 30 years (I'm 54, btw). I'm close to buying test exams from SkillCertPro in the hope that I can learn more via another route, but my confidence is taking a battering. Do you have any advice for an ol' dog trying to learn new tricks?",
+  "title": "Sys Ops - It's not sinking in"
+ },
+ {
+  "author": "Original-Dare4579",
+  "created_utc": 1754897828,
+  "id": "1mn6o3a",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 2,
+  "selftext": "Hi all,\n\nWhen passing an AWS sysops exam should you be able to see pass/fail screen at the end of the exam?\n\nI know that in the old format when sysops use to have labs ou have to wait to receive the detailled score.but now the exam does\u2019t have any labs.\n\nAnd the most confusing part is I see people saying they have received the pass fail notification immediately on the test screen and there are people that didn't.\n\nSo any experiences to share here?\n",
+  "title": "Aws sysops exam results"
+ },
+ {
+  "author": "Pacific_Blue",
+  "created_utc": 1753972588,
+  "id": "1me3a4c",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 3,
+  "selftext": "Hello!\n\nI just learnt about the changes to the SysOps Admin certification (from SOA-C02 to SOA-C03). I already purchased all the training material for C02 but I haven't started yet, so I'm thinking about rushing to take the exam before the deadline (Sept 29th).\n\nI already have SAA-C03 and I'm going to take DVA-C02 next week, which would leave me 5 weeks to prepare for SOA-C02. Is it doable? Is SOA-C02 considerably harder than other associate exams? Or should I just buy all the training material for the new exam and take things slowly?\n\nI have s full time job and I'm a mum of 2 very young kids so not much free time to study \ud83d\ude05 Thanks!",
+  "title": "AWS SysOps Admin in 6 weeks?"
+ },
+ {
+  "author": "Altruistic-Edge-3409",
+  "created_utc": 1753949446,
+  "id": "1mdvs1i",
+  "link_flair_text": "AWS Certified SysOps Associate",
+  "num_comments": 1,
+  "score": 3,
+  "selftext": "Saw a few folks getting confused, so just clarifying:\n\n\u2705 AWS Certified SysOps Administrator \u2013 Associate (SOA-C02) is being updated and renamed to\nAWS Certified CloudOps Engineer \u2013 Associate.\nThe new version will be open for registration starting September 9, 2025.\n\n\u274c This does not mean the AWS Certified Solutions Architect \u2013 Associate (SAA-C03) is getting retired.\nThere\u2019s been no official confirmation or announcement about SAA-C03 changing.\n\nHope this clears things up. Happy learning \n\nSource: AWS official page\n",
+  "title": "AWS SysOps (SOA-C02) is being renamed, NOT SAA-C03 (Solutions Architect Associate)"
+ },
+ {
+  "author": "New-Potential-7916",
+  "created_utc": 1753478910,
+  "id": "1m9bh2b",
+  "link_flair_text": null,
+  "num_comments": 8,
+  "score": 37,
+  "selftext": "Passed SOA-C02 today on my first time taking the exam.  \nI've been studying for about 4 weeks, but I work with AWS on a daily basis and have done for the last few years, just never was concerned about getting certified previously.\n\nThis is my first exam after Cloud Practitioner and I found it considerably tougher.  \nI work for an AWS partner, so had access to the Partner Training courses which were invaluable. over the last few days I wanted to take as many mock exams as possible. I initially purchased Skill Cert Pro but as soon as I had access to the platform I regretted the decision with the poor spelling and grammar of the questions I opted to make use of their refund policy (still waiting lol). I then instead bought a practice exam on TutorialsDojo. That did have it's own issues with the website glitching and ruining my Timed practice sessions on more than one occasion, but the sample of questions was good enough to give me a feel for the test.\n\nI took the exam this morning around 9am BST and received my pass certificate about 12 hours later.  \nOn to SAA-C03 next!",
+  "title": "Passed: SOA-C02"
+ },
+ {
+  "author": "mrbiggbrain",
+  "created_utc": 1753184005,
+  "id": "1m6bnnx",
+  "link_flair_text": null,
+  "num_comments": 5,
+  "score": 18,
+  "selftext": "This one felt like a really tough one and I really thought I failed it walking out. \n\nI used acloud, Cantrill, TD, Sybex Study Guide, Whitepapers + Youtube. Currently hold a SAA. \n\nBest hint I can give is to really focus on common solution patterns in your studies and understand what products can't do. Lots of questions where you are mixing products to solve a more complex solution, or have to eliminate options because a product does not support a pattern required. \n\nIt really was a mix between \"Duh, know the product\" and those complex scenarios. ",
+  "title": "Passed SOA-C02!"
+ },
+ {
+  "author": "Revolutionary-Ad6639",
+  "created_utc": 1752945562,
+  "id": "1m41ny6",
+  "link_flair_text": null,
+  "num_comments": 15,
+  "score": 10,
+  "selftext": "Hi, i'm planning on taking the SysOps Admin exam in about 2 weeks from now. I already have the Solutions Architect and Certified Developer. I took the Udemy course from Stephane Maarek, just got his practice exams (4 practice exams) and the tutorial dojo practice exams (5 practice exams). For those that passed this, would you say these two sets are enough to pass? Thanks",
+  "title": "AWS SysOps Admin - Is TutorialDojo practice exams enough to prep for exam"
+ },
+ {
+  "author": "meriiilu7",
+  "created_utc": 1752683846,
+  "id": "1m1hgid",
+  "link_flair_text": null,
+  "num_comments": 1,
+  "score": 10,
+  "selftext": "AWS Renamed AWS Certified SysOps Administrator \u2013 Associate (SOA-C02) to AWS Certified CloudOps Engineer \u2013 Associate (SOA-C03)\n\nExam retirement notice: The last day to take the AWS Certified SysOps Administrator - Associate exam (SOA-C02) is September 29, 2025. Registration for the updated version of the exam (SOA-C03) opens on September 9, 2025, under a new name: AWS Certified CloudOps Engineer - Associate.\n\nMore info here:\n\nhttps://aws.amazon.com/blogs/training-and-certification/exam-update-and-new-name-for-operations-certification/\n\n",
+  "title": "SOA-C03 AWS Certified CloudOps Engineer \u2013 Associate"
+ },
+ {
+  "author": "Negative-Ad-7848",
+  "created_utc": 1751894424,
+  "id": "1lttzst",
+  "link_flair_text": null,
+  "num_comments": 0,
+  "score": 1,
+  "selftext": "I was preparing for the AWS SysOps exam using Stephen Marek\u2019s course and also took his practice tests (the one with 4 full-length exams). I was consistently scoring around 60\u201370%, so I honestly didn\u2019t think I would pass. I felt really demotivated. But to my surprise\u2014I passed the actual exam! Just wanted to share this to encourage anyone who's feeling low during prep. Don\u2019t give up!",
+  "title": "Pass AWS sysops admin associate!!"
+ },
+ {
+  "author": "RefuseMany8067",
+  "created_utc": 1750927276,
+  "id": "1lkv002",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 2,
+  "selftext": "So I already have Cloud Practitioner and Solutions Architect cert I got these certifications about a year ago and I have also earnt 2 badges through AWS Academy courses which were associated with 2 cloud paper at my College.  \n  \nI was given a 100% off voucher from my instructor and booked the SOA-C02 exam for the 18th July as a birthday present for myself (I did last year with the SAA).  \nI'm available full-time over the next 3 weeks to study and earn this certification.\n\n  \n\\- I'm starting the Stephane Mareek course, 1.25x speed (he talks slow)\n\n\\- Tutorial Dojo practice exams after or during (towards the later half of the course when getting bored during mareek lectures)\n\n  \nWhat else can anyone recommend to help me get this in the bag?  I dont think the style of listening/watching mareek and taking notes really works for my learning style I start disassociating and my brain does not want to consume the content lol.  \nI really like taking the practice exams in Tutorial Dojo in review mode what other material do you guys use that helps with your attention more??\n\n  \nAs far as certs go my goal is to also earn DVA and around Christmas and then I'll be graduating that next sem so like \\~6 months later so not sure if I'll do another one but I bought the Mareek/Frank Kane course for Machine Learning Engineer cert while it was on sale-tbh this course seems a bit more attention capturing just bc of the topic I guess and also because of the dynamic switch by having both instructors\n\n",
+  "title": "~3 Weeks for SOA-C02"
+ },
+ {
+  "author": "dave-gonzo",
+  "created_utc": 1749498929,
+  "id": "1l7eoq6",
+  "link_flair_text": null,
+  "num_comments": 13,
+  "score": 37,
+  "selftext": "Got the SAA about 5 weeks ago with a much higher score. Passed last night. Not the score I hoped for at all but a pass is a pass. Looking up a couple of the questions afterwards I immediately knew of 3 I should not have changed my answer on. Simple stuff like CNAME vs Alias in Route53, what stuff is default replicated in S3. Pretty sure brain fry led to the issue. \n\nAlso had my laptop attempt to update Teams mid exam (yes I even have an exam profile for these so this doesn't happen and Teams was closed). Kicked me out of my exam with 13 questions left. Thankfully tech support worked with me to get it closed, re-did the exam checks and got back in. Unthankfully they let the time continue to run on the exam during that time. Incredibly stressful experience to say the least. \n\nUsed the combo of Stephane and Dojo. I did one of Stephanes test got 69% first time through studied wrong answers then next day retook and got 100%. Took a Dojo exam and got 70% then took another and got 67%. Studied wrong stuff and took again got 96%. I should have taken more practice exams. Think then the CNAME/Alias stuff would have stuck better. Also been doing nothing but this for months in preparation for WGU credit transfer. Like I said a pass is a pass. On to developer associate next!!!",
+  "title": "Passed Sysops Administrator"
+ },
+ {
+  "author": "SocietyKey7373",
+  "created_utc": 1748922439,
+  "id": "1l2275e",
+  "link_flair_text": null,
+  "num_comments": 3,
+  "score": 10,
+  "selftext": "I was slightly paranoid going into the exam but not as bad as I felt for SAA. I felt better immediately after and actually did better than I did with SAA, but ended up pulling a 790 just 2 weeks after getting SAA. Im studying for DVA and SAP and will now have room to add DOP or one of the specialties into the grinding rotation.\n\nI also love the free 50% off voucher you get with every pass. Grinding these certs feels so much better than grinding for interviews just to get rejected at the offer stage.\n\nAlso, I noticed that SAA and SOA both popped around the same time of day as well. I am guessing that AWS batches the processing of the certs.",
+  "title": "Cleared SysOps today!"
+ }
+]

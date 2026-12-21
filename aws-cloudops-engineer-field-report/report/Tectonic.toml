@@ -1,0 +1,8 @@
+[doc]
+name = "report"
+bundle = "https://data1b.fullyjustified.net/tlextras-2022.0r0.tar"
+
+[[output]]
+name = "report"
+type = "pdf"
+inputs = ["index.tex"]

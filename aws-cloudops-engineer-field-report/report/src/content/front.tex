@@ -1,0 +1,104 @@
+\FieldReportCover{%
+ eyebrow={AWS CERTIFIED CLOUDOPS ENGINEER -- ASSOCIATE},%
+ meta={FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ titleone={SOA-C03},%
+ titletwo={Field Report},%
+ subtitle={What test-takers report about the SOA-C03 exam.},%
+ metricone={8,954},%
+ metriconelabel={POSTS CRAWLED},%
+ metrictwo={72},%
+ metrictwolabel={DETAILED REPORTS},%
+ metricthree={5},%
+ metricthreelabel={PUBLISHED SCORES},%
+ tagonelabel={EVIDENCE},%
+ tagtwolabel={RESOURCES},%
+ tagthreelabel={TIMING},%
+ tagfourlabel={STUDY PLAN},%
+ companion={Companion data: 8,954 posts \textperiodcentered\ 72 reports \textperiodcentered\ 612 comments \textperiodcentered\ 5 scores.},%
+ footereyebrow={SOA-C03 \textperiodcentered\ FIELD REPORT \textperiodcentered\ DECEMBER 2026},%
+ footertitle={SOA-C03 Field Report},%
+ footersub={Evidence from r/AWSCertifications \textperiodcentered\ June 2025 -- December 2026},%
+ footermeta={72 REPORTS \textperiodcentered\ 5 SCORES},%
+ footerlineone={Independent study material.},%
+ footerlinetwo={Not an official Amazon Web Services publication.}%
+}
+\clearpage
+\markboth{Contents}{Contents}
+\tableofcontents
+\clearpage
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+\markboth{Executive summary}{Executive summary}
+
+\begin{recentupdates}
+\textbf{Recent window (1--17 December 2026).}
+The shared crawl added 206 raw posts for 1--17 December; none met the SOA-C03 selection filters. The selected SOA sample runs from 3 June 2025 to 30 November 2026. This is the first SOA-C03 edition; there is no earlier SOA edition in this project to compare.
+
+\textbf{Exam rename.} SOA-C02 (AWS Certified SysOps Administrator -- Associate) had its last exam day on 29 September 2025. SOA-C03 (AWS Certified CloudOps Engineer -- Associate) had its first exam day on 30 September 2025. Because the crawl starts on 1 June 2025, 26 selected reports predate the new exam; 46 are post-October 2025.
+\end{recentupdates}
+
+\begin{enumerate}
+\item \textbf{The evidence base is 72 reports.} A shared crawl of 8,954 posts produced 189 SOA/SysOps/CloudOps title matches. After 29 other-certificate title exclusions, 19 manual exclusions and 69 short or removed bodies, 72 substantial reports remained; no selected post failed the engagement floor. 70 threads have comments: 612 after AutoModerator removal.
+\item \textbf{The sample mixes two exam generations.} 26 selected reports predate 1 October 2025 and discuss the retired SOA-C02 or SysOps exam; 46 post-date it and discuss SOA-C03. 54 threads mention C03, 45 mention C02 or SysOps and 29 mention both. Legacy evidence is labelled throughout.
+\item \textbf{The score sample is tiny.} Only 5 selected posts state a scaled score: 655, 790, 844, 854 and 877. The median is 844, the mean is 804, the minimum is 655 and the maximum is 877. Four are at or above the 720 pass mark and one is below it. Treat this as five anecdotes, not a distribution.
+\item \textbf{Title outcomes lean pass, but most titles are neutral.} 23 titles claim a pass, 3 claim a fail and 46 make neither claim. This is self-selected and not a pass rate.
+\item \textbf{There are no labs.} SOA-C03 is 65 questions (50 scored and 15 unscored) in 130 minutes, with a pass mark of 720/1000, a \$150 fee, a 30-minute ESL extension, no labs, and five domains weighted 22/22/22/16/18. 27 reports mention the no-labs format.
+\item \textbf{Study windows cluster at the short end.} 19 reports mention two weeks or less, 7 mention three to six weeks, 6 mention two to three months and 6 mention four months or more.
+\item \textbf{The core stack is practice exams, Maarek and Tutorials Dojo.} Practice exams appear in 51 of 72 reports, Tutorials Dojo in 44, Maarek in 41 and hands-on study labs or own projects in 29. 29 reports mention both Tutorials Dojo and Maarek. Study labs are preparation, not exam tasks.
+\item \textbf{The question mix is operations-heavy.} CloudWatch metrics and alarms lead with 16 reports, then EC2/ASG/EBS performance (14), containers (13), CloudFormation (11), IAM/Organizations (11), VPC (11), S3 (9) and EventBridge/SNS/SQS (8).
+\item \textbf{The reported style is scenario and troubleshooting work.} Recall posts describe configuration choices, metrics, automation and enterprise wording. 6 reports mention long questions, 6 mention flagging or review, 6 mention time discipline and 3 mention running out of time.
+\item \textbf{Invalidation is not observed here.} No selected SOA thread reports score invalidation, data forensics or an appeal. One thread carries an anti-dump warning. Result delays appear in 15 reports; 3 mention online proctoring and 1 mentions a test centre.
+\item \textbf{A 30-day plan fits the reports.} Section~\ref{sec:plan} turns the evidence into four weeks of work, decision triggers and an exam-day checklist.
+\end{enumerate}
+
+\clearpage
+\section*{How to read this report}
+\addcontentsline{toc}{section}{How to read this report}
+\markboth{How to read this report}{How to read this report}
+
+This report answers two questions. What should you expect on the SOA-C03 exam? What should you do in the month before you take it?
+
+The evidence is public text from people who took the exam. It is not vendor marketing. Every count in this report comes from \texttt{data/summary.json}; the scripts that build it are in \texttt{scripts/}.
+
+\subsection*{Data}
+
+A script collected posts from r/AWSCertifications through the Arctic Shift archive API. It then kept only posts that name the exam. Table~\ref{tab:data} shows the sample. The counts come from word matching, so read them as approximate.
+
+\begin{manualtable}[caption={Sample and filters},label=tab:data]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Count\\\midrule
+Posts crawled (1 June 2025 -- 17 December 2026) & 8{,}954\\
+Title matches for SOA, SysOps or CloudOps & 189\\
+... after excluding 29 other-certificate-first titles & 160\\
+... after 19 manual exclusions (career, recert, admin, duplicate, not-SOA) & 141\\
+... with a body of 300+ characters (69 removed or short) & 72\\
+... kept for analysis (no engagement floor applied) & 72\\
+Comment threads read & 70\\
+Comments read after AutoModerator removal & 612\\
+Posts with a numeric SOA-C03 or SOA-C02 score & 5\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{notebox}
+Two limits matter more here than in a larger sample. First, the sample is self-selected: people who pass write more often than people who fail. Second, only 5 people report a scaled score, so the score figures describe five posts. The 72 reports are useful for themes and study habits; the 5 scores are not a pass-rate estimate.
+\end{notebox}
+
+\subsection*{Exam generations}
+
+A thread posted before 1 October 2025 is treated as legacy SOA-C02/SysOps evidence. It can still help with study habits and durable topics, but its domain weights and exam name may be outdated. A thread posted on or after 1 October 2025 is treated as SOA-C03 evidence. Table~\ref{tab:generations} records the split from \texttt{summary.json}.
+
+\begin{manualtable}[caption={Selected posts by exam generation and mentions},label=tab:generations]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Item & Threads or posts\\\midrule
+Selected posts before 1 October 2025 (legacy SOA-C02/SysOps) & 26\\
+Selected posts on or after 1 October 2025 (SOA-C03) & 46\\
+Threads mentioning C03 & 54\\
+Threads mentioning C02 or SysOps & 45\\
+Threads mentioning both & 29\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}

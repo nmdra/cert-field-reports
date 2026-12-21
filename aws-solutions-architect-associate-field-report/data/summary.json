@@ -1,0 +1,1482 @@
+{
+ "report_date": "2026-12-18",
+ "date_start": "2025-06-01",
+ "date_end": "2026-12-17",
+ "posts_crawled": 8954,
+ "posts_title_match": 2275,
+ "posts_title_excluded": 111,
+ "posts_title_kept": 2164,
+ "posts_body_300": 1325,
+ "posts": 680,
+ "exam_facts": {
+  "questions": 65,
+  "minutes": 130,
+  "pass_mark": 720,
+  "esl_extra_minutes": 30,
+  "max_score": 1000
+ },
+ "threads_with_comments": 180,
+ "comments": 6468,
+ "resources_docs": {
+  "Practice exams (generic)": 478,
+  "Tutorials Dojo / TD": 447,
+  "Stephane Maarek (Udemy)": 414,
+  "Hands-on labs / own projects": 220,
+  "AI assistant": 165,
+  "Whitepapers / docs / FAQs": 95,
+  "Books / study guides": 95,
+  "AWS Skill Builder / official": 74,
+  "freeCodeCamp / YouTube": 62,
+  "Adrian Cantrill": 60,
+  "Anki / flashcards": 59,
+  "Neal Davis": 32,
+  "Whizlabs / other platforms": 31
+ },
+ "resources_mentions": {
+  "Tutorials Dojo / TD": 1768,
+  "Practice exams (generic)": 1670,
+  "Stephane Maarek (Udemy)": 1131,
+  "Hands-on labs / own projects": 552,
+  "AI assistant": 378,
+  "Whitepapers / docs / FAQs": 174,
+  "Books / study guides": 153,
+  "Anki / flashcards": 148,
+  "Adrian Cantrill": 132,
+  "AWS Skill Builder / official": 124,
+  "freeCodeCamp / YouTube": 104,
+  "Whizlabs / other platforms": 47,
+  "Neal Davis": 42
+ },
+ "topics_docs": {
+  "S3": 136,
+  "Cost / pricing": 114,
+  "VPC / networking": 110,
+  "EC2 / ASG / EBS": 108,
+  "Lambda / serverless": 88,
+  "RDS / Aurora": 81,
+  "IAM / policies": 75,
+  "SQS / SNS / EventBridge": 65,
+  "Route 53 / CloudFront": 65,
+  "ECS / EKS / Fargate": 53,
+  "Storage Gateway / EFS / FSx": 47,
+  "DR / backup": 39,
+  "Security services": 34,
+  "Monitoring / logging": 32,
+  "Hybrid / DX / VPN / TGW": 29,
+  "Analytics / Glue / Athena": 27,
+  "Organizations / SCP": 21,
+  "KMS / encryption": 20,
+  "ML / AI services": 19,
+  "Migration / DMS / Snowball": 18
+ },
+ "topics_mentions": {
+  "VPC / networking": 239,
+  "S3": 237,
+  "EC2 / ASG / EBS": 216,
+  "Cost / pricing": 183,
+  "RDS / Aurora": 175,
+  "Lambda / serverless": 142,
+  "SQS / SNS / EventBridge": 142,
+  "Route 53 / CloudFront": 121,
+  "ECS / EKS / Fargate": 111,
+  "IAM / policies": 107,
+  "Storage Gateway / EFS / FSx": 88,
+  "Security services": 64,
+  "DR / backup": 59,
+  "Monitoring / logging": 55,
+  "Analytics / Glue / Athena": 50,
+  "Hybrid / DX / VPN / TGW": 44,
+  "Organizations / SCP": 31,
+  "KMS / encryption": 30,
+  "ML / AI services": 30,
+  "Migration / DMS / Snowball": 23
+ },
+ "logistics_docs": {
+  "Retake / fail": 195,
+  "Result delay": 180,
+  "Flag and review": 104,
+  "Score reported": 92,
+  "Online proctoring": 82,
+  "Time discipline": 58,
+  "Test centre": 53,
+  "Long questions": 42
+ },
+ "logistics_mentions": {
+  "Retake / fail": 412,
+  "Result delay": 313,
+  "Online proctoring": 243,
+  "Flag and review": 198,
+  "Test centre": 136,
+  "Score reported": 127,
+  "Time discipline": 76,
+  "Long questions": 58
+ },
+ "duration_buckets": {
+  "<=2 weeks": 180,
+  "3-6 weeks": 108,
+  "2-3 months": 149,
+  "4+ months": 84
+ },
+ "scores": {
+  "count": 143,
+  "median": 807,
+  "mean": 808.3,
+  "min": 679,
+  "max": 996,
+  "below_720": 11,
+  "below_720_values": [
+   679,
+   680,
+   689,
+   697,
+   698,
+   698,
+   698,
+   698,
+   707,
+   709,
+   709
+  ],
+  "near_miss_697_719": 8,
+  "at_or_above_720": 132,
+  "distribution": {
+   "<700": 8,
+   "700-739": 5,
+   "740-779": 25,
+   "780-819": 47,
+   "820-859": 35,
+   "860-899": 13,
+   "900-1000": 10
+  },
+  "pass_bins": {
+   "under 720": 11,
+   "720-779": 27,
+   "780-819": 47,
+   "820-859": 35,
+   "860-899": 13,
+   "900-1000": 10
+  },
+  "excluded_conflicts": 1,
+  "excluded_conflicts_ids": [
+   "1ralv44"
+  ],
+  "excluded_prior_attempts": 3,
+  "excluded_prior_attempt_ids": [
+   "1xz8b85",
+   "1siszdr",
+   "1o01a4u"
+  ],
+  "percentiles": {
+   "p10": 744,
+   "p90": 877
+  }
+ },
+ "score_by_post": {
+  "1yjux3p": 812,
+  "1yj30pd": 849,
+  "1y8lgif": 800,
+  "1y51m95": 806,
+  "1y3jqre": 807,
+  "1y2m7pq": 767,
+  "1y153up": 709,
+  "1xzghv7": 689,
+  "1xxesjd": 837,
+  "1xxdhhe": 828,
+  "1xw5gyk": 790,
+  "1xsfguu": 823,
+  "1xoaffo": 698,
+  "1xk9jkl": 758,
+  "1xi51sq": 767,
+  "1xh8kjz": 697,
+  "1xgsk14": 871,
+  "1x3n9fj": 790,
+  "1x2c3cg": 679,
+  "1x0l31e": 787,
+  "1wz0i5e": 772,
+  "1wyr4bz": 827,
+  "1wwy15u": 858,
+  "1wvzteq": 804,
+  "1wotft4": 807,
+  "1wm36sa": 763,
+  "1wl7cbn": 788,
+  "1wecx3x": 838,
+  "1waohui": 799,
+  "1w7hkdk": 845,
+  "1w5o2dv": 837,
+  "1vud39f": 915,
+  "1vqnid7": 832,
+  "1vqh699": 790,
+  "1vkk7kp": 810,
+  "1vk1l3t": 799,
+  "1vfgm7r": 799,
+  "1v8kick": 732,
+  "1uxsr7b": 680,
+  "1uw66gn": 750,
+  "1upb33y": 762,
+  "1u27j2j": 754,
+  "1u1npco": 845,
+  "1tug2k6": 755,
+  "1tipvp7": 871,
+  "1tg7q10": 780,
+  "1tff6px": 843,
+  "1tefo34": 799,
+  "1ta2mb1": 809,
+  "1t6yx31": 843,
+  "1t28lx5": 911,
+  "1syubg6": 830,
+  "1sxrfga": 911,
+  "1sn318d": 808,
+  "1slyv5c": 799,
+  "1shn5ne": 911,
+  "1sgv7lh": 780,
+  "1sg27ra": 755,
+  "1sfqsvx": 843,
+  "1seqdgu": 780,
+  "1s9vsjw": 830,
+  "1s9mpda": 771,
+  "1s3yfbq": 789,
+  "1s3nqsf": 809,
+  "1rx6zzr": 765,
+  "1rwx4vo": 856,
+  "1rvm2fk": 747,
+  "1rtlykn": 856,
+  "1rkzhpx": 819,
+  "1rivnsj": 911,
+  "1red14i": 792,
+  "1rcmqo4": 865,
+  "1raaga7": 825,
+  "1r9u7fw": 698,
+  "1r9hnl6": 812,
+  "1r5ioof": 877,
+  "1r3edw5": 698,
+  "1r2ygxp": 823,
+  "1r1257g": 812,
+  "1qyvwb2": 810,
+  "1qyqydo": 709,
+  "1qyi3qk": 765,
+  "1qvazgb": 812,
+  "1qpfxbt": 823,
+  "1qpe5ke": 749,
+  "1qj7coz": 877,
+  "1qf7dtn": 780,
+  "1qetk4p": 812,
+  "1qbfu1t": 749,
+  "1q5i0nz": 877,
+  "1q4mwg0": 996,
+  "1py1i5n": 792,
+  "1pxrn9r": 823,
+  "1pvcyue": 774,
+  "1pv50jh": 896,
+  "1puas01": 800,
+  "1ptmyjm": 802,
+  "1pr35y5": 802,
+  "1pqhcax": 835,
+  "1pq83ii": 861,
+  "1ozd42o": 933,
+  "1oxmjlx": 835,
+  "1oloboc": 737,
+  "1okw9ca": 792,
+  "1ojzamn": 882,
+  "1ojuqnm": 848,
+  "1oha3g7": 960,
+  "1objmzc": 775,
+  "1o8w9ah": 933,
+  "1o69bxo": 835,
+  "1o59gqg": 822,
+  "1o4in0a": 882,
+  "1o46xlr": 801,
+  "1o3kc4x": 835,
+  "1nw3zes": 802,
+  "1nrwqcz": 822,
+  "1npt0pc": 848,
+  "1npbols": 698,
+  "1nmlukt": 770,
+  "1n9jo4a": 766,
+  "1mpb2sj": 751,
+  "1mouq5x": 810,
+  "1ml8msn": 758,
+  "1mdxc68": 878,
+  "1mc7epk": 846,
+  "1maot7d": 800,
+  "1m73ayx": 782,
+  "1m21bxd": 782,
+  "1m1nvrh": 832,
+  "1lzqj7n": 744,
+  "1lxj850": 810,
+  "1loonak": 861,
+  "1lojt8q": 754,
+  "1ln1nhd": 832,
+  "1lhyho1": 795,
+  "1le8y3u": 900,
+  "1ldsewc": 820,
+  "1lchgt0": 791,
+  "1l8mt9f": 707,
+  "1l8e9xv": 756,
+  "1l5lw0d": 846,
+  "1l4142o": 800,
+  "1l34gzo": 861
+ },
+ "outcomes_title": {
+  "pass": 471,
+  "other": 192,
+  "fail": 17
+ },
+ "top_posts": [
+  {
+   "id": "1rivnsj",
+   "score": 324,
+   "comments": 84,
+   "title": "If you're preparing/starting to prepare for AWS Solution Architect Associate, Read this first! (My Score: 911)",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rivnsj/",
+   "created": "2026-03-02"
+  },
+  {
+   "id": "1whqoua",
+   "score": 318,
+   "comments": 123,
+   "title": "The Score i never expected for my SAA",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1whqoua/",
+   "created": "2026-09-16"
+  },
+  {
+   "id": "1ozd42o",
+   "score": 317,
+   "comments": 55,
+   "title": "How I Scored 933/1000 in the AWS SAA \u2013 Preparation Strategy \ud83d\ude80",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ozd42o/",
+   "created": "2025-11-17"
+  },
+  {
+   "id": "1lhyho1",
+   "score": 270,
+   "comments": 53,
+   "title": "Passed my SAA exam yesterday, Alhamdulillah.",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1lhyho1/",
+   "created": "2025-06-22"
+  },
+  {
+   "id": "1q4mwg0",
+   "score": 225,
+   "comments": 45,
+   "title": "Passed SAA-C03 with 996!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1q4mwg0/",
+   "created": "2026-01-05"
+  },
+  {
+   "id": "1x3y7qs",
+   "score": 206,
+   "comments": 34,
+   "title": "Passed Cloud, AI, and SAA certifications within 2 weeks!",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1x3y7qs/",
+   "created": "2026-10-12"
+  },
+  {
+   "id": "1nxq95j",
+   "score": 200,
+   "comments": 65,
+   "title": "Read this before you take the AWS SAA-C03 exam \u2013 Don\u2019t make the same mistake I did",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nxq95j/",
+   "created": "2025-10-04"
+  },
+  {
+   "id": "1ou0hle",
+   "score": 188,
+   "comments": 105,
+   "title": "Revoked Certification- SAA",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/",
+   "created": "2025-11-11"
+  },
+  {
+   "id": "1oha3g7",
+   "score": 184,
+   "comments": 60,
+   "title": "[PASSED] AWS SAA \u2013 From Plumber to Cloud Architect (960/1000)",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oha3g7/",
+   "created": "2025-10-27"
+  },
+  {
+   "id": "1mdi6uf",
+   "score": 181,
+   "comments": 32,
+   "title": "Pretty proud with my solution architect associate score",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mdi6uf/",
+   "created": "2025-07-30"
+  }
+ ],
+ "recent": {
+  "raw_posts_dec1_17": 206,
+  "selected_posts_dec1_17": 9,
+  "selected_ids": [
+   "1y9ukrv",
+   "1ya072n",
+   "1yjux3p",
+   "1yfh3i7",
+   "1yj30pd",
+   "1yfoqmu",
+   "1ycwwki",
+   "1ybyeqt",
+   "1yi34ah"
+  ],
+  "posts": [
+   {
+    "id": "1yjux3p",
+    "title": "Passed AWS Solutions Architect Associate (SAA-C03) with 812/1000 after 5 months of preparation",
+    "score": 73,
+    "comments": 16,
+    "created": "2026-12-13",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yjux3p/"
+   },
+   {
+    "id": "1yj30pd",
+    "title": "Passed AWS Solutions Architect Exam with 849/1000!",
+    "score": 43,
+    "comments": 19,
+    "created": "2026-12-12",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yj30pd/"
+   },
+   {
+    "id": "1yi34ah",
+    "title": "SAA-C03 - TD Try 1 - OUCH!",
+    "score": 7,
+    "comments": 19,
+    "created": "2026-12-11",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yi34ah/"
+   },
+   {
+    "id": "1yfoqmu",
+    "title": "AWS SAA Exam Invalidated Due to Statistical Anomalies \u2013 Has Anyone Faced This?",
+    "score": 12,
+    "comments": 60,
+    "created": "2026-12-08",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/"
+   },
+   {
+    "id": "1yfh3i7",
+    "title": "Passed the SAA-C03! Thanks to this community and here's what worked for me",
+    "score": 70,
+    "comments": 20,
+    "created": "2026-12-07",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfh3i7/"
+   },
+   {
+    "id": "1ycwwki",
+    "title": "Anyone preparing for AWS Solutions Architect Associate (SAA-C03)?",
+    "score": 10,
+    "comments": 19,
+    "created": "2026-12-04",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1ycwwki/"
+   },
+   {
+    "id": "1ybyeqt",
+    "title": "Go straight for SAA?",
+    "score": 10,
+    "comments": 18,
+    "created": "2026-12-03",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1ybyeqt/"
+   },
+   {
+    "id": "1ya072n",
+    "title": "Passed SAA-03 with 7 days of prep.",
+    "score": 75,
+    "comments": 7,
+    "created": "2026-12-01",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1ya072n/"
+   },
+   {
+    "id": "1y9ukrv",
+    "title": "Just passed AWS SAA Yesterday!",
+    "score": 87,
+    "comments": 5,
+    "created": "2026-12-01",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1y9ukrv/"
+   }
+  ],
+  "raw_notable": [
+   {
+    "id": "1yc1jvi",
+    "title": "Update: Not cooked after all \u2014 cleared the exam at a test center on my existing account",
+    "score": 57,
+    "comments": 9,
+    "created": "2026-12-03",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yc1jvi/"
+   },
+   {
+    "id": "1yi3dhv",
+    "title": "Free Foundational or Associate AWS due to AWS ETC Shutdown",
+    "score": 60,
+    "comments": 28,
+    "created": "2026-12-11",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yi3dhv/"
+   },
+   {
+    "id": "1yf0uad",
+    "title": "Last Week: Free AWS Foundational and Associate Certifications Giveaway until December 13th",
+    "score": 53,
+    "comments": 23,
+    "created": "2026-12-07",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yf0uad/"
+   },
+   {
+    "id": "1yarxhi",
+    "title": "Glad to share that I have failed in AWS Solution Architect associate exam with the score of 697",
+    "score": 213,
+    "comments": 62,
+    "created": "2026-12-02",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yarxhi/"
+   }
+  ]
+ },
+ "logistics_extra": {
+  "ran_out_of_time": 14,
+  "stopped_or_terminated_exam": 3,
+  "both_td_and_maarek": 321
+ },
+ "previous_edition": {
+  "report_date": "2026-11-30",
+  "posts_crawled": 8731,
+  "posts_title_match": 2224,
+  "posts_body_300": 1357,
+  "posts": 678,
+  "threads_with_comments": 71,
+  "comments": 3354,
+  "scores": 103
+ },
+ "invalidation": {
+  "threads": 9,
+  "online_or_remote": 6,
+  "test_centre_or_in_person": 5,
+  "appeal_mentioned": 8,
+  "appeal_14_day_posts": 2,
+  "statistical_anomaly_posts": 7,
+  "data_forensic_posts": 5,
+  "retake_pass_posts": 2,
+  "followup_posts": [
+   {
+    "id": "1yc1jvi",
+    "title": "Update: Not cooked after all \u2014 cleared the exam at a test center on my existing account",
+    "score": 57,
+    "comments": 9,
+    "created": "2026-12-03",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yc1jvi/"
+   }
+  ],
+  "titles": [
+   {
+    "id": "1yfoqmu",
+    "score": 12,
+    "comments": 60,
+    "title": "AWS SAA Exam Invalidated Due to Statistical Anomalies \u2013 Has Anyone Faced This?",
+    "created": "2026-12-08",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/"
+   },
+   {
+    "id": "1y92jav",
+    "score": 58,
+    "comments": 45,
+    "title": "AWS Certified Solutions Architect",
+    "created": "2026-11-30",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1y92jav/"
+   },
+   {
+    "id": "1xit8de",
+    "score": 5,
+    "comments": 16,
+    "title": "AWS SAA-C03 Exam Forensic Invalidation Appeal \u2013 How Long Does It Take to Get a Response?",
+    "created": "2026-10-29",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1xit8de/"
+   },
+   {
+    "id": "1xc92wb",
+    "score": 1,
+    "comments": 17,
+    "title": "AWS SAA-C03 exam invalidated due to statistical anomalies \u2014 has anyone successfully appealed and got their original result/certification reinstated?",
+    "created": "2026-10-22",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1xc92wb/"
+   },
+   {
+    "id": "1wkp9gu",
+    "score": 23,
+    "comments": 12,
+    "title": "Exam Invalidated due to \"Data Forensics\" (SAA-C03) - Online Proctor never warned me. Need advice!",
+    "created": "2026-09-19",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1wkp9gu/"
+   },
+   {
+    "id": "1vt84lq",
+    "score": 30,
+    "comments": 51,
+    "title": "Received AWS Data Forensics Email for SAA-C03 (In-Person Exam) due to panic/pacing. Any advice?",
+    "created": "2026-08-20",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt84lq/"
+   },
+   {
+    "id": "1szsnmn",
+    "score": 63,
+    "comments": 23,
+    "title": "Got my SAA-C03 after one of the most stressful months of my life - invalidation, appeal, retake, and finally PASSED",
+    "created": "2026-04-30",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1szsnmn/"
+   },
+   {
+    "id": "1sq0x2j",
+    "score": 78,
+    "comments": 27,
+    "title": "SAA-C03 - Pass - Invalidated - Pass again",
+    "created": "2026-04-19",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1sq0x2j/"
+   },
+   {
+    "id": "1ou0hle",
+    "score": 188,
+    "comments": 105,
+    "title": "Revoked Certification- SAA",
+    "created": "2025-11-11",
+    "url": "https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/"
+   }
+  ]
+ },
+ "quotes": {
+  "diff1": {
+   "id": "1rivnsj",
+   "title": "If you're preparing/starting to prepare for AWS Solution Architect Associate, Read this first! (My Score: 911)",
+   "score": 324,
+   "comments": 84,
+   "created": "2026-03-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rivnsj/",
+   "text": "During the exam, I honestly couldn\u2019t tell if I would pass. Many questions felt 50/50."
+  },
+  "diff2": {
+   "id": "1ta2mb1",
+   "title": "Passed SAA-C03 with 809/1000 score",
+   "score": 93,
+   "comments": 23,
+   "created": "2026-05-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ta2mb1/",
+   "text": "From 65 questions I got 50+ questions like high school essays."
+  },
+  "time1": {
+   "id": "1nxq95j",
+   "title": "Read this before you take the AWS SAA-C03 exam \u2013 Don\u2019t make the same mistake I did",
+   "score": 200,
+   "comments": 65,
+   "created": "2025-10-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nxq95j/",
+   "text": "Time management is everything \u2014 aim to finish your first round by ~1h45m."
+  },
+  "time2": {
+   "id": "1npt0pc",
+   "title": "Passed AWS SAA-C03 with score 848 - My 45 Day Journey",
+   "score": 95,
+   "comments": 41,
+   "created": "2025-09-25",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1npt0pc/",
+   "text": "Marked 12 questions for review but ran out of time to revist them - realized I should have practiced tests in timed mode."
+  },
+  "time3": {
+   "id": "1oiqfew",
+   "title": "From stuck at 50%-60% on tutorials dojo to PASSING AWS Solutions Architect Associate !!!",
+   "score": 56,
+   "comments": 18,
+   "created": "2025-10-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1oiqfew/",
+   "text": "The last step is very important because I spent 130 minutes in the first 40 questions and then had to go in the 8th gear to finish the last 25 questions in 20 minutes."
+  },
+  "time4": {
+   "id": "1y2m7pq",
+   "title": "Passed SAA-C03 with 767. Started at 29% on my first practice test",
+   "score": 43,
+   "comments": 16,
+   "created": "2026-11-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y2m7pq/",
+   "text": "Exam day I still ran out of time and had to rush the last twenty questions."
+  },
+  "esl": {
+   "id": "1qvqr3n",
+   "title": "Just got my SAA results, I passed! I never scored more than 64% on practice exams in timed mode.",
+   "score": 24,
+   "comments": 9,
+   "created": "2026-02-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qvqr3n/",
+   "text": "I also took the extra 30 mins available for non-native English speakers (which helped a lot)."
+  },
+  "inval1": {
+   "id": "1yfoqmu",
+   "title": "AWS SAA Exam Invalidated Due to Statistical Anomalies \u2013 Has Anyone Faced This?",
+   "score": 12,
+   "comments": 60,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/",
+   "text": "I was never interrupted or warned by the proctor during the exam."
+  },
+  "inval2": {
+   "id": "1szsnmn",
+   "title": "Got my SAA-C03 after one of the most stressful months of my life - invalidation, appeal, retake, and finally PASSED",
+   "score": 63,
+   "comments": 23,
+   "created": "2026-04-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1szsnmn/",
+   "text": "Appeal result: Denied. AWS said forensic data was sufficient. They issued a free retake voucher."
+  },
+  "inval3": {
+   "id": "1sq0x2j",
+   "title": "SAA-C03 - Pass - Invalidated - Pass again",
+   "score": 78,
+   "comments": 27,
+   "created": "2026-04-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sq0x2j/",
+   "text": "Three months later, yes three months later my result was invalidated due to \"statistical anomalies\"."
+  },
+  "inval4": {
+   "id": "1sq0x2j",
+   "title": "SAA-C03 - Pass - Invalidated - Pass again",
+   "score": 78,
+   "comments": 27,
+   "created": "2026-04-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1sq0x2j/",
+   "text": "Finally, reattempted all the practice tests and passed the exam again with 843/1000."
+  },
+  "inval5": {
+   "id": "1vt84lq",
+   "title": "Received AWS Data Forensics Email for SAA-C03 (In-Person Exam) due to panic/pacing. Any advice?",
+   "score": 30,
+   "comments": 51,
+   "created": "2026-08-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt84lq/",
+   "text": "I took my AWS SAA-C03 exam yesterday at a physical test center."
+  },
+  "inval6": {
+   "id": "1vt84lq",
+   "title": "Received AWS Data Forensics Email for SAA-C03 (In-Person Exam) due to panic/pacing. Any advice?",
+   "score": 30,
+   "comments": 51,
+   "created": "2026-08-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt84lq/",
+   "text": "When I saw the clock ticking down, I panicked and rushed through the remaining questions very quickly just to finish in time."
+  },
+  "inval7": {
+   "id": "1ou0hle",
+   "title": "Revoked Certification- SAA",
+   "score": 188,
+   "comments": 105,
+   "created": "2025-11-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/",
+   "text": "I took the exam in the test center for this exact reason."
+  },
+  "inval8": {
+   "id": "1xc92wb",
+   "title": "AWS SAA-C03 exam invalidated due to statistical anomalies \u2014 has anyone successfully appealed and got their original result/certification reinstated?",
+   "score": 1,
+   "comments": 17,
+   "created": "2026-10-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xc92wb/",
+   "text": "The email also states that I'm prohibited from taking future remotely proctored AWS certification exams without written permission, but I can retake the exam at a physical test center."
+  },
+  "inval9": {
+   "id": "1yc1jvi",
+   "title": "Update: Not cooked after all \u2014 cleared the exam at a test center on my existing account",
+   "score": 57,
+   "comments": 9,
+   "created": "2026-12-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yc1jvi/",
+   "text": "Once I was able to book a test center slot, I put my head down, prepped again, went in person, and cleared the exam."
+  },
+  "inval10": {
+   "id": "1yfoqmu",
+   "title": "AWS SAA Exam Invalidated Due to Statistical Anomalies \u2013 Has Anyone Faced This?",
+   "score": 12,
+   "comments": 60,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/",
+   "text": "I took my first AWS Solutions Architect Associate (SAA-C03) exam on December 7, 2026, through Pearson VUE online proctoring from home."
+  },
+  "testc": {
+   "id": "1xz8b85",
+   "title": "Passed AWS SAA yesterday, and switching to a test centre made all the difference.",
+   "score": 46,
+   "comments": 19,
+   "created": "2026-11-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xz8b85/",
+   "text": "After failing earlier with a 708, which was heartbreaking, I'll say this: taking it at a test centre was the best decision I made"
+  },
+  "td1": {
+   "id": "1rivnsj",
+   "title": "If you're preparing/starting to prepare for AWS Solution Architect Associate, Read this first! (My Score: 911)",
+   "score": 324,
+   "comments": 84,
+   "created": "2026-03-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rivnsj/",
+   "text": "I bought Tutorials Dojo\u2019s SAA practice tests since they\u2019re heavily recommended here and they absolutely delivered."
+  },
+  "td2": {
+   "id": "1yj30pd",
+   "title": "Passed AWS Solutions Architect Exam with 849/1000!",
+   "score": 43,
+   "comments": 19,
+   "created": "2026-12-12",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yj30pd/",
+   "text": "After finishing the course, I did all 8 Tutorials Dojo practice exams in review mode, checking each answer one by one."
+  },
+  "maarek": {
+   "id": "1yj30pd",
+   "title": "Passed AWS Solutions Architect Exam with 849/1000!",
+   "score": 43,
+   "comments": 19,
+   "created": "2026-12-12",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yj30pd/",
+   "text": "I watched all the course videos, and honestly I had to rewatch many of them."
+  },
+  "ai": {
+   "id": "1q4mwg0",
+   "title": "Passed SAA-C03 with 996!",
+   "score": 225,
+   "comments": 45,
+   "created": "2026-01-05",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1q4mwg0/",
+   "text": "For example, in TD review mode, I used Gemini to further explain the reasoning behind the answers and really tried to dive into the services I didn\u2019t know as well."
+  },
+  "review1": {
+   "id": "1slyv5c",
+   "title": "Passed AWS SAA-C03 (799/1000) as a 3rd-year B.Tech student \u2014 here's what actually worked",
+   "score": 101,
+   "comments": 41,
+   "created": "2026-04-15",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1slyv5c/",
+   "text": "Reviewed every wrong answer, asked \"why is each option right or wrong?\" \u2014 used ChatGPT and Claude heavily here."
+  },
+  "review2": {
+   "id": "1q4mwg0",
+   "title": "Passed SAA-C03 with 996!",
+   "score": 225,
+   "comments": 45,
+   "created": "2026-01-05",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1q4mwg0/",
+   "text": "I never broke a 90% on TD, so they are definitely harder than the real exam."
+  },
+  "watch1": {
+   "id": "1s4f083",
+   "title": "I kept failing practice exams but still passed AWS SAA-C03. Here is what I changed",
+   "score": 127,
+   "comments": 37,
+   "created": "2026-03-26",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1s4f083/",
+   "text": "I realised I was just watching and forgetting everything."
+  },
+  "fail1": {
+   "id": "1l8mt9f",
+   "title": "Failed SAA-C03 today\u2026",
+   "score": 22,
+   "comments": 11,
+   "created": "2025-06-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1l8mt9f/",
+   "text": "Well, like I said I didn\u2019t pass but I was surprised that I came close, with a score of 707!"
+  },
+  "fail2": {
+   "id": "1xzghv7",
+   "title": "Failed SAA-C03 with 689 after 10 days of preparation. A few lessons learned.",
+   "score": 70,
+   "comments": 41,
+   "created": "2026-11-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xzghv7/",
+   "text": "I attempted the AWS Solutions Architect Associate (SAA-C03) exam on November 17 and scored 689 (passing score: 720)."
+  },
+  "fail3": {
+   "id": "1xzghv7",
+   "title": "Failed SAA-C03 with 689 after 10 days of preparation. A few lessons learned.",
+   "score": 70,
+   "comments": 41,
+   "created": "2026-11-18",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xzghv7/",
+   "text": "I found out about the Pearson VUE 50% discount offer around November 5 and realized I had to take the exam by November 17 to qualify."
+  },
+  "recent1": {
+   "id": "1ya072n",
+   "title": "Passed SAA-03 with 7 days of prep.",
+   "score": 75,
+   "comments": 7,
+   "created": "2026-12-01",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ya072n/",
+   "text": "Tutorial Dojo's was ok, I didnt pass a single exam."
+  },
+  "recent2": {
+   "id": "1ya072n",
+   "title": "Passed SAA-03 with 7 days of prep.",
+   "score": 75,
+   "comments": 7,
+   "created": "2026-12-01",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ya072n/",
+   "text": "Max i got was 66% and honestly I was 50/50 most of them."
+  },
+  "recent3": {
+   "id": "1yjux3p",
+   "title": "Passed AWS Solutions Architect Associate (SAA-C03) with 812/1000 after 5 months of preparation",
+   "score": 73,
+   "comments": 16,
+   "created": "2026-12-13",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yjux3p/",
+   "text": "I passed the AWS Certified Solutions Architect \u2013 Associate (SAA-C03) exam with a score of 812/1000."
+  },
+  "recent4": {
+   "id": "1yj30pd",
+   "title": "Passed AWS Solutions Architect Exam with 849/1000!",
+   "score": 43,
+   "comments": 19,
+   "created": "2026-12-12",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yj30pd/",
+   "text": "This was my first-ever AWS exam, with no Cloud Practitioner or Developer Associate before it."
+  },
+  "recent5": {
+   "id": "1yj30pd",
+   "title": "Passed AWS Solutions Architect Exam with 849/1000!",
+   "score": 43,
+   "comments": 19,
+   "created": "2026-12-12",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yj30pd/",
+   "text": "It took me about 2-3 months."
+  },
+  "recent6": {
+   "id": "1yfh3i7",
+   "title": "Passed the SAA-C03! Thanks to this community and here's what worked for me",
+   "score": 70,
+   "comments": 20,
+   "created": "2026-12-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfh3i7/",
+   "text": "AWS Official Practice Exam \u2013 Scored a 82%."
+  },
+  "recent7": {
+   "id": "1yfh3i7",
+   "title": "Passed the SAA-C03! Thanks to this community and here's what worked for me",
+   "score": 70,
+   "comments": 20,
+   "created": "2026-12-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfh3i7/",
+   "text": "Tutorials Dojo Practice Exams \u2013 Started taking the TD exams and was initially averaging in the 60s."
+  },
+  "recent8": {
+   "id": "1yfh3i7",
+   "title": "Passed the SAA-C03! Thanks to this community and here's what worked for me",
+   "score": 70,
+   "comments": 20,
+   "created": "2026-12-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfh3i7/",
+   "text": "After that, I went back to the Tutorials Dojo exams and I was consistently averaging in the mid-80s in timed and practice mode."
+  },
+  "recent9": {
+   "id": "1yfh3i7",
+   "title": "Passed the SAA-C03! Thanks to this community and here's what worked for me",
+   "score": 70,
+   "comments": 20,
+   "created": "2026-12-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfh3i7/",
+   "text": "Stephane Maarek's Udemy Course \u2013 Went through his course and took the included practice exam, scoring a 76%."
+  },
+  "pair2": {
+   "id": "1nmlukt",
+   "title": "Passed SAA-C03 (Never got above 63% on TD Practice Exams)",
+   "score": 29,
+   "comments": 22,
+   "created": "2025-09-21",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nmlukt/",
+   "text": "Stephane Maarek\u2019s Practice Exam (from his course): 47%"
+  },
+  "pair3": {
+   "id": "1nmlukt",
+   "title": "Passed SAA-C03 (Never got above 63% on TD Practice Exams)",
+   "score": 29,
+   "comments": 22,
+   "created": "2025-09-21",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nmlukt/",
+   "text": "Tutorials Dojo: TD1 \u2013 60%, TD2 \u2013 63.08%, TD3 \u2013 55%, TD4 \u2013 52.80%, TD5 \u2013 61.87%"
+  },
+  "pair4": {
+   "id": "1wwy15u",
+   "title": "Passed SAA-C03 in 24 days - Score 858/1000",
+   "score": 78,
+   "comments": 15,
+   "created": "2026-10-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wwy15u/",
+   "text": "Practice Exam: 69% (Stephen Maarek)"
+  },
+  "pair5": {
+   "id": "1qetk4p",
+   "title": "Passed AWS SAA - Don\u2019t let Tutorial Dojo scores stop you",
+   "score": 75,
+   "comments": 17,
+   "created": "2026-01-16",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qetk4p/",
+   "text": "Test 1: 67%"
+  },
+  "pair6": {
+   "id": "1rivnsj",
+   "title": "If you're preparing/starting to prepare for AWS Solution Architect Associate, Read this first! (My Score: 911)",
+   "score": 324,
+   "comments": 84,
+   "created": "2026-03-02",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1rivnsj/",
+   "text": "I was scoring 50\u201360% initially."
+  },
+  "pair7": {
+   "id": "1u27j2j",
+   "title": "Passed AWS SAA, but I have a question...but....",
+   "score": 23,
+   "comments": 10,
+   "created": "2026-06-10",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1u27j2j/",
+   "text": "For preparation, I used Tutorials Dojo extensively and consistently scored around 85\u201390% on the practice exams."
+  },
+  "pair8": {
+   "id": "1o01a4u",
+   "title": "my bumpy journey to SAA (I passed with a humble 76%)",
+   "score": 22,
+   "comments": 1,
+   "created": "2025-10-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o01a4u/",
+   "text": "I scored a 690 on the test."
+  },
+  "pair9": {
+   "id": "1o01a4u",
+   "title": "my bumpy journey to SAA (I passed with a humble 76%)",
+   "score": 22,
+   "comments": 1,
+   "created": "2025-10-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o01a4u/",
+   "text": "I scored 65% and 69%, respectively."
+  },
+  "pair10": {
+   "id": "1o01a4u",
+   "title": "my bumpy journey to SAA (I passed with a humble 76%)",
+   "score": 22,
+   "comments": 1,
+   "created": "2025-10-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1o01a4u/",
+   "text": "That night, I received my 76% pass mark"
+  },
+  "pair11": {
+   "id": "1raaga7",
+   "title": "SAA-C03 - Passed today",
+   "score": 29,
+   "comments": 7,
+   "created": "2026-02-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1raaga7/",
+   "text": "I bought the Tutorial Dojo exam prep, but each time I took an exam I got a 60%."
+  },
+  "pair12": {
+   "id": "1raaga7",
+   "title": "SAA-C03 - Passed today",
+   "score": 29,
+   "comments": 7,
+   "created": "2026-02-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1raaga7/",
+   "text": "I would study what I got wrong and retake it to get a 90%."
+  },
+  "pair13": {
+   "id": "1raaga7",
+   "title": "SAA-C03 - Passed today",
+   "score": 29,
+   "comments": 7,
+   "created": "2026-02-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1raaga7/",
+   "text": "But, I passed with an 825."
+  },
+  "week": {
+   "id": "1ojuqnm",
+   "title": "Passed SAA, Preparing for Security Specialty",
+   "score": 5,
+   "comments": 18,
+   "created": "2025-10-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ojuqnm/",
+   "text": "I prepared for SAA for about a week using Stephane Maarek Udemy course and passed the exam with 848 score."
+  },
+  "month": {
+   "id": "1mdxc68",
+   "title": "Passed AWS SAA-C03 with 1 month of prep after work hours",
+   "score": 56,
+   "comments": 33,
+   "created": "2025-07-31",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1mdxc68/",
+   "text": "Passed AWS SAA-C03 with 878 after 1 month of after-work prep."
+  },
+  "5weeks": {
+   "id": "1y8lgif",
+   "title": "Passed Solution Architect Associate in 5 weeks no experience",
+   "score": 0,
+   "comments": 28,
+   "created": "2026-11-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y8lgif/",
+   "text": "Score 800"
+  },
+  "5mo": {
+   "id": "1qvqr3n",
+   "title": "Just got my SAA results, I passed! I never scored more than 64% on practice exams in timed mode.",
+   "score": 24,
+   "comments": 9,
+   "created": "2026-02-04",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qvqr3n/",
+   "text": "The 5-month study path I first followed wasn't the most optimized"
+  },
+  "recent10": {
+   "id": "1yi34ah",
+   "title": "SAA-C03 - TD Try 1 - OUCH!",
+   "score": 7,
+   "comments": 19,
+   "created": "2026-12-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yi34ah/",
+   "text": "I used Stephane's SAA-C03 course, but I feel like I did not retain a lot of what I watched."
+  },
+  "inval11": {
+   "id": "1y92jav",
+   "title": "AWS Certified Solutions Architect",
+   "score": 58,
+   "comments": 45,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y92jav/",
+   "text": "I took the AWS Certified Solutions Architect \u2013 Associate exam, and 12 hours later I received an email stating that my result was invalidated due to a statistical analysis."
+  },
+  "inval12": {
+   "id": "1y92jav",
+   "title": "AWS Certified Solutions Architect",
+   "score": 58,
+   "comments": 45,
+   "created": "2026-11-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1y92jav/",
+   "text": "I completed the exam in 67 minutes and have already raised an appeal ticket."
+  },
+  "inval13": {
+   "id": "1xc92wb",
+   "title": "AWS SAA-C03 exam invalidated due to statistical anomalies \u2014 has anyone successfully appealed and got their original result/certification reinstated?",
+   "score": 1,
+   "comments": 17,
+   "created": "2026-10-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xc92wb/",
+   "text": "I finished the exam in approximately 60 minutes, but I wasn't shown a preliminary pass/fail result at the end."
+  },
+  "inval14": {
+   "id": "1xc92wb",
+   "title": "AWS SAA-C03 exam invalidated due to statistical anomalies \u2014 has anyone successfully appealed and got their original result/certification reinstated?",
+   "score": 1,
+   "comments": 17,
+   "created": "2026-10-22",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xc92wb/",
+   "text": "It says I can appeal within 14 days, and that AWS will conduct additional forensic analysis after an appeal."
+  },
+  "inval15": {
+   "id": "1yfoqmu",
+   "title": "AWS SAA Exam Invalidated Due to Statistical Anomalies \u2013 Has Anyone Faced This?",
+   "score": 12,
+   "comments": 60,
+   "created": "2026-12-08",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yfoqmu/",
+   "text": "AWS has allowed me to appeal within 14 days."
+  },
+  "inval16": {
+   "id": "1vt84lq",
+   "title": "Received AWS Data Forensics Email for SAA-C03 (In-Person Exam) due to panic/pacing. Any advice?",
+   "score": 30,
+   "comments": 51,
+   "created": "2026-08-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt84lq/",
+   "text": "16 hours later, I received a \"Data Forensics\" email from AWS stating that they detected statistical anomalies, invalidated my score, and restricted me to in-person test centers only (which I already used)."
+  },
+  "inval17": {
+   "id": "1vt84lq",
+   "title": "Received AWS Data Forensics Email for SAA-C03 (In-Person Exam) due to panic/pacing. Any advice?",
+   "score": 30,
+   "comments": 51,
+   "created": "2026-08-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1vt84lq/",
+   "text": "I spent way too much time on the first 18 questions."
+  },
+  "inval18": {
+   "id": "1wkp9gu",
+   "title": "Exam Invalidated due to \"Data Forensics\" (SAA-C03) - Online Proctor never warned me. Need advice!",
+   "score": 23,
+   "comments": 12,
+   "created": "2026-09-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1wkp9gu/",
+   "text": "The most frustrating and confusing part for me is that the online proctor did not raise a single issue, warning, or flag during the entire duration of the exam."
+  },
+  "inval19": {
+   "id": "1ou0hle",
+   "title": "Revoked Certification- SAA",
+   "score": 188,
+   "comments": 105,
+   "created": "2025-11-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/",
+   "text": "3 weeks later after celebrating getting this difficult cert done, and honestly only getting a ~780, after weeks of cramming, I just got the invalidation email."
+  },
+  "inval20": {
+   "id": "1ou0hle",
+   "title": "Revoked Certification- SAA",
+   "score": 188,
+   "comments": 105,
+   "created": "2025-11-11",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ou0hle/",
+   "text": "on Oct 24th I took my SAA exam in a test center"
+  },
+  "inval21": {
+   "id": "1szsnmn",
+   "title": "Got my SAA-C03 after one of the most stressful months of my life - invalidation, appeal, retake, and finally PASSED",
+   "score": 63,
+   "comments": 23,
+   "created": "2026-04-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1szsnmn/",
+   "text": "Gave the exam again on April 24."
+  },
+  "inval22": {
+   "id": "1szsnmn",
+   "title": "Got my SAA-C03 after one of the most stressful months of my life - invalidation, appeal, retake, and finally PASSED",
+   "score": 63,
+   "comments": 23,
+   "created": "2026-04-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1szsnmn/",
+   "text": "The proctor was absent during my exam."
+  },
+  "inval23": {
+   "id": "1xit8de",
+   "title": "AWS SAA-C03 Exam Forensic Invalidation Appeal \u2013 How Long Does It Take to Get a Response?",
+   "score": 5,
+   "comments": 16,
+   "created": "2026-10-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xit8de/",
+   "text": "I submitted an appeal on October 27, 2026, and saw a confirmation message on the screen after submitting it."
+  },
+  "inval24": {
+   "id": "1xit8de",
+   "title": "AWS SAA-C03 Exam Forensic Invalidation Appeal \u2013 How Long Does It Take to Get a Response?",
+   "score": 5,
+   "comments": 16,
+   "created": "2026-10-29",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1xit8de/",
+   "text": "However, as of October 30, I haven't received any email confirmation or feedback regarding my appeal."
+  },
+  "inval25": {
+   "id": "1yc1jvi",
+   "title": "Update: Not cooked after all \u2014 cleared the exam at a test center on my existing account",
+   "score": 57,
+   "comments": 9,
+   "created": "2026-12-03",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1yc1jvi/",
+   "text": "Wanted to post an update since a lot of people asked what happened after my last post about the data forensics invalidation on my Oct 16, 2026 online exam."
+  },
+  "review_change": {
+   "id": "1qyqydo",
+   "title": "I failed SAA with 709 score",
+   "score": 14,
+   "comments": 21,
+   "created": "2026-02-07",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1qyqydo/",
+   "text": "when is my exam over I was reviewing 3 questions to my flagged and I didn't sure for the answers what I choose, so I changed the answers and I think I failed for this reason."
+  },
+  "security_weak": {
+   "id": "1r9u7fw",
+   "title": "Scored 698 on AWS SAA after 3 attempts \u2014 keep failing on Security. How should I study it?",
+   "score": 13,
+   "comments": 25,
+   "created": "2026-02-20",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1r9u7fw/",
+   "text": "But I keep slipping on Security."
+  },
+  "pause": {
+   "id": "1nuetm0",
+   "title": "Failed my SAA-C03 today",
+   "score": 79,
+   "comments": 20,
+   "created": "2025-09-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nuetm0/",
+   "text": "In between, my university exams came up, so I had to pause my AWS prep for a while."
+  },
+  "pause2": {
+   "id": "1nuetm0",
+   "title": "Failed my SAA-C03 today",
+   "score": 79,
+   "comments": 20,
+   "created": "2025-09-30",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1nuetm0/",
+   "text": "I only managed to do 4 of the TD practice tests in review mode, averaging 60%."
+  },
+  "narrow": {
+   "id": "1ua6hlf",
+   "title": "I Failed AWS SAA C03 Today",
+   "score": 11,
+   "comments": 24,
+   "created": "2026-06-19",
+   "url": "https://www.reddit.com/r/AWSCertifications/comments/1ua6hlf/",
+   "text": "I could usually narrow it down to two choices, but then I wasn't sure which one was right."
+  }
+ },
+ "practice_pairs": [
+  {
+   "id": "1ya072n",
+   "practice": "TD max 66%; did not pass a single exam",
+   "outcome": "Pass, 7-day prep",
+   "score": "not stated",
+   "quotes": [
+    "recent1",
+    "recent2"
+   ]
+  },
+  {
+   "id": "1yfh3i7",
+   "practice": "TD 60s at first, mid-80s later; official practice 82%",
+   "outcome": "Pass",
+   "score": "not stated",
+   "quotes": [
+    "recent7",
+    "recent8",
+    "recent6"
+   ]
+  },
+  {
+   "id": "1nmlukt",
+   "practice": "TD 52.8\u201363.1%; Maarek 47%",
+   "outcome": "Pass",
+   "score": "770",
+   "quotes": [
+    "pair2",
+    "pair3"
+   ]
+  },
+  {
+   "id": "1wwy15u",
+   "practice": "TD 58\u201375%; Maarek 69%",
+   "outcome": "Pass, 24 days",
+   "score": "858",
+   "quotes": [
+    "pair4"
+   ]
+  },
+  {
+   "id": "1qetk4p",
+   "practice": "TD first attempts 56\u201373%",
+   "outcome": "Pass",
+   "score": "812",
+   "quotes": [
+    "pair5"
+   ]
+  },
+  {
+   "id": "1rivnsj",
+   "practice": "TD 50\u201360% initially",
+   "outcome": "Pass",
+   "score": "911",
+   "quotes": [
+    "pair6"
+   ]
+  },
+  {
+   "id": "1q4mwg0",
+   "practice": "Never broke 90% on TD",
+   "outcome": "Pass",
+   "score": "996",
+   "quotes": [
+    "review2"
+   ]
+  },
+  {
+   "id": "1u27j2j",
+   "practice": "TD 85\u201390%",
+   "outcome": "Pass",
+   "score": "754",
+   "quotes": [
+    "pair7"
+   ]
+  },
+  {
+   "id": "1raaga7",
+   "practice": "TD 60% each time; retakes 90%",
+   "outcome": "Pass",
+   "score": "825",
+   "quotes": [
+    "pair11",
+    "pair12",
+    "pair13"
+   ]
+  },
+  {
+   "id": "1o01a4u",
+   "practice": "First attempt 690; practice 65%, 69%",
+   "outcome": "Pass on retake (76%)",
+   "score": "76% pass",
+   "quotes": [
+    "pair8",
+    "pair9",
+    "pair10"
+   ]
+  }
+ ],
+ "timeline_examples": [
+  {
+   "window": "<=2 weeks",
+   "detail": "7-day pass; TD max 66%, no practice exam passed",
+   "id": "1ya072n",
+   "score": "not stated",
+   "quotes": [
+    "recent1",
+    "recent2"
+   ]
+  },
+  {
+   "window": "<=2 weeks",
+   "detail": "About a week of Maarek prep",
+   "id": "1ojuqnm",
+   "score": "848",
+   "quotes": [
+    "week"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "24-day pass",
+   "id": "1wwy15u",
+   "score": "858",
+   "quotes": [
+    "pair4"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "5-week pass, no experience",
+   "id": "1y8lgif",
+   "score": "800",
+   "quotes": [
+    "5weeks"
+   ]
+  },
+  {
+   "window": "3-6 weeks",
+   "detail": "1 month after work",
+   "id": "1mdxc68",
+   "score": "878",
+   "quotes": [
+    "month"
+   ]
+  },
+  {
+   "window": "2-3 months",
+   "detail": "First AWS exam, about 2-3 months",
+   "id": "1yj30pd",
+   "score": "849",
+   "quotes": [
+    "recent4",
+    "recent5"
+   ]
+  },
+  {
+   "window": "4+ months",
+   "detail": "5-month prep, mainly Cantrill and TD",
+   "id": "1yjux3p",
+   "score": "812",
+   "quotes": [
+    "recent3"
+   ]
+  },
+  {
+   "window": "4+ months",
+   "detail": "5-month study path",
+   "id": "1qvqr3n",
+   "score": "not stated",
+   "quotes": [
+    "5mo"
+   ]
+  }
+ ]
+}

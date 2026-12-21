@@ -1,0 +1,189 @@
+\ManualPart{number={1}, title={What Test-Takers Report},
+ deck={What the exam felt like, what was on it, and what went wrong.},
+ contents={1\quad The exam experience\\ 2\quad Question mix\\ 3\quad Exam day, results and warnings}}
+
+\section{The exam experience}
+
+\subsection{Difficulty}
+
+The reports describe a demanding associate exam. The split is instructive: people with recent SAA or DVA preparation often call it easier, while people arriving from a narrower operational background describe scenario wording and configuration detail as the hard part.
+
+\begin{clarifybox}
+``Honestly, this one is wayyy harder than SAA and DVA.''\\
+\hfill --- pass, 844/1000
+\end{clarifybox}
+
+\begin{clarifybox}
+``This is a very challenging Associate-level exam and it has emphasis on scenario-based questions.''\\
+\hfill --- pass, October 2025
+\end{clarifybox}
+
+``You won't just be asked what a service does, you'll be asked which specific configuration, metric, or automation tool should be used to solve a real-world operational problem.'' Another pass wrote: ``This requires true enterprise/practical experience.'' On the other side, a November 2026 pass wrote that it was easier than expected and that ``If you have done AWS SAA certification, then this exam will be easier.''
+
+\subsection{Exam facts and the rename}
+
+Table~\ref{tab:format} lists the official frame and the delivery details reported in the 72 selected reports. SOA-C03 is the renamed and updated successor to SOA-C02. Table~\ref{tab:domains} lists the five SOA-C03 domains.
+
+\begin{manualtable}[caption={Exam and delivery facts},label=tab:format]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Item & Detail\\\midrule
+Questions & 65 total: 50 scored and 15 unscored; multiple-choice and multiple-response\\
+Time & 130 minutes; a 30-minute ESL extension is available if English is not your first language\\
+Pass mark & 720 out of 1000 (scaled score)\\
+Fee & \$150 (official list price)\\
+Labs & None; multiple-choice and multiple-response questions only\\
+Delivery & Pearson VUE test centre or online proctored; 3 reports mention online proctoring and 1 mentions a test centre\\
+Results & 15 reports mention result timing or delays; 6 mention a reported score\\
+Retakes & 19 reports mention retaking or failing; 3 mention running out of time\\
+Exam history & SOA-C02 last day 29 September 2025; SOA-C03 first day 30 September 2025\\
+Previous name & AWS Certified SysOps Administrator -- Associate (SOA-C02)\\
+Current name & AWS Certified CloudOps Engineer -- Associate (SOA-C03)\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\begin{manualtable}[caption={SOA-C03 domain weights},label=tab:domains]
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\toprule
+Domain & Weight\\\midrule
+Monitoring, Logging, Analysis, Remediation and Performance Optimization & 22\%\\
+Reliability and Business Continuity & 22\%\\
+Deployment, Provisioning and Automation & 22\%\\
+Security and Compliance & 16\%\\
+Networking and Content Delivery & 18\%\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+\subsection{No labs}
+
+The exam has no hands-on labs. 27 reports mention the no-labs format, often to reassure candidates that they will not be asked to open a console or write a CLI command during the test. The reassurance does not remove the need to understand what those operations do.
+
+\begin{clarifybox}
+``So - no hands on labs for the exam - only multiple choice style questions.''\\
+\hfill --- community resource post
+\end{clarifybox}
+
+One September 2025 post put it plainly: ``The format is 65 multiple-choice/multiple-response questions only, so no need to stress about console/CLI tasks or time management for labs.'' Study labs still appear in 29 reports because seeing a service behave helps candidates answer configuration and troubleshooting questions.
+
+\subsection{The clock}
+
+130 minutes for 65 questions is about two minutes per question. The reports suggest the time is usually sufficient, but not automatic. 6 reports mention time discipline, 6 mention flagging or review, and 3 mention running out of time.
+
+\begin{itemize}
+\item \textbf{Triage first.} A 877 scorer wrote: ``On exam day, I took my first pass through the exam quickly to identify the more complex scenarios, then took my time to answer each of the easier questions after I completed that first pass.''
+\item \textbf{Leave time for review.} A pass with 60 minutes left wrote that they finished with exactly 60 minutes remaining, which surprised them because they had almost run out of time on SAA.
+\item \textbf{Protect the session.} One candidate's laptop died in the last few questions; another was kicked out with 13 questions left and watched the clock continue. Check the power lead and the platform before you start.
+\end{itemize}
+
+\begin{impbox}
+Do not bring SAA's pacing anxiety to SOA-C03 without checking it against your own practice sets. Several reports finish early; others lose time to long scenario stems, which 6 reports mention. Use timed sets to find your pace.
+\end{impbox}
+
+\subsection{What the questions test}
+
+The recall posts point to operational decisions: choose the right metric, alarm, automation, boundary or recovery pattern for a described failure.
+
+\begin{enumerate}
+\item Start with the symptom or requirement. An unreachable instance, a missed patch, a failed backup or a cross-account permission problem should trigger a diagnostic order.
+\item Separate monitoring from logging from auditing. CloudWatch metrics and alarms, CloudTrail API history and AWS Config resource state answer different questions.
+\item Know the automation boundary. CloudFormation, Systems Manager, EventBridge and Lambda appear in both recall posts and study advice.
+\item Check the security boundary. IAM identity policies, resource policies and Organizations SCPs are different tools with different scopes.
+\end{enumerate}
+
+\begin{tipbox}
+One pass called Systems Manager a mastery topic: know Automation versus Command documents, Patch Manager versus a custom script, and Session Manager without a bastion host. Another warned that SCPs are an Organizations-level deny list, distinct from IAM and resource policies. Those distinctions are more useful than memorising console screens.
+\end{tipbox}
+
+\section{Question mix}
+
+Figure~\ref{fig:topics} counts service and topic names across the 72 reports. Monitoring, compute performance, containers, infrastructure as code, IAM, and networking lead. One report can name several topics.
+
+\begin{manualfigure}[type={Chart}, title={Services and topics named per 72 exam reports}, label=fig:topics,
+ caption={Posts naming each of the 21 tracked services or topics (of 72 reports). Blue marks the eight themes named in 8 or more reports, teal the next six, and plum the remaining seven. One report can name several topics; word matching is approximate.}, source={r/AWSCertifications, 1 June 2025 -- 17 December 2026}]
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=5.6pt, bar shift=0pt, width=0.84\linewidth, height=12cm,
+  enlarge y limits=0.03, xmin=0, xmax=20,
+  xlabel={reports naming the topic}, xlabel style={font=\sffamily\scriptsize,color=MutedInk},
+  tick label style={font=\sffamily\scriptsize,color=Ink},
+  axis line style={draw=Rule}, ymajorgrids=false, xmajorgrids=true,
+  grid style={draw=Rule!60},
+  nodes near coords, nodes near coords style={font=\sffamily\scriptsize,color=MutedInk},
+  ytick={1,...,21},
+  yticklabels={{CloudWatch metrics / alarms}, {EC2 / ASG / EBS performance},
+    {Containers / ECS / EKS}, {CloudFormation / CDK}, {IAM / Organizations / SCP},
+    {VPC / networking}, {S3 / storage performance}, {EventBridge / SNS / SQS},
+    {Lambda / event-driven automation}, {Cost optimization / budgets},
+    {ELB / Route 53 / DNS}, {Backup / DR / RTO RPO}, {KMS / ACM / Secrets Manager},
+    {Systems Manager / automation}, {CloudTrail / Config / logging},
+    {RDS / DynamoDB / ElastiCache}, {Security groups / NACL / WAF},
+    {Terraform / third-party IaC}, {Hybrid / DX / VPN},
+    {Security Hub / GuardDuty / Inspector}, {Network troubleshooting / Flow Logs}}]
+\addplot[fill=ChartBlue,draw=ChartBlue!80!black] coordinates {
+ (16,1) (14,2) (13,3) (11,4) (11,5) (11,6) (9,7) (8,8)};
+\addplot[fill=ChartAqua!70,draw=ChartAqua] coordinates {
+ (7,9) (6,10) (6,11) (5,12) (5,13) (5,14)};
+\addplot[fill=ChartPlum!45,draw=ChartPlum] coordinates {
+ (4,15) (4,16) (4,17) (4,18) (1,19) (1,20) (0,21)};
+\end{axis}
+\end{tikzpicture}
+\end{manualfigure}
+
+\clearpage
+\subsection{Topics named in first-hand reports}
+
+The table groups the service and topic families that appear in recall and study posts. Use it as a reading list. Do not use it as a prediction.
+
+\begin{manualtable}[caption={Topics and services named in exam-recall posts},label=tab:recall]
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Group & Named in reports\\\midrule
+Monitoring and observability & CloudWatch metrics, logs, alarms and agent; CloudTrail; AWS Config; EventBridge; remediation patterns\\
+Compute and containers & EC2, Auto Scaling, EBS performance, ECS, EKS, load balancers, Lambda\\
+Networking & VPC, subnets, route tables, security groups, NACLs, NAT, endpoints, Route 53, CloudFront\\
+Storage and backup & S3 replication and lifecycle, EBS snapshots, EFS, AWS Backup, RTO and RPO\\
+Infrastructure as code & CloudFormation, CDK, StackSets, change sets; third-party Terraform in study posts\\
+Identity and security & IAM policies and roles, Organizations and SCPs, KMS, Secrets Manager, ACM, GuardDuty, Security Hub, WAF\\
+Operations and automation & Systems Manager Automation, Command, Patch Manager, Session Manager; EventBridge and Lambda remediation\\
+Cost and reliability & Cost optimization, budgets, Reserved and Savings Plans, Spot, multi-AZ and disaster recovery\\
+\bottomrule
+\end{tabularx}
+\end{manualtable}
+
+Recall varies by form. One November 2025 pass expected heavy networking and CIDR questions and saw the word ``CIDR'' in only one or two questions, while confirming CloudFormation, VPC and IAM. A June 2026 pass reported 15--16 observability questions in one attempt. Treat single-form reports as anecdotes, not weights.
+
+\begin{tipbox}
+The tail is thin in this sample: Hybrid/DX/VPN appears in 1 report, Security Hub/GuardDuty/Inspector in 1 and network troubleshooting or Flow Logs in 0, although networking is 18\% of the official domain weight. Do not skip networking just because the word count is low; read the official domain list beside the sample.
+\end{tipbox}
+
+\section{Exam day, results and warnings}\label{sec:inval}
+
+\subsection{Online proctoring and test centres}
+
+Only 3 reports mention online proctoring and 1 mentions a test centre, so the sample cannot rank delivery modes. One multi-certification author wrote that the online process ``gets smoother each time.'' A 877 scorer took the exam at 5 AM with a remote proctor and received the result email around 7 PM. Another passed after an online exam and posted about six hours later, still surprised.
+
+\begin{itemize}
+\item \textbf{Results can lag.} 15 reports mention result timing or delays. A result email may arrive hours later; one pass posted six hours after sitting the exam because they were still waiting.
+\item \textbf{Test centre reports are scarce.} One report mentions a centre; the sample does not contain a comparable set of centre experiences.
+\item \textbf{Do not create a rule from 4 reports.} Choose the delivery mode that fits your setup and read the official OnVUE requirements.
+\end{itemize}
+
+\subsection{Invalidation and anti-dump warnings}
+
+No selected SOA thread reports an exam invalidation, a data-forensics email, an appeal or a stopped exam. The summary counts zero in every invalidation category. That is a finding about this 72-report sample, not proof that invalidation never happens.
+
+One thread carries a clear anti-dump warning from a moderator in the comments: ``Do NOT use skillcertpro or any exam dumps - you risk being banned / exam revoked''. 
+
+\begin{notebox}
+Do not import the SAA report's invalidation cases into SOA-C03. They come from a different exam and a different sample. In this SOA sample the observed delivery risk is mainly a delayed result email; the observed integrity risk is the dump warning above.
+\end{notebox}
+
+\subsection{Booking costs and retakes}
+
+\begin{itemize}
+\item \textbf{Price.} The official SOA-C03 fee is \$150. One October 2025 exam-update post listed the fee, the 130-minute duration and the 720 pass mark; another listed the five domain weights.
+\item \textbf{Vouchers and promotions.} Discounts can compress timelines. A few reports mention vouchers or employer support; the sample is too small to estimate how common they are.
+\item \textbf{Retakes are common enough to mention.} 19 reports mention retaking or failing. One 655 scorer held SAA and DVA and still missed the pass mark; another failed a first CloudOps attempt and passed on retake. Check any retake voucher's expiry before booking.
+\end{itemize}
