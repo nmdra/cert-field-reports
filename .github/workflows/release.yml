@@ -1,0 +1,36 @@
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create date-tagged release with PDFs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="$(date -u +%Y-%m-%d)"
+          FILES=(
+            aws-cloud-practitioner-field-report/CLF-C02-field-report.pdf
+            aws-cloudops-engineer-field-report/SOA-C03-field-report.pdf
+            aws-solutions-architect-associate-field-report/SAA-C03-field-report.pdf
+            kubernetes-kcna-field-report/KCNA-field-report.pdf
+            kubernetes-cka-field-report/CKA-field-report.pdf
+            kubernetes-ckad-field-report/CKAD-field-report.pdf
+            terraform-associate-004-field-report/terraform-associate-004-field-report.pdf
+          )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${FILES[@]}" --clobber
+          else
+            gh release create "$TAG" "${FILES[@]}" \
+              --title "Cloud Certification Field Reports $TAG" \
+              --notes "PDF editions of the seven field reports published on $TAG."
+          fi
